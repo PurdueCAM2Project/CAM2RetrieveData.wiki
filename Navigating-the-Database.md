@@ -19,4 +19,4 @@ As you can see the 'non_ip_camera' table contains the 'camera_id' header. The 'c
 
 ### Example 2: Querying the Database
 Now that you understand how to show the structure of the database we will go through a few querying techniques to find out if a website has been imported and is in the database.
-# The "SELECT":
+#### The "SELECT":

@@ -11,3 +11,8 @@ Each camera and all its information is stored in the "camera" table on the cam2 
 
 ![DESCRIBEcamera.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/DESCRIBEcamera.png)
 
+DESCRIBE is useful for getting a good understanding of the structure of the database before you query. When looking for camera websites to parse later on you want to look for ways to get the information highlighted above in red. We will talk more about finding this information later. When parsing Non-IP cameras there is one other table you should be concerned with the 'non_ip_cameras' table. We can use the DESCRIBE command again to show the column headers of the 'non_ip_cameras' table.
+
+
+
+As you can see the 'non_ip_cameras' table contains the 'camera_id' header. The 'camera_id' column contains the ID of the camera which references back to the unique ID automatically given to each camera when it is imported into the database. The 'non_ip_cameras' table also contains the field 'snapshot_url'. The 'snapshot_url' field is the url to the snapshot image published by the camera. You must also look for this information when parsing cameras. 

@@ -1,19 +1,15 @@
-This guide shows developers how to setup up their machine and access their account on the current development machine, ee220cpc2.ecn.purdue.edu.  This guide assumes that the following command has already been run for each new user on the development server:  
-:information_source: Any time you see carrots with a word inside like `<username>` or `<full name>` this refers to **your** username or **your** full name!
+This guide shows developers how to setup up their machine and access their account on the current development machine, ee220cpc2.ecn.purdue.edu.  Any time you see carrots with a word inside like `<username>` or `<full name>` this refers to **your** username or **your** full name!
+
+##Step 1: Creating Your Development Account
+A user already on the development server must create your development account for you:
 ```bash
 sudo useradd -s /bin/bash -m -d /home/<username> -G camcam,sudo <username>
 sudo passwd <username>
 # enter "password" as the password #
 ```
-### Installing Ubuntu
-Cam2 is developed and hosted on machines running [Ubuntu 14.04 LTS](https://wiki.ubuntu.com/TrustyTahr/ReleaseNotes) and thus it is best to have access to this OS on your personal machine.  If you already have Ubuntu or would prefer to use an SSH client on your machine to work, you can skip this section.
 
-There are two ways you can access Ubuntu, through a virtual machine like Virtual Box or VMWare or by dual booting Ubuntu alongside your current OS.  Dual booting means that Ubuntu will be running natively on your machine's hardware and using it will likely be faster and smoother than using a virtual machine.  If you are running Windows 7 or 8, follow [this really straightforward guide](http://www.everydaylinuxuser.com/2014/05/install-ubuntu-1404-alongside-windows.html) to dual boot Ubuntu 14.04 and you will be up and running in no time.  This is the setup your author uses.  Mac OS X does not technically support booting Linux with Boot Camp but you can find a guide for how to do this [here](http://www.everydaylinuxuser.com/2014/05/install-ubuntu-1404-alongside-windows.html).
-
-Your author has also used Virtual Box to run Ubuntu on Windows and it is fairly nice, although there are some steps you should take to make it as fast as possible.  You can follow [this guide](http://www.howtogeek.com/124796/the-htg-guide-to-speeding-up-your-virtual-machines/) from How-To Geek to get optimum performance.
-
-### Development Server Setup
-Now that you are (hopefully) running Ubuntu, we will configure your account on the development server and setup some an ssh key to access Github and the Cam2 source code.
+### Step 2: Development Server Setup
+We will now configure your account on the development server and setup some an ssh key to access Github and the Cam2 source code.
 
 1. Log into the ee220 machine.  We will use ssh via a command line to do this.  When prompted for the password, enter "password".
 
@@ -91,24 +87,7 @@ Now that you are (hopefully) running Ubuntu, we will configure your account on t
  ssh github
  ```
 
-10. Troubleshooting.
-
-  If you are unable to access Github or having other problems, check the directory structure and permissions of your .ssh directory with the `tree` command.  You should see this (the authorized_keys and known_hosts files are created automatically when you ssh into machines - you may or may not see them):
-
-  ```
-  ➜  ~ tree -p ~/.ssh
-  .ssh
-  ├── [-rw-r--r--]  authorized_keys
-  ├── [-rw-r--r--]  config
-  ├── [drwxrwxr-x]  github
-  │   ├── [-rw-------]  id_rsa
-  │   └── [-rw-r--r--]  id_rsa.pub
-  └── [-rw-r--r--]  known_hosts
-  
-  1 directory, 5 files
-  ```
-
-### Get the Code
+### Step 3: Get the Code from GitHub
 With Github access working, you can checkout the code.  In your home directory run the following command:
 
 ```

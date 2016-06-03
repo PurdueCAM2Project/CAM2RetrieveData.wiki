@@ -5,6 +5,7 @@ To connect to the development database, ssh into your development server account
 ###Example 1:
 First we need to understand the structure of the cam2 database. We can use the command "SHOW TABLES;" to show the tables on the database. 
 
+![SHOWTABLES.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/SHOWTABLES.png)
 
 Notice all MySQL commands end with a semi-colon.
 

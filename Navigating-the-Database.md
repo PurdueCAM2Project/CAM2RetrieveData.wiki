@@ -19,4 +19,12 @@ As you can see the 'non_ip_camera' table contains the 'camera_id' header. The 'c
 
 ### Example 2: Querying the Database
 Now that you understand how to show the structure of the database we will go through a few querying techniques to find out if a website has been imported and is in the database.
-#### The "SELECT":
+
+#### "SELECT" and "FROM":
+The "SELECT" command determines what you want your output to be. The "FROM" command selects which table your information is in. For example if we want to retrieve the 'camera_id' from the 'non_ip_camera' table then we would use the command "SELECT camera_id FROM non_ip_camera;". This would print out every single camera ID in the table 'non_ip_camera'.
+
+#### "WHERE":
+Using the "WHERE" command allows us to introduce logic into our query. For example if we want to output every 'camera_id' from the table 'non_ip_camera' that is between the numbers 100 and 6000 then we would use the command "SELECT camera_id FROM non_ip_camera WHERE camera_id >= 100 AND camera_id <=6000;". There are many other logic commands you can use to select cameras.
+
+#### "LIKE":
+The "LIKE" command is used in conjunction with the "WHERE" command to find strings that are similar to other strings. This combination is very useful to see if a website has been parsed. For instance if we want to see if cameras from the domain https://www.bbc.co.uk/travel/northwestwales/incidents/road have been parsed then we can query that database using the command "SELECT snapshot_url FROM non_ip_camera WHERE snapshot_url LIKE "%bbc.co%";" This command will output all the 'snapshot_url' entries which have the string "bbc.co" anywhere in them. The wildcard characters "%" mean that any string can come before and after "bbc.co" thus returning any 'snapshot_url' with the string "bbc.co" anywhere inside it.

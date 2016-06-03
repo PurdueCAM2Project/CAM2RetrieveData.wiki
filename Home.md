@@ -10,6 +10,4 @@ There are two ways you can access Ubuntu, through a virtual machine like Virtual
 
 Your author has also used Virtual Box to run Ubuntu on Windows and it is fairly nice, although there are some steps you should take to make it as fast as possible.  You can follow [this guide](http://www.howtogeek.com/124796/the-htg-guide-to-speeding-up-your-virtual-machines/) from How-To Geek to get optimum performance.
 
-Now that you understand what development server is and how it works, you need to setup an account on the development server.
-1. [Introduction and Overview](Introduction and Overview)
-2. [Setting up your machine](Development-Server-Account-Setup)
+Now that you understand what development server is and how it works, you need to setup an account on the development server. Use [this guide](Development-Server-Account-Setup) to set up your account.

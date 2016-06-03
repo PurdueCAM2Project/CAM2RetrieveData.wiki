@@ -12,7 +12,7 @@ Anyone can submit programs to the Manager through our web application.  Here the
 ## Helping you get started
 
 ### Understanding Git
-   First if you don't have any experience with GitHub we recommend checking out this [tutorial] (https://www.atlassian.com/git/tutorials/what-is-version-control).
+   First if you don't have any experience with GitHub we recommend checking out this [tutorial] (https://www.atlassian.com/git/tutorials/what-is-version-control). It is essential that you know Git well.
 
 ### The Development Server
 Cam2 is developed and hosted on machines running [Ubuntu 14.04 LTS](https://wiki.ubuntu.com/TrustyTahr/ReleaseNotes) and thus it is best to have access to this OS on your personal machine. If you are unfamiliar with Linux and Ubuntu try reading this [guide](https://linuxjourney.com)  If you already have Ubuntu or would prefer to use an SSH client on your machine to work, you can skip this section.

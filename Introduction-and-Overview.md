@@ -1,1 +1,1 @@
-First if you don't have any experience with GitHub we recommend checking out this tutorial:  https://www.atlassian.com/git/tutorials/what-is-version-control
+First if you don't have any experience with GitHub we recommend checking out [this tutorial](https://www.atlassian.com/git/tutorials/what-is-version-control)

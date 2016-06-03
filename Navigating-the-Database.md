@@ -8,3 +8,6 @@ First we need to understand the structure of the cam2 database. We can use the c
 ![SHOWTABLES.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/SHOWTABLES.png)
 
 Each camera and all its information is stored in the "camera" table on the cam2 database. We can use the command "DESCRIBE camera;" to show all the column headers in the camera table.
+
+![DESCRIBEcamera.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/DESCRIBEcamera.png)
+

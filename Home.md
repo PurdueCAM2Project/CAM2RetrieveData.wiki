@@ -12,4 +12,4 @@ Your author has also used Virtual Box to run Ubuntu on Windows and it is fairly 
 
 Now that you understand what development server is and how it works, you need to setup an account on the development server. Time to set up your account.
 
-1. Development-Server-Account-Setup [Development-Server-Account-Setup]
+1. [Development-Server-Account-Setup](Development-Server-Account-Setup)

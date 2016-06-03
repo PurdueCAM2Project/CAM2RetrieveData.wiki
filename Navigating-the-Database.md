@@ -28,3 +28,6 @@ Using the "WHERE" command allows us to introduce logic into our query. For examp
 
 #### "LIKE":
 The "LIKE" command is used in conjunction with the "WHERE" command to find strings that are similar to other strings. This combination is very useful to see if a website has been parsed. For instance if we want to see if cameras from the domain https://www.bbc.co.uk/travel/northwestwales/incidents/road have been parsed then we can query that database using the command "SELECT snapshot_url FROM non_ip_camera WHERE snapshot_url LIKE "%bbc.co%";" This command will output all the 'snapshot_url' entries which have the string "bbc.co" anywhere in them. The wildcard characters "%" mean that any string can come before and after "bbc.co" thus returning any 'snapshot_url' with the string "bbc.co" anywhere inside it.
+
+### Example 3: Complex Queries
+You can also query information from multiple databases at once using the "." operator. For example if you want to find the 'latitude' and 'longitude' of every camera in the 'camera' database but wanted to limit your output to just cameras in the 'non_ip_camera' database who's 'snapshot_url' had the string "bbc.co" in it you would use the fallowing command. "SELECT camera.latitude, camera.longitude FROM camera, non_ip_camera WHERE non_ip_camera.snapshot_url LIKE "bbc.co";"

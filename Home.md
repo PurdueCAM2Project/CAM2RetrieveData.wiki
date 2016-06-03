@@ -1,5 +1,15 @@
-## Welcome New Developer!
-Cam2 is a large project that has evolved many times and been worked on by many people.  To help get you started, we have listed below several pages that cover most of the things you need to know.
+## Understanding Git and the Development Server
 
+First if you don't have any experience with GitHub we recommend checking out [this tutorial](https://www.atlassian.com/git/tutorials/what-is-version-control).
+
+//Insert Introduction to the dev machine and how it works with Git.
+
+Cam2 is developed and hosted on machines running [Ubuntu 14.04 LTS](https://wiki.ubuntu.com/TrustyTahr/ReleaseNotes) and thus it is best to have access to this OS on your personal machine. If you are unfamiliar with Linux and Ubuntu try reading [this guide](https://linuxjourney.com)  If you already have Ubuntu or would prefer to use an SSH client on your machine to work, you can skip this section.
+
+There are two ways you can access Ubuntu, through a virtual machine like Virtual Box or VMWare or by dual booting Ubuntu alongside your current OS.  Dual booting means that Ubuntu will be running natively on your machine's hardware and using it will likely be faster and smoother than using a virtual machine.  If you are running Windows 7 or 8, follow [this really straightforward guide](http://www.everydaylinuxuser.com/2014/05/install-ubuntu-1404-alongside-windows.html) to dual boot Ubuntu 14.04 and you will be up and running in no time.  This is the setup your author uses.  Mac OS X does not technically support booting Linux with Boot Camp but you can find a guide for how to do this [here](http://www.everydaylinuxuser.com/2014/05/install-ubuntu-1404-alongside-windows.html).
+
+Your author has also used Virtual Box to run Ubuntu on Windows and it is fairly nice, although there are some steps you should take to make it as fast as possible.  You can follow [this guide](http://www.howtogeek.com/124796/the-htg-guide-to-speeding-up-your-virtual-machines/) from How-To Geek to get optimum performance.
+
+Now that you understand what development server is and how it works, you need to setup an account on the development server.
 1. [Introduction and Overview](Introduction and Overview)
 2. [Setting up your machine](Development-Server-Account-Setup)

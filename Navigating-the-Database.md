@@ -32,7 +32,9 @@ The "LIKE" command is used in conjunction with the "WHERE" command to find strin
 ### Example 3: Complex Queries
 You can also query information from multiple databases at once using the "." operator. For example if you want to find the 'latitude' and 'longitude' of every camera in the 'camera' database but wanted to limit your output to just cameras in the 'non_ip_camera' database who's 'snapshot_url' had the string "bbc.co" in it. In this example you would be selecting from the 'camera' table where information from the 'non_ip_camera' table met certain criteria. The full command would be used as fallows:
 
-```SELECT camera.latitude, camera.longitude FROM camera, non_ip_camera WHERE non_ip_camera.snapshot_url LIKE "bbc.co";```
+```
+SELECT camera.latitude, camera.longitude FROM camera, non_ip_camera WHERE non_ip_camera.snapshot_url LIKE "bbc.co";
+```
 
 ### Summery
 Now that you know some basic SQL commands, you should be able to check if a website has been parsed and is in the database. The next step is learning about the different parsing methods for [adding cameras to the database](Adding Cameras to the Database). 

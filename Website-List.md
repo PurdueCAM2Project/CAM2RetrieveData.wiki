@@ -27,11 +27,12 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www.dot.ca.gov](http://www.dot.ca.gov/research/its/cctv/d10/mobile.htm) -Location information not helpful
 * [its.dtop.gov.pr](http://its.dtop.gov.pr/en/TrafficCameras.aspx?AspxAutoDetectCookieSupport=1)
 * [www.svz-bw.de](http://www.svz-bw.de/verkehrskameras.html#filter_bereich=ALL&filter_strasse=ALL&showresult=1&)
+
 #### South America
 #### Europe
 #### Asia
 #### Africa
 #### Oceania
 #### Worldwide
-* [www.travel-cam.net](http://travel-cam.net/en) - Some pages are broken, need permission to use
-* [www.eisenbahnlivecam.de](http://eisenbahnlivecam.de/) - Waiting for Permission
+* [travel-cam.net](http://travel-cam.net/en) - Some pages are broken, need permission to use
+* [eisenbahnlivecam.de](http://eisenbahnlivecam.de/) - Waiting for Permission

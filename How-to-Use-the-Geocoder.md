@@ -23,7 +23,7 @@ Now when you want to use the geocoder you will need to create an instance of the
 ```
 geolocator = GoogleV3(api_key = API_KEY)
 ```
-Where 'geolocator' can be any variable name you choose, 'GoogleV3' can be replaced by your chosen geocoder, and API_KEY is your api key string. If you don't have an API_KEY you can either use 'None' or you can enter this line instead:
+Where 'geolocator' can be any variable name you choose, 'GoogleV3' can be replaced by your chosen geocoder, and 'API_KEY' is your API key string. If you don't have an API key you can either use 'None' or you can enter this line instead:
 ```
 geolocator = GoogleV3()
 ```

@@ -4,7 +4,7 @@ Cam2 is a large project that has evolved many times and been worked on by many p
 1. [Understanding Git and the Development Server]()
 2. [Development Server Account Setup](Development Server Account Setup)
 3. [Network Camera Repo Navigation]()
-4. [Database Navigation]()
+4. [Database Navigation](Navigating the Database)
 
 Now that you're equipped with the basics, time to get to work!
 

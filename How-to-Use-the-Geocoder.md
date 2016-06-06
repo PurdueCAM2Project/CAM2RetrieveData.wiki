@@ -5,6 +5,8 @@ The first thing you will need to do is install geopy:
 `pip install geopy`
 
 ### Using the Library
+Next you will need to import geopy into any script you want to use it in:
+`from geocoders.geopy import GoogleV3`
 
 ### Obtaining Results
 

@@ -28,8 +28,25 @@ Where 'geolocator' can be any variable name you choose, 'GoogleV3' can be replac
 geolocator = GoogleV3()
 ```
 
-### Obtaining Results
+Now in order to make a location request you will need to use the following line of code:
+```
+location = geolocator.geocode(searchQuery)
+```
+Where 'location' can be any variable name you choose, 'geolocator' is the variable name you chose for the previous step, and 'searchQuery' is the string of the location you are searching for.
 
+### Obtaining Results
+As long as a location was found and no errors were encountered you can access your results with:
+```
+lat = location.latitude
+long = location.longitude
+```
+Where 'location' is the variable name you chose for the previous step and 'lat'/'long' can be any variable name you choose.
+Additionally you can use:
+```
+info = location.raw
+```
+This will give you the raw output of the search results. Each geocoder may have a different format for how they output the information. In the case of the Google API the results will look something like this:
+![GoogleAPIOutput.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/Output.png)
 ### Relevant Resources
 * [Geopy Documentation](https://geopy.readthedocs.io/en/1.11.0/)
 * [Google API Documentation](https://developers.google.com/maps/documentation/geocoding/start#sample-request)

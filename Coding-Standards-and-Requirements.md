@@ -1,1 +1,3 @@
 ###Coding Standards and Requirements
+
+Because Cam2 is such a large project with many people working on it we need to ensure that the code we write is understandable to people who may need to use it in the future. If you leave the project will someone else be able to recreate your work? If the answer is no you need to do everything you can to change that. If nobody can understand what you did, your work may be deleted in the future. We have outlined a few coding standards and requirements below to help make your code more readable.

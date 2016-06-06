@@ -47,6 +47,15 @@ info = location.raw
 ```
 This will give you the raw output of the search results. Each geocoder may have a different format for how they output the information. In the case of the Google API the results will look something like this:
 ![GoogleAPIOutput.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/Output.png)
+
+This is useful when you need to find information other than the latitude and longitude coordinates. For example, if you need to find the name of the city you could write a piece of code something like this:
+```
+extractCity = location.raw['address_components']
+for item in extractCity:
+    types = item['types']
+    if types[0] == "locality":
+        city = item['long_name']
+```
 ### Relevant Resources
 * [Geopy Documentation](https://geopy.readthedocs.io/en/1.11.0/)
 * [Google API Documentation](https://developers.google.com/maps/documentation/geocoding/start#sample-request)

@@ -8,7 +8,7 @@ The first thing you will need to do is install geopy:
 pip install geopy
 ```
 ### Obtaining an API Key
-Many geocoders require the use of a key to ensure you are not making too many requests in a day.
+Many geocoders require the use of a key to ensure you are not making too many requests in a day. Google allows you 2500 requests per 24 hours without a key and will give you an additional 2500 requests with a key. It is a good idea to get an API key to use with your scripts. To obtain a key for the Google Geocoding API go to [developers.google.com](https://developers.google.com/maps/documentation/geocoding/start) and click on "Get a Key" and follow the instructions to create a project. Then go to your Google Developer Console, head to "Credentials", click "Create credentials", choose "API key" and then select "Browser Key". The key that is created is the key you should use when you are trying to use the Google Geocoding API.
 
 ### Using the Library
 Geopy allows you to use many different geocoding APIs. You can experiment with different geocoders until you find one that gives you the most accurate results. I have found **GoogleV3** and **Nominatim** to be the most accurate but you may find different geocoders work better than others depending on how you search for a location. Each geocoder works slightly differently so you will have to look at the [geopy documentation](https://geopy.readthedocs.io/en/1.11.0/) to see how they are used. For the purposes of this wiki I will go through how to use the GoogleV3 geocoder.
@@ -18,6 +18,15 @@ First you will need to import geopy into any script you want to use it in:
 from geocoders.geopy import GoogleV3
 ```  
 If you want to use a different geocoder you would replace "GoogleV3" with the name of another geocoder such as "Nominatim"
+
+Now when you want to use the geocoder you will need to create an instance of the geopy class by using the following line of code:
+```
+geolocator = GoogleV3(api_key = API_KEY)
+```
+Where 'geolocator' can be any variable name you choose, 'GoogleV3' can be replaced by your chosen geocoder, and API_KEY is your api key string. If you don't have an API_KEY you can either use 'None' or you can enter this line instead:
+```
+geolocator = GoogleV3()
+```
 
 ### Obtaining Results
 

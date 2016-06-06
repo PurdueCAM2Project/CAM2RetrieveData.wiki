@@ -1,1 +1,1 @@
-# How to Use the Geocoder
+A geocoder is a tool that allows us to obtain latitude and longitude coordinates from an address. There are many different geocoders available to us through the geopy python library. As of this writing the geopy library is not installed on our development machine so you will need to run scripts that use this on your own personal machine.

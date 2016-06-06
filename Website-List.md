@@ -3,7 +3,7 @@
 ## Parsed and Added to Database
 Note: This is not to be seen as a comprehensive list. You should still check the database before writing a script to parse a website.
 ### North America 
-* [511.alberta.ca](511.alberta.ca)
+* [511.alberta.ca](http://511.alberta.ca/cameras/)
  
 ### South America 
 
@@ -16,9 +16,9 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 ### Africa
 
 ### Worldwide
-* [www.Snoweye.com](www.Snoweye.com)  
-* [www.WeatherUnderground.com](www.Snoweye.com)  
-* [www.Webcams.travel](www.Webcams.travel)  
+* [www.Snoweye.com](http://www.snoweye.com/)  
+* [www.WeatherUnderground.com](http://www.WeatherUnderground.com)  
+* [www.Webcams.travel](http://www.Webcams.travel)  
 
 ## Not Yet Parsed
 ### North America

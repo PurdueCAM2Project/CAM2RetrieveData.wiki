@@ -21,7 +21,11 @@ As you can see the 'non_ip_camera' table contains the 'camera_id' header. The 'c
 Now that you understand how to show the structure of the database we will go through a few querying techniques to find out if a website has been imported and is in the database.
 
 #### "SELECT" and "FROM":
-The "SELECT" command determines what you want your output to be. The "FROM" command selects which table you would like to "SELECT" from. For example if we want to retrieve the 'camera_id' from the 'non_ip_camera' table then we would use the command `SELECT camera_id FROM non_ip_camera;`. This would print out every single camera ID in the table 'non_ip_camera'.
+The "SELECT" command determines what you want your output to be. The "FROM" command selects which table you would like to "SELECT" from. For example if we want to retrieve the 'camera_id' from the 'non_ip_camera' table then we would use the command: 
+```
+SELECT camera_id FROM non_ip_camera;
+```
+This would print out every single camera ID in the table 'non_ip_camera'.
 
 #### "WHERE":
 Using the "WHERE" command allows us to introduce logic into our query. For example if we want to output every 'camera_id' from the table 'non_ip_camera' that is between the numbers 100 and 6000 then we would use the command:

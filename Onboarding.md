@@ -10,5 +10,5 @@ Now that you're equipped with the basics, time to get to work!
 
 5. [Finding and Parsing Websites](Finding and Parsing Websites)
 6. [Code Usage]()
-7. [Coding Standards and Requirements]()
+7. [Coding Standards and Requirements](Coding Standards and Requirements)
 8. [Adding Cameras to Database]()

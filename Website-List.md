@@ -15,6 +15,8 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 
 #### Africa
 
+#### Oceania
+
 #### Worldwide
 * [www.Snoweye.com](http://www.snoweye.com/)  
 * [www.WeatherUnderground.com](http://www.WeatherUnderground.com)  
@@ -27,4 +29,5 @@ When you find websites that have not been parsed yet, post them here and write a
 #### Europe
 #### Asia
 #### Africa
+#### Oceania
 #### Worldwide

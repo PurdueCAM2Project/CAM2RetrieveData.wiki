@@ -28,7 +28,7 @@ git clone <SSH key or HTTPS>
 **Add**: Adds a change in the working directory to the staging area. It tells Git that you want to include updates to a particular file in the next commit. However, `git add` doesn't really affect the repository in any significant way. Changes are not actually recorded until you run `git commit`. <br>
 **Commit**: Commits the staged snapshot to the project history. <br>
 **Push**: Transfer commits from your local repository to a remote repo and becomes visible to everyone.
-![localMachine.png](https://github.com/cwengyan/myrepo/blob/master/localMachine.png)
+![localMachine.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/localMachine.png)
 
 Some general rules:
 * If you're working on the same branch with few other people, first add and commit, then pull to fix merge conflicts on your end, and then finally push to remote repository.
@@ -36,7 +36,7 @@ Some general rules:
 
 ### How GitHub and Servers Come Together
 The diagram below explains everything that goes in between you writing code till cameras appearing on our CAM2 site!
-![githubNDev.png](https://github.com/cwengyan/myrepo/blob/master/githubNDev.png)
+![githubNDev.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/githubNDev.png)
 
 1. Now all the code that you and your team worked on should eventually be pushed to the development branch once they are considered bug-free and ready to be tested. <br>
 2. Code from the development branch will be deployed to the development sever to be tested. If testing failed, do the fixing on GitHub and deploy once more to make sure GitHub is in sync with the server. <br>

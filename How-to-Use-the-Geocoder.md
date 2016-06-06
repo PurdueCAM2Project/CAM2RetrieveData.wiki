@@ -3,10 +3,15 @@ A geocoder is a tool that allows us to obtain latitude and longitude coordinates
 A module has already been written to perform most geocoding tasks you will need to perform for this project. It is located in **NetworkCameras/Discovery/Tools/Geocoding.py** Instructions for using that module are located in the header. If that module doesn't work for what you need, instructions for using geopy are outlined below.
 
 ### Install Library
-The first thing you will need to do is install geopy: `pip install geopy`
+The first thing you will need to do is install geopy:   
+`pip install geopy`
 
 ### Using the Library
-Next you will need to import geopy into any script you want to use it in: `from geocoders.geopy import GoogleV3`
+Geopy allows you to use many different geocoding APIs. You can experiment with different geocoders until you find one that gives you the most accurate results. I have found **GoogleV3** and **Nominatim** to be the most accurate but you may find different geocoders work better than others depending on how you search for a location. Each geocoder works slightly differently so you will have to look at the geopy documentation to see how they are used. For the purposes of this wiki I will go through how to use the GoogleV3 geocoder.
+
+First you will need to import geopy into any script you want to use it in:   
+`from geocoders.geopy import GoogleV3`  
+If you want to use a different geocoder you would replace "GoogleV3" with the name of another geocoder such as "Nominatim"
 
 ### Obtaining Results
 

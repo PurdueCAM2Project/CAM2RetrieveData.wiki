@@ -8,7 +8,9 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 ### South America 
 
 ### Europe
-* [www.verkehr.rlp.de](www.verkehr.rlp.de)
+* [www.verkehr.rlp.de](http://www.verkehr.rlp.de/index.php?lang=20&menu1=50&menu2=10&menu3=)
+* [www.dpp.cz](http://www.dpp.cz/en/webcams/)
+
 ### Asia
 
 ### Africa

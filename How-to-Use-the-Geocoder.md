@@ -9,7 +9,7 @@ pip install geopy
 ```
 
 ### Using the Library
-Geopy allows you to use many different geocoding APIs. You can experiment with different geocoders until you find one that gives you the most accurate results. I have found **GoogleV3** and **Nominatim** to be the most accurate but you may find different geocoders work better than others depending on how you search for a location. Each geocoder works slightly differently so you will have to look at the geopy documentation to see how they are used. For the purposes of this wiki I will go through how to use the GoogleV3 geocoder.
+Geopy allows you to use many different geocoding APIs. You can experiment with different geocoders until you find one that gives you the most accurate results. I have found **GoogleV3** and **Nominatim** to be the most accurate but you may find different geocoders work better than others depending on how you search for a location. Each geocoder works slightly differently so you will have to look at the [geopy documentation](https://geopy.readthedocs.io/en/1.11.0/) to see how they are used. For the purposes of this wiki I will go through how to use the GoogleV3 geocoder.
 
 First you will need to import geopy into any script you want to use it in:   
 ```

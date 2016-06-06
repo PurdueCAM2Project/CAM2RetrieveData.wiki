@@ -8,4 +8,6 @@ Because Cam2 is such a large project with many people working on it we need to e
 * Do not hard code usernames and passwords into your scripts. You don't want someone else using your credentials, and we don't want things such as our database password online. There are two ways you can solve this problem if you are trying to do something that requires a login. Either way make sure you note what you did in the header.
     1. You can prompt the user to enter their credentials in the command line
     2. You can put credentials in a separate file and read that file in your script
+* Separate your code into functions and classes depending on what the code is doing. This makes your code more readable and reusable.
+* Use meaningful variable, function and class names
 

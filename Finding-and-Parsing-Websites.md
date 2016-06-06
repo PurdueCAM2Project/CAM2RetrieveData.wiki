@@ -19,7 +19,7 @@ The first step is finding a website to parse by searching for web cameras using 
 #### Step 2: Check the Database
 Now that you have checked the site satisfies all the above conditions, you should check the database to make sure that the site is not already indexed. To do this refer to the [Navigating the Database](Navigating the Database) page. 
 
-#### Step 3: Parsing the Site
+#### Step 3: Parsing a Site using the Google API
 If the site has not been added to the database we must now see how we can extract the data from the website using BeautifulSoup4(BS4) or Selenium. Many traffic camera websites use the Google Maps API you can tell if a website uses this if the map has the Google logo in the bottom left hand corner. The example below is taken from the [NYC traffic camera website](http://dotsignals.org/). 
 
 ![GoogleMapExample.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/GoogleMapExample.png) 

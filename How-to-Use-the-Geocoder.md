@@ -4,6 +4,10 @@ A geocoder is a tool that allows us to obtain latitude and longitude coordinates
 The first thing you will need to do is install geopy:
 `pip install geopy`
 
+### Using the Library
+
+### Obtaining Results
+
 ### Relevant Resources
 * [Geopy Documentation](https://geopy.readthedocs.io/en/1.11.0/)
 * [Google API Documentation](https://developers.google.com/maps/documentation/geocoding/start#sample-request)

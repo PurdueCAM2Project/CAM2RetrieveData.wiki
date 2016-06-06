@@ -34,13 +34,20 @@ location = geolocator.geocode(searchQuery)
 ```
 Where 'location' can be any variable name you choose, 'geolocator' is the variable name you chose for the previous step, and 'searchQuery' is the string of the location you are searching for.
 
+If you need to do the reverse, finding an address from the latitude and longitude coordinates, you would use this line instead:
+```
+location = geolocator.reverse("latitude, longitude")
+```
+Where 'location' can be any variable name you choose, 'geolocator' is the variable name you chose for the previous step, and 'latitude' and 'longitude' correspond to the latitude/longitude coordinates you are searching for.
+
 ### Obtaining Results
 As long as a location was found and no errors were encountered you can access your results with:
 ```
 lat = location.latitude
 long = location.longitude
+adrs = location.address
 ```
-Where 'location' is the variable name you chose for the previous step and 'lat'/'long' can be any variable name you choose.
+Where 'location' is the variable name you chose for the previous step and 'lat'/'long'/'adrs' can be any variable name you choose.
 Additionally you can use:
 ```
 info = location.raw
@@ -48,7 +55,7 @@ info = location.raw
 This will give you the raw output of the search results. Each geocoder may have a different format for how they output the information. In the case of the Google API the results will look something like this:
 ![GoogleAPIOutput.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/Output.png)
 
-This is useful when you need to find information other than the latitude and longitude coordinates. For example, if you need to find the name of the city you could write a piece of code something like this:
+This is useful when you need to find information other than the latitude and longitude coordinates. For example, if you need to find the name of the city, using the Google API, you could write a piece of code something like this:
 ```
 extractCity = location.raw['address_components']
 for item in extractCity:

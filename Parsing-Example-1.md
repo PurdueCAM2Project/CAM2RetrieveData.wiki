@@ -10,45 +10,56 @@ If this is the case you should try and find the JSon or XML file associated with
 
 ![JSonExample.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/JSonExample.png)
 
-You can look through the files that show up and see which one contains the location data for the camera. The JSon file should also contain some sort of ID for each camera. Will have to use this ID to match the location information tot the camera data URL. Many websites use a pattern such as the camera ID appears somewhere in the URL of the image data. If this is not the case you will have to look for some other way to match the location data to the image data URL. For this website we can look at the image data URL and see if the camera ID in the JSon file follows a specific pattern. You notice that the image data URL (http://207.251.86.238/cctv693.jpg) has "cctv693" in it. Let's check and see if the number after "cctv" matches the ID given in the JSon file. We open the JSon file in our browser and look for the ID "693" using Ctrl+F. Unfortunately there doesn't seem to be a camera with the ID matching "693" so we cant use that to match the location data to the camera image. Next we look back at the original popup window and notice the URL has "cid=745" at the end. This might also be a camera ID. We search "745" the JSon file again and we see that it returns a camera this time as shown below.
+Look through the files that load and see if any contains the location data for the camera. The JSon file should also contain some sort of ID for each camera. We will use this ID to match the location information to the data URL. Many times the camera ID appears somewhere in the image data URL. If this is not the case, you'll have to look for some other way to match the location data to the image URL. 
+
+For this website, we can look at the image URL and see if it contains the camera ID from the JSon file. Notice that the image URL (http://207.251.86.238/cctv693.jpg) has "cctv693" in it. Let's check and see if the number after "cctv" matches the ID from the JSon file. Open the JSon file and look for the ID "693" using Ctrl+F. Unfortunately, there doesn't seem to be a camera with the ID matching "693" so we can't use that to match the location data to the image URL. 
+
+Next we look back at the original popup window and notice the URL has "cid=745" at the end. This could be the camera ID we are looking for. Search "745" the JSon file and see it returns a camera this time as shown below.
 
 ![cam745.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/cam745.png)
 
-You may also notice the content field of the JSon file also matches the description of the image seen on the original popup window.
+You may also notice the content field of the JSon file matches the description of the image seen on the popup window.
 
 ![cam745Compaison.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/cam745Compaison.png)
 
-We now know how we can match the JSon data to the image URL. We will now explore how to write a scrip to extract this data into a output file so it can be imported into the database. 
+Now we can match the JSon data to the image URL. We need to determine how to write a scrip to extract this data into a output file so it can be imported into the database. 
 
 ### Step 2: Parsing a Site that uses Google Maps API
-Now we will begin writing a script to parse the JSon file and retrieve the website information. Before you start to write the script please review that [Coding Standards Page](https://github.com/luyunghsiang/NetworkCameras/wiki/Coding-Standards-and-Requirements) as we have a specific format that must be followed when submitting code. First you must fill out the header. Below is an example of a properly filled out header.
+Before you begin writing the script please review the [Coding Standards Page](https://github.com/luyunghsiang/NetworkCameras/wiki/Coding-Standards-and-Requirements) as there are spicfic requirements that must be followed when submitting code. First, fill out the header. Below is an example of a properly filled out header.
+
 ![1-FillOutHeader.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/1-FillOutHeader.png)
 
-Next you must import the modules you need. The modules below are a good to start with we can add more later if we find that we need to. We also define our main function we will give it a descriptive name in case we want to use it in another module later. We also should be sure to include the `if __name__=='main':` line.
+Next you must import the modules you need. The modules below are a good to start with we can add more later if  we need to. Define the main function and give it a descriptive name. Also, be sure to include the `if __name__=='main':` line.
 
 ![2-ImportLib.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/2-ImportLib.png)
 
-In order to make sure we get every camera imported we will use the JSon file as reference. We want to parse the JSon file and get all the camera info we can from the JSon file and then use that information to get the rest of the information for the camera. Below we define 2 URL's one of them is the URL to the JSon file we found earlier the other is the popup URL from the camera we know we will need this URL to match the camera ID to the camera image URL. We open up our output list file for writing and then write the header in the format specified by the addCamera.py file that we will use to add the cameras to the database. Next we use urllib2 to open the URL and download the JSon data and parse it using the json python module.
+In order to make sure we get every camera imported, use the JSon file and go through every camera ID. For this method we get all the location info from the JSon file. Below we define 2 URL's one of them is the URL to the JSon file and the other is the popup URL. The latter will be used to match the camera ID to the image URL. 
+
+Open an output file for writing and then write the header in the format specified by the addCamera.py file. The [addCamera.py file](Adding Cameras to the Database) is used to add the cameras to the database in the final step. Next we use urllib2 to open "JSonURL" and download the JSon data. Then parse it using the json python module.
 
 ![3-SetupOutputReadData.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/3-SetupOutputReadData.png)
 
-When we look at the JSon file we notice it's first key is the 'markers' key and all the camera data is located inside this key. We navigate inside the 'markers' key and then iterate through every key inside. We parse the JSon data into 5 variables. We can print all 5 variables to check that we have correctly parsed the JSon file.  We now have all the information we need except for city, state, country, and snapshot_url. However for this website all the cameras exist in New York, NY so we know that city, state, and country are constant for all entries. We just need to find the snapshot_url. 
+Look at the JSon file in your browser. Notice it's first key is the 'markers' key and all the camera data is located inside this key. In our script, navigate to the 'markers' key, then iterate through every key inside. Parse the JSon data into 5 variables. You can print all 5 variables to check it is correctly parsed.  
+
+Now have all the information we need except for city, state, country, and snapshot_url. However for this website all the cameras exist in New York, NY so we know that city, state, and country are constant for all entries. We just need to find the snapshot_url. 
 
 ![4-LoadJSonKeysIntoVar.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/4-LoadJSonKeysIntoVar.png)
 
-To get the snapshot_url let's first try to parse the page defined as url in the code above. When we take a quick look at the page source for the popup window below we can easily identify the img tag. Notice the src field contains the URL to the webcam image. This tag will be easy to parse because it is the first occurrence of img.
+To get the snapshot_url first try and parse the page defined as 'url' in the code above. Take a quick look at the page source for the popup window (below) we can easily identify the 'img' tag. Notice the src field contains the URL to the webcam image. This tag will be easy to parse because it is the first occurrence of img.
 
 ![5-FindingImageTag.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/5-FindingImageTag.png)  
 
-This tag will be easy to find with beautiful soup so lets open up the page and find the first instance of the tag 'img'. In the for loop we add the code to download the source HTML of the camera image popup using the urllib2 module. We send the HTML data to Beautiful soup to parse it. Next we use soup.find() to find the first instance of the img tag in the page source next we print the tag so we can see if the correct img tag was retrieved.
+The 'img' tag will be easy to find with beautiful soup so lets open up the page and find the first instance of the tag 'img'. In the for loop, add the code to download the source HTML of the camera image popup using the urllib2 module. Send the HTML data to Beautiful soup to parse it. Next we use soup.find() to find the first instance of the 'img' tag in the page source. Print the 'img' tag and see if it was correctly retrieved.
 
 ![6-ReadImgBS4.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/6-ReadImgBS4.png)
 
-We run the code to check it and show the output is below. You can immediately notice the src field of the img tag is empty! What is going on? When we compare the other fields of the img tag we can see they match up but the src field contents is missing.
+Run the code to check it and show the output is below. Notice the 'src' field of the 'img' tag is empty! Compare the other fields of the 'img' tag and they match but the 'src' field contents is missing.
 
 ![7-srcCheck.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/7-srcCheck.png)
 
-This means that the src field of the img tag is populated by a JavaScript execution. When we downloaded the website source we simply got the base HTML source of the page which is fine under most scenarios. This website however, automatically refreshes the image every second or so using JavaScript. So when we download the page source without executing the JavaScript it doesn't populate the src field. We will get around this by using the PhantomJS browser mentioned above. PhantomJS will load the whole page in a headless browser environment allowing us to execute the JavaScript. We will add a few modules and notes (Highlighted below) to our code so that it can be better understood. 
+The 'src' field of the 'img' tag is probably populated by a JavaScript execution. When downloading the HTML source using urllib2 we only get the HTML. Urllib2 does not simulate a full browser rendering of the site. Which is fine under many scenarios. However, automatically refreshes the image every second or so using JavaScript. So when we download the page source without executing the JavaScript, it doesn't populate the 'src' field. 
+
+We can fix this by simulating a full browser rendering of the page before we extract the HTML source. PhantomJS (mentioned above) will load the whole page in a headless browser environment allowing us to execute the JavaScript. We will add a few modules and notes (Highlighted below) to our code so that it can be better understood. 
 
 ![8-HeaderCorrections.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/8-HeaderCorrections.png)
 
@@ -64,7 +75,9 @@ Now when we check our output we the image URL!
 
 ![11-CorrectOutput.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/11-CorrectOutput.png)
 
-Now that we have parsed the snapshot_url most of our work is done! We can write all our information to the output file and prepare to add it to the database! Finally we need to quickly check if the webcam is active. When the webcam is inactive the src="img/inactive" we check this with the re module. Just before we write the snapshot_url we trim the "?math=(Random Number)" from the end as it is 
+Now that we have parsed the snapshot_url most of our work is done! We can write all our information to the output file and prepare to add it to the database! 
+
+Finally we need to quickly check if the webcam is active. When the webcam is inactive the src="img/inactive" we check this with the re module. Just before we write the snapshot_url we trim the "?math=(Random Number)" from the end as it is 
 
 ![12-CheckCameraActive.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/12-CheckCameraActive.png)
 

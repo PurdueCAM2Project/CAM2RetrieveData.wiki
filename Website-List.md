@@ -1,8 +1,25 @@
 ## Parsed and Added to Database
 Note: This is not to be seen as a comprehensive list. You should still check the database before writing a script to parse a website.
 #### North America 
+##### Canada
 * [511.alberta.ca](http://511.alberta.ca/cameras/)
- 
+
+##### United States
+* [www.511ga.org](http://www.511ga.org/#zoom=4&lat=33.71641&lon=-84.37597&traffic_speeds_layer&Construction_control&Message_Signs_control&Major_Incidents_control&Other_Incidents_control&General_Info_control&Special_Event_control.)
+* [www.fl511.com](http://fl511.com/Cameras.aspx)
+* [publicweb-fs.ci.grandjct.co.us](http://publicweb-fs.ci.grandjct.co.us/e-net/PublicWorks/TrafficCam/)
+* [www.hvo.wr.usgs.gov](http://hvo.wr.usgs.gov/cams)
+* [www1.eot.state.ma.us](http://www1.eot.state.ma.us/xmltrafficfeed/camsXML.aspx)
+* [www.buckeyetraffic.org](http://www.buckeyetraffic.org/services/Cameras.aspx)
+* [www.tripcheck.com](http://www.tripcheck.com/ttipv2/Documents/SampleData/cctvInventory.xml)
+* [www.transguide.dot.state.tx.us](http://www.transguide.dot.state.tx.us/ITS_WEB/Frontend/default.html?r=SAT&p=San%20Antonio&t=cctv)
+* [www.gatewayguide.com](http://www.gatewayguide.com/)
+* [www.wsdot.wa.gov](http://www.wsdot.wa.gov/traffic/api/HighwayCameras/kml.aspx)
+* [www.511wi.gov](http://www.511wi.gov/web/traffic/cameras.aspx)
+* [app.ddot.dc.gov](http://app.ddot.dc.gov/)
+* [www.ilikephilly.com](http://www.ilikephilly.com/traffic/)
+* [www.nyctmc.org](http://nyctmc.org/)
+
 #### South America 
 
 #### Europe

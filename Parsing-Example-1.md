@@ -1,5 +1,5 @@
 ### Overview
-Next we will go through an example of how to parse a website using the Google Maps API. We will discuss how to determine the best way to parse a site and the tools you will use. As we said before parsing websites is difficult, no website is coded by the same person using the same methods. You must be creative. The best way to learn is to do. 
+This is a continuation of the New York Traffic Camera website dicussed in [Finding Websites to Parse](Finding Websites to Parse) we will go through an example of how to parse a website using the Google Maps API. We will discuss how to determine the best way to parse a site and the tools you will use. As we said before parsing websites is difficult, no website is coded by the same person using the same methods. You must be creative. The best way to learn is to do. 
 
 ### Step 1: Identifying a Parsing Method for a Site using the Google Maps API
 If the site has not been added to the database we must now see how we can extract the data from the website using BeautifulSoup4(BS4) or Selenium. Many traffic camera websites use the Google Maps API you can tell if a website uses this if the map has the Google logo in the bottom left hand corner. The example below continues to use the [NYC traffic camera website](http://dotsignals.org/) used in the example above. 

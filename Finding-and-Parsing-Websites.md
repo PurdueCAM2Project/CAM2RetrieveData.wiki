@@ -101,13 +101,6 @@ Now let's run the script and check our output file to see that it has correctly 
 
 ![13-FinalOutput.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/13-FinalOutput.png)
 
-It looks great! Now we are ready for the final step of the process, adding the cameras to the database!
+It looks great! You're Done! Congratulations you can parse cameras. This process will very widely but this is one example just to get you started! Now we are ready for the final step of the process, adding the cameras to the database!
 
-### Step 6: Adding the Cameras to the Database
-This is the final step of the process and if you have done the other steps correctly it should be easy! First, if your code works, you should commit it to GitHub along with the output file that your code created. Then, if you haven't coded on the development server you need to ssh into the server and pull your code from GitHub. Once you have your output file on the database, you should copy it into the 'Add_cameras' folder. We will be using the 'addCamera.py' script to add the cameras to the database but before we start make sure you have the appropriate credentials to add to the database. Next from the 'Add_cameras' folder run 
-```
-python addCamera.py <your list file> non_ip
-```
-Follow the prompts on screen to add the cameras to the database. 
-
-You're Done! Congratulations you can parse cameras. This process will very widely but this is one example just to get you started! You may want to check out the [How to Use the Geocoder](How to Use the Geocoder) page for information on helper functions you may want to use. 
+Before you [add the cameras to the database](Adding-Cameras-to-the-Database) you may want to read through the [How to Use the Geocoder](How to Use the Geocoder) page for information on helper functions you may want to use in the future.

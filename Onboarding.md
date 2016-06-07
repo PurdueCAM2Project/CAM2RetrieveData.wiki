@@ -5,11 +5,12 @@ Cam2 is a large project that has evolved many times and been worked on by many p
 2. [Development Server Account Setup](Development Server Account Setup)
 3. [Network Camera Repo Navigation]()
 4. [Database Navigation](Navigating the Database)
+5. [Documentation/Resources](Resources)
 
 Now that you're equipped with the basics, time to get to work!
 
-5. [Finding and Parsing Websites](Finding and Parsing Websites)
-6. [Using the Geocoder](How to Use the Geocoder)
-7. [Code Usage](Code Usage)
-8. [Coding Standards and Requirements](Coding Standards and Requirements)
-9. [Adding Cameras to Database](Adding Cameras to the Database)
+6. [Finding and Parsing Websites](Finding and Parsing Websites)
+7. [Using the Geocoder](How to Use the Geocoder)
+8. [Code Usage](Code Usage)
+9. [Coding Standards and Requirements](Coding Standards and Requirements)
+10. [Adding Cameras to Database](Adding Cameras to the Database)

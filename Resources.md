@@ -3,5 +3,8 @@
 * [Geopy Geocoding Library](https://geopy.readthedocs.io/en/1.11.0/)
 
 ## HTML/CSS
+* [HTML Tutorial](http://www.w3schools.com/html/html_intro.asp)
+* [CSS Tutorial](http://www.w3schools.com/css/default.asp)
 
 ## SQL
+* [SQL Tutorial](http://www.w3schools.com/sql/default.asp)

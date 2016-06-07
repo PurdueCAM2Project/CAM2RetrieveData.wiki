@@ -50,6 +50,7 @@ When you find websites that have not been parsed yet, post them here and write a
 
 #### South America
 #### Europe
+* [www.webcamsinnorway.com](http://www.webcamsinnorway.com/) - Need Permission
 #### Asia
 #### Africa
 #### Oceania

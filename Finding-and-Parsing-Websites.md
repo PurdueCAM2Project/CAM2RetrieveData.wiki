@@ -13,6 +13,7 @@ Parsing cameras for the database is not an easy task. There are many things you 
 #### Overview
 Next we will go through some examples of how to parse websites using some of the methods you will find. We will discuss how to determine the best way to parse a site and the tools you will use. As we said before parsing websites is difficult, no website is coded by the same person using the same methods. You must be creative. The best way to learn is to do. 
 
+### Example 1
 #### Step 1: Finding Cameras
 The first step is finding a website to parse by searching for web cameras using Google. Once you find a website that has a substantial amount of cameras on it, you should check that the webcam stream is published in a way that we can interpret. The camera must be a stream of images, a collection of JPEG (or another static image format) images published to a specific URL and updated intermittently. You must be able to isolate the URL on which the image is published. You should look over the website and see if they have any copyright claim on the images and what the site's fair use policy is. To isolate the image data URL go to the page on the site that shows the newest image from the webcam. The example below is taken from the [NYC traffic camera website](http://dotsignals.org/). When we click on a camera on the map a popup window appears.
 
@@ -109,4 +110,4 @@ python addCamera.py <your list file> non_ip
 ```
 Follow the prompts on screen to add the cameras to the database. 
 
-You're Done! Congratulations you can parse cameras. This process will very widely but this is one example just to get you started!
+You're Done! Congratulations you can parse cameras. This process will very widely but this is one example just to get you started! You may want to check out the [How to Use the Geocoder](How to Use the Geocoder) page for information on helper functions you may want to use. 

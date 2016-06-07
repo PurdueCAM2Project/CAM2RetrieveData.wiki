@@ -1,3 +1,3 @@
 [Home](Home) <br>
-[Onboarding](Onboarding) <br>
+[Getting Started](Getting Started) <br>
 [Website List](Website List)

@@ -1,5 +1,5 @@
 ##First time here?
-Once you're done reading the introduction, you will find everything you need to get started as a CAM2 developer at the [Onboarding](Onbording) page. You can navigate through this wiki via the sidebar on the right which is present on every wiki page.
+Once you're done reading the introduction, you will find everything you need to get started as a CAM2 developer at the [Onboarding](Onboarding) page. You can navigate through this wiki via the sidebar on the right which is present on every wiki page.
 
 ## Introduction
 This is the repository for the CAMCAM project at Purdue University.  CAMCAM, the Continuous Analysis of Many CAMeras, is a system for analyzing streaming data.  The project can be split into four major parts:

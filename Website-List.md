@@ -3,6 +3,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 #### North America 
 ##### Canada
 * [511.alberta.ca](http://511.alberta.ca/cameras/)
+* [www.mto.gov.on.ca](http://www.mto.gov.on.ca/english/traveller/trip/traffic_cameras_list.shtml)
 
 ##### United States
 * [www.511ga.org](http://www.511ga.org/#zoom=4&lat=33.71641&lon=-84.37597&traffic_speeds_layer&Construction_control&Message_Signs_control&Major_Incidents_control&Other_Incidents_control&General_Info_control&Special_Event_control.)
@@ -31,7 +32,8 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 #### Africa
 
 #### Oceania
-
+* [www.tmr.qld.gov.au](http://www.tmr.qld.gov.au/Traffic-cameras-by-location.aspx)
+* [data.livetraffic.com](http://data.livetraffic.com/cameras/traffic-cam.json)
 #### Worldwide
 * [www.Snoweye.com](http://www.snoweye.com/)  
 * [www.WeatherUnderground.com](http://www.WeatherUnderground.com)  

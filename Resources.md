@@ -3,6 +3,7 @@
 * [Locating Elements in Selenium](http://selenium-python.readthedocs.io/locating-elements.html)
 * [Beautiful Soup Documentation](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
 * [Geopy Geocoding Library](https://geopy.readthedocs.io/en/1.11.0/)
+* [PhantomJS](http://phantomjs.org/)
 
 ## HTML/CSS
 * [HTML Tutorial](http://www.w3schools.com/html/html_intro.asp)

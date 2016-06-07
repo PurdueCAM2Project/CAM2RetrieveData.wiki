@@ -3,6 +3,7 @@ Cam2 is a large project that has evolved many times and been worked on by many p
 
 1. [Understanding Git and the Development Server](Understanding Git and the Development Server)
 2. [Development Server Account Setup](Development Server Account Setup)
+3. [Setting Up Your Environment](Setting Up Your Environment)
 3. [Coding Standards and Requirements](Coding Standards and Requirements)
 4. [Database Navigation](Navigating the Database)
 5. [Documentation/Resources](Resources)

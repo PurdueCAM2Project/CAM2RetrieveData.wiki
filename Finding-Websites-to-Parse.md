@@ -8,11 +8,13 @@ The next tools that you should familiarize yourself with are [BeautifulSoup](htt
 You may also consider reviewing the [re](https://docs.python.org/2/library/re.html) and [json](https://docs.python.org/2/library/json.html) Python modules as they can be helpful. Finally if you are unfamiliar with Bash, HTML, CSS, and JavaScript it is recommended that you become vaguely familiar with their structure and syntax.
 
 #### Step 1: Finding Cameras
-The first step is finding a website to parse by searching for web cameras using Google. Once you find a website that has a substantial amount of cameras on it, you should check that the webcam stream is published in a way that we can interpret. The camera must be a stream of images, a collection of JPEG (or another static image format) images published to a specific URL and updated intermittently. You must be able to isolate the URL on which the image is published. You should look over the website and see if they have any copyright claim on the images and what the site's fair use policy is. To isolate the image data URL go to the page on the site that shows the newest image from the webcam. The example below is taken from the [NYC traffic camera website](http://dotsignals.org/). When we click on a camera on the map a popup window appears.
+The first step is finding a website to parse by searching for web cameras using Google. Once you find a website that has a substantial amount of cameras on it, you should check that the webcam stream is published in a way that we can interpret.
+
+The camera must be a stream of images, a collection of JPEG (or another static image format) images published to a specific URL and updated intermittently. You must be able to isolate the URL on which the image is published. You should look over the website and see if they have any copyright claim on the images and what the site's fair use policy is. To isolate the image data URL go to the page on the site that shows the newest image from the webcam. The example below is taken from the [NYC traffic camera website](http://dotsignals.org/). When we click on a camera on the map a popup window appears.
 
 ![NYCDOTExample.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/NYCDOTExample.png)
 
-This is not the actual URL that the image is published on because there is text on the page (Highlighted in red). This is not the URL that we want. To find the link to the image data we need to view the page source. Try using Ctrl+Shift+I or F12 to open the developer window in Chrome or Firefox. We want to find the image tag in the page HTML so we look for the img tag.
+This is not the actual URL on which the image is published because there is text on the page (Highlighted in red). This is not the URL that we want. To find the link to the image data we need to view the page source. Try using Ctrl+Shift+I or F12 to open the developer window in Chrome or Firefox. We want to find the image tag in the page HTML so we look for the img tag.
 
 ![FindImg.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/FindImg.png) 
 

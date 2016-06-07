@@ -1,4 +1,5 @@
 ## Python
+* [Python 2.7 Documentation](https://docs.python.org/2/)
 * [Locating Elements in Selenium](http://selenium-python.readthedocs.io/locating-elements.html)
 * [Geopy Geocoding Library](https://geopy.readthedocs.io/en/1.11.0/)
 

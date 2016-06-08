@@ -9,4 +9,4 @@ When altering the MYSQL database, MYSQL will prompt the user to input a username
 ```bash
 cat /home/camcam/BigData/system/cam2/core/util/secret_constants.py
 ```
-The password should be displayed on the terminal
+The password should be displayed on the terminal.

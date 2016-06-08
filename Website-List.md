@@ -46,12 +46,12 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www.az511.gov](http://www.az511.gov/adot/files/cameras/) - Location information not helpful
 * [www.dot.ca.gov](http://www.dot.ca.gov/research/its/cctv/d10/mobile.htm) -Location information not helpful
 * [its.dtop.gov.pr](http://its.dtop.gov.pr/en/TrafficCameras.aspx?AspxAutoDetectCookieSupport=1)
-* [www.svz-bw.de](http://www.svz-bw.de/verkehrskameras.html#filter_bereich=ALL&filter_strasse=ALL&showresult=1&)
 * [pws.trafficwise.org](http://pws.trafficwise.org/pws/)
 * [www1.toronto.ca](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=83f6e69ae554e410VgnVCM10000071d60f89RCRD&camera=true)
 
 #### South America
 #### Europe
+* [www.svz-bw.de](http://www.svz-bw.de/verkehrskameras.html#filter_bereich=ALL&filter_strasse=ALL&showresult=1&)
 * [www.webcamsinnorway.com](http://www.webcamsinnorway.com/) - Need Permission
 * [ge.ch](http://ge.ch/infomobilite/)
 * [en.swisswebcams.ch](http://en.swisswebcams.ch/verzeichnis/traffic/schweiz/beliebt)

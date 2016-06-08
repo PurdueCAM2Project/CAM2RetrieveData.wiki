@@ -1,6 +1,6 @@
 ***Introduction***
 
-When altering the MYSQL database, MYSQL will prompt the user to input a username or password. The username is always set to root, and the password is a constant. This wiki page will demonstrate how to access that password form the development machine.  
+When altering the MYSQL database, MYSQL will prompt the user to input a username and password. The username is always set to root, and the password is a constant. This wiki page will demonstrate how to access that password form the development machine.  
 
 ***Access root password***
 

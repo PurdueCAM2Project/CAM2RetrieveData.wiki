@@ -48,5 +48,5 @@ You can also query information from multiple databases at once using the "." ope
 SELECT camera.latitude, camera.longitude FROM camera, non_ip_camera WHERE non_ip_camera.snapshot_url LIKE "bbc.co";
 ```
 
-### Summery
+### Summary
 Now that you know some basic SQL commands, you should be able to check if a website has been parsed and is in the database. The next step is learning about the different parsing methods for [adding cameras to the database](Adding Cameras to the Database). 

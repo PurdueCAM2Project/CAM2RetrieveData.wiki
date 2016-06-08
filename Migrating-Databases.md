@@ -4,7 +4,7 @@ CAM2 has the cam2 database where the camera data is held. This database is share
 
 **Accessing the production machine**
 
-Before you start migrating the camera data, you must first have access to the camcam account on the production machine. First thing you need is the password for the camcam account. Ask your team leader, the CAM2 leader, or Dr. Lu for the password of the camcam account, if you don't already have it. When you have the password then ssh into the machine by typing in the following command:
+Before you start migrating the camera data, you must first have access to the camcam account on the production machine. First thing you need is the password for the camcam account. Ask your team leader, the CAM2 leader, or Dr. Lu for the password of the camcam account, if you don't already have it. When you have the password, ssh into the machine by typing in the following command:
 ```bash
 ssh camcam@cam2.ecn.purdue.edu
 ```
@@ -54,7 +54,7 @@ scp ip_camera.sql camcam@cam2.ecn.purdue.edu:~
 ```bash
 scp non_ip_camera.sql camcam@cam2.ecn.purdue.edu:~ 
 ```
-Now these 3 .sql files are in the production machine and can finale be migrated into the production machine's cam2 database. Lastly execute these last 3 commands to finish the migrating of the camera data from the development machine into the production machine:
+Now these 3 .sql files are in the production machine and can finally be migrated into the production machine's cam2 database. Lastly execute these last 3 commands to finish the migrating of the camera data from the development machine into the production machine:
 ```bash
 mysql -u root -p -D cam2 < camera.sql
 ```

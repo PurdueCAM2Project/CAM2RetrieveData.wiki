@@ -13,5 +13,4 @@ Now that you're equipped with the basics, time to get to work!
 6. [Finding Websites to Parse](Finding Websites to Parse)
 7. [Parsing Example 1](Parsing Example 1)
 7. [Using the Geocoder](How to Use the Geocoder)
-8. [Code Usage](Code Usage)
-9. [Adding Cameras to Database](Adding Cameras to the Database)
+8. [Adding Cameras to Database](Adding Cameras to the Database)

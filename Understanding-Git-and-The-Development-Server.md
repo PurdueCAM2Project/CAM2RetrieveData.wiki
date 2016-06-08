@@ -41,8 +41,13 @@ The diagram below explains everything that goes in between you writing code till
 1. Now all the code that you and your team worked on should eventually be pushed to the development branch once they are considered bug-free and ready to be tested. <br>
 2. Code from the development branch will be deployed to the development sever to be tested. If testing failed, do the fixing on GitHub and deploy once more to make sure GitHub is in sync with the server. <br>
 3. Once code have been tested, data from output text files will be added to the camera database. <br>
-4. When everything is ready, the development branch on GitHub will be merged to the master branch, and then deployed to the public server from the master branch to make sure that GitHub is in sync with the public server. <br>
+4. When everything is ready, the development branch on GitHub will be merged to the master branch, and then deployed to the public server from the master branch, along with data from the database to make sure that GitHub is in sync with the public server. <br>
+
 
 Other general information:
 * some old parsing scripts that no longer work could probably be due to changes on the websites
-* cron runs on the public server periodically to check if existing links are working properly and 
+* cron runs on the public server periodically to check if existing links are working properly
+* if you have trouble with browsers not running when testing selenium based code, try X forwarding by doing this when you login:
+```
+ssh -X <username>@ee220cpc2.ecn.purdue.edu -p 23432
+```

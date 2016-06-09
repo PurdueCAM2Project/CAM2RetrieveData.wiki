@@ -78,3 +78,16 @@ Selenium allows you to find elements on the page through several different metho
 Sometimes there may be more than one element on a page that match what you're looking for. If you want to return a list of all elements on the page that match your query just add an 's' to the end of 'element'. For example if you want a list of all elements with id = "highway_dropdown" you would use 'driver.find_elements_by_id("highway_dropdown")'
 
 This [website](http://selenium-python.readthedocs.io/locating-elements.html) is a really helpful resource for understanding how to use these functions to find elements on a page using Selenium.
+
+Next we want to know how many options there are on the dropdown so that we can write a while loop that can iterate through all the options. I tried to do this with a for loop instead but every time the page changes you need to find the dropdown element again. If you notice the HTML above the options all have a tag name of "option" so we will use this to get a list of all elements with the tag name "option"
+```
+numOption = len(driver.find_elements_by_tag_name("option"))
+countOption = 0
+
+while countOption < numOption:
+    option = Select(driver.find_element_by_id("highway_dropdown"))
+    option.select_by_index(countOption)
+    time.sleep(1.5)
+    countOption += 1
+```
+The above code will find the number of options on the dropdown, click the first option, wait 1.5 seconds to allow the page to load, click the second option, wait 1.5 seconds to allow the page to load and so on until all options have been clicked. Now that you've successfully navigated through all the dropdown menu options we will now navigate through each camera option on each page.

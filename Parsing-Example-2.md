@@ -5,3 +5,4 @@ This example will walk you through how to parse a website using Selenium. Seleni
 I always start by clicking through the website and making a mental note of the structure. Where do I want to start the process? How do I get from there to all the cameras I need to get to? Once I'm on a page that has cameras to parse, can I get to another page of cameras from there or do I have to go back to the start point? Come up with a plan as to how you want to navigate the site. Once you have that figured out you are ready to start coding.
 
 ###Step 2: Navigating the Website
+For this example we will be parsing the [511 Alberta Site](http://511.alberta.ca/cameras/).

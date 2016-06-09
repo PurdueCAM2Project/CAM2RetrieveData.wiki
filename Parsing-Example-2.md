@@ -36,9 +36,19 @@ if __name__ == "__main__":
 ```
 The line **"if \_\_name\_\_ == '\_\_main\_\_':"** allows this file to be run as a program from within another file. You should use this whenever you are writing a script as it makes your code more reusable.
 
-Next we will open the webpage.
+Next we will open a web browser and go to the webpage. At this point your code should look like this:
 ```
+from selenium import webdriver
+from selenium.webdriver.support.select import Select
+import urllib
+from Geocoding import Geocoding
+from WriteToFile import WriteToFile
+import time
+
 def Navigate():
     driver = webdriver.Firefox()
     driver.get("http://511.alberta.ca/cameras/")
+
+if __name__ == "__main__":
+    Navigate()
 ```

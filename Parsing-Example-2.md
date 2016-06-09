@@ -76,3 +76,5 @@ Selenium allows you to find elements on the page through several different metho
 * find_element_by_css_selector
 
 Sometimes there may be more than one element on a page that match what you're looking for. If you want to return a list of all elements on the page that match your query just add an 's' to the end of 'element'. For example if you want a list of all elements with id = "highway_dropdown" you would use 'driver.find_elements_by_id("highway_dropdown")'
+
+This [website](http://selenium-python.readthedocs.io/locating-elements.html) is a really helpful resource for understanding how to use these functions to find elements on a page using Selenium.

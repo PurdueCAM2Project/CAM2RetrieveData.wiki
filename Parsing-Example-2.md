@@ -57,3 +57,22 @@ def Navigate():
 if __name__ == "__main__":
     Navigate()
 ```
+
+Now you'll need to inspect the HTML of the webpage and find the HTML data for the dropdown menu. Right click the dropdown in your web browser and click "inspect". A new window will open up with the dropdown element highlighted. Shown below:
+![Dropdown_inspect.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/4. Inspect_dropdown.png)
+In this case it's made easy for us as the dropdown has an id that we can use to locate it on the page. We will use the following line of code to click on the dropdown menu:
+```
+option = Select(driver.find_element_by_id("highway_dropdown"))
+```
+
+Selenium allows you to find elements on the page through several different methods. In this case we used find_element_by_id. The ways to find elements through Selenium are as follows:
+* find_element_by_id
+* find_element_by_name
+* find_element_by_xpath
+* find_element_by_link_text
+* find_element_by_partial_link_text
+* find_element_by_tag_name
+* find_element_by_class_name
+* find_element_by_css_selector
+
+Sometimes there may be more than one element on a page that match what you're looking for. If you want to return a list of all elements on the page that match your query just add an 's' to the end of 'element'. For example if you want a list of all elements with id = "highway_dropdown" you would use 'driver.find_elements_by_id("highway_dropdown")'

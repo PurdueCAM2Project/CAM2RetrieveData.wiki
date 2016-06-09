@@ -19,9 +19,25 @@ Then you'll need to go back one page to return to the camera options and click t
 The first thing you'll need to do is copy the script header into your file and fill it out. This helps document your code and makes it easy for someone else to take a look and understand what your code is doing. Next you'll want to import the python modules you will be using. We will be using the following import statements for this script.
 ```
 from selenium import webdriver
-from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.support.select import Select
 import urllib
-from geopy.geocoders import GoogleV3
+from Geocoding import Geocoding
+from WriteToFile import WriteToFile
 import time
+```
+Please note that at this time **geopy** is not installed on the development machine and thus you will need to run this code on your own personal machine with geopy installed or you will need to write your own geocoding function.
+
+Now create a function to perform the navigation. We'll call this "Navigate"
+```
+def Navigate():
+
+if __name__ == "__main__":
+    Navigate()
+```
+The line **"if \_\_name\_\_ == '\_\_main\_\_':"** allows this file to be run as a program from within another file. You should use this whenever you are writing a script as it makes your code more reusable.
+
+Next we will open the webpage.
+```
+def Navigate():
+    self.driver.get("http://511.alberta.ca/cameras/")
 ```

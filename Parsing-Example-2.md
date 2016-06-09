@@ -15,4 +15,13 @@ With alternate angles on the left hand side or something like this, with alterna
 
 Then you'll need to go back one page to return to the camera options and click the next camera. Once you've gone through each camera you'll need to choose the next option on the dropdown. This process repeats itself until you've navigated through the whole website. Once you have a plan for navigation you are ready to start coding.
 
-###Step 2: Navigating the Website
+###Step 2: Getting Started
+The first thing you'll need to do is copy the script header into your file and fill it out. This helps document your code and makes it easy for someone else to take a look and understand what your code is doing. Next you'll want to import the python modules you will be using. We will be using the following import statements for this script.
+```
+from selenium import webdriver
+from selenium.webdriver.common.keys import Keys
+from selenium.webdriver.support.select import Select
+import urllib
+from geopy.geocoders import GoogleV3
+import time
+```

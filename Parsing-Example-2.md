@@ -58,6 +58,7 @@ if __name__ == "__main__":
     Navigate()
 ```
 
+###Step 3: Navigating the Webpage
 Now you'll need to inspect the HTML of the webpage and find the HTML data for the dropdown menu. Right click the dropdown in your web browser and click "inspect". A new window will open up with the dropdown element highlighted. Shown below:
 ![Dropdown_inspect.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/4. Inspect_dropdown.png)
 In this case it's made easy for us as the dropdown has an id that we can use to locate it on the page. We will use the following line of code to click on the dropdown menu:

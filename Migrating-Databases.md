@@ -34,17 +34,10 @@ mysqldump -u root -p cam2 non_ip_camera > non_ip_camera.sql
 ```bash
 mysqldump -u root -p cam2 ip_camera > ip_camera.sql
 ```
-These 3 commands create 3 .sql files that are tables in the cam2 database that represent the camera data. Now disconnect from the development machine and execute these 3 commands:
 ```bash
-scp -P 23432 <username>@ee220cpc2.ecn.purdue.edu:camera.sql .
-``` 
-```bash
-scp -P 23432 <username>@ee220cpc2.ecn.purdue.edu:ip_camera.sql .
-``` 
-```bash
-scp -P 23432 <username>@ee220cpc2.ecn.purdue.edu:non_ip_camera.sql .
-``` 
-These commands lines will transfer the 3 .sql files from the development machine into your current directory in your own machine. Now we will transfer these 3 files to the camcam account on the production machine, by executing these commands:
+mysqldump -u root -p cam2 ip_camera_model > ip_camera_model.sql
+```
+Now we will transfer these 4 files to the camcam account on the production machine, by executing these commands:
 ```bash
 scp camera.sql camcam@cam2.ecn.purdue.edu:~ 
 ```
@@ -54,7 +47,10 @@ scp ip_camera.sql camcam@cam2.ecn.purdue.edu:~
 ```bash
 scp non_ip_camera.sql camcam@cam2.ecn.purdue.edu:~ 
 ```
-Now these 3 .sql files are in the production machine and can finally be migrated into the production machine's cam2 database. Lastly execute these last 3 commands to finish the migrating of the camera data from the development machine into the production machine:
+```bash
+scp ip_camera_model.sql camcam@cam2.ecn.purdue.edu:~ 
+```
+Now these 4 .sql files are in the production machine and can finally be migrated into the production machine's cam2 database. Lastly execute these last 3 commands to finish the migrating of the camera data from the development machine into the production machine:
 ```bash
 mysql -u root -p -D cam2 < camera.sql
 ```
@@ -63,6 +59,9 @@ mysql -u root -p -D cam2 < ip_camera.sql
 ```
 ```bash
 mysql -u root -p -D cam2 < non_ip_camera.sql
+```
+```bash
+mysql -u root -p -D cam2 < ip_camera_model.sql
 ```
 Congrats! You have migrated the camera data.
 

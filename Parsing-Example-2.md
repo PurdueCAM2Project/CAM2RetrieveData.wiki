@@ -39,5 +39,6 @@ The line **"if \_\_name\_\_ == '\_\_main\_\_':"** allows this file to be run as 
 Next we will open the webpage.
 ```
 def Navigate():
-    self.driver.get("http://511.alberta.ca/cameras/")
+    driver = webdriver.Firefox()
+    driver.get("http://511.alberta.ca/cameras/")
 ```

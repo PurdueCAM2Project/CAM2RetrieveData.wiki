@@ -18,4 +18,4 @@ You will be prompted to enter the username and password for the database. If you
 
 After you have successfully added your cameras, don't forget to delete your text file.
 
-Please note that the cameras you add to the database will not show up on the website right away. The above process adds the cameras to the development database but someone will need to merge this database with the public database before they are visible on the website.
+Please note that the cameras you add to the database will not show up on the website right away. The above process adds the cameras to the development database but someone will need to merge this database with the production database before they are visible on the website. Instructions on how to do that are located [here](Migrating Databases).

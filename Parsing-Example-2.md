@@ -1,0 +1,2 @@
+###Overview
+This example will walk you through how to parse a website using Selenium. Selenium is the preferred choice over Beautiful Soup when parsing a website that requires navigating through menus or loading new web pages. Basically if the website requires you to click elements on the page or enter information in order to get to the information you want, you should use Selenium. Parsing a website will require you to be at least a little familiar with HTML so brush up on that [here](http://www.w3schools.com/html/html_intro.asp)if you aren't comfortable reading HTML.

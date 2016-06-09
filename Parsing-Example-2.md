@@ -79,7 +79,7 @@ Sometimes there may be more than one element on a page that match what you're lo
 
 This [website](http://selenium-python.readthedocs.io/locating-elements.html) is a really helpful resource for understanding how to use these functions to find elements on a page using Selenium.
 
-Next we want to know how many options there are on the dropdown so that we can write a while loop that can iterate through all the options. I tried to do this with a for loop instead but every time the page changes you need to find the dropdown element again. If you notice the HTML above the options all have a tag name of "option" so we will use this to get a list of all elements with the tag name "option"
+Next we want to know how many options there are on the dropdown so that we can write a while loop that can iterate through all the options. I tried to do this with a for loop instead but every time the page changes you need to find the dropdown element again. If you notice the HTML above, the options all have a tag name of "option" so we will use this to get a list of all elements with the tag name "option"
 ```
 numOption = len(driver.find_elements_by_tag_name("option"))
 countOption = 0

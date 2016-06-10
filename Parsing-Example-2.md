@@ -193,3 +193,4 @@ def Navigate():
             countCam += 1
         countOption += 1
 ```
+###Step 4: Extracting the Data

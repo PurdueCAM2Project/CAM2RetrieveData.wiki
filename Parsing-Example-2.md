@@ -54,6 +54,8 @@ def Navigate():
     driver = webdriver.Firefox()
     driver.get("http://511.alberta.ca/cameras/")
 
+    driver.close()
+
 if __name__ == "__main__":
     Navigate()
 ```
@@ -192,6 +194,7 @@ def Navigate():
                 time.sleep(1)
             countCam += 1
         countOption += 1
+    driver.close()
 ```
 ###Step 4: Extracting the Data
 Now that you've successfully navigated through the website it's time to extract the data and print it to your output file. We're going to write a new function that will be called in each of the places marked by the comment "Get info" in the Navigate function. We will also have to put the following 2 lines near the top of the navigate function outside of any loop:
@@ -291,6 +294,7 @@ def Navigate():
                 time.sleep(1)
             countCam += 1
         countOption += 1
+    driver.close()
 
 def GetInfo(driver, coords, file):
     location = driver.find_element_by_xpath("//div[@class = 'panel-title']/h4").text

@@ -99,21 +99,47 @@ Inspect a camera option on the page like shown below.
 
 You may notice the class is "thumbnail thumbnail-camera". You can either find this element by class name or by css selector. Each camera box on this page has that same class and we want to be able to click each of them so we want a list of all elements that match this description.
 ```
-cameras = self.driver.find_elements_by_css_selector(".thumbnail.thumbnail-camera")
+cameras = driver.find_elements_by_css_selector(".thumbnail.thumbnail-camera")
 ```
 Now we want to click the first camera box, do what we need to do, go back, click the next camera box and so on until we've clicked through them all. 
 ```
 numCam = len(cameras)
 countCam = 0
 while countCam < numCam:
-    cameras = self.driver.find_elements_by_css_selector(".thumbnail.thumbnail-camera")
+    cameras = driver.find_elements_by_css_selector(".thumbnail.thumbnail-camera")
     if cameras[countCam].is_displayed():
         cameras[countCam].click()
         time.sleep(1)
-        self.driver.back()
+        driver.back()
         time.sleep(1)
     countCam += 1
 ```
 This counts the number of camera boxes on the page. The camera boxes under other dropdown menu options are also included in this count they are just hidden. Then we iterate through each camera box, check if it's displayed, if it is click on it, wait 1 second for the page to load, go back, wait a second, increment the count and repeat until all camera boxes have been clicked.
 
-The last step in navigation is to click through each of the camera angles if there are more than one. As shown above the camera angles can either be displayed on the left hand side or underneath the currently selected picture.
+The last step in navigation is to click through each of the camera angles if there are more than one. As shown above the camera angles can either be displayed on the left hand side or underneath the currently selected picture. Both variations have their own class name/css selector so we will have to check for both.
+```
+countAngles = 0
+try:
+    thumbnail = driver.find_elements_by_css_selector(".thumbnail")
+    if(len(thumbnail) == 0):
+        raise Exception('one image')
+    for angles in thumbnail:
+        countAngles += 1
+        angles.click()
+        time.sleep(1)
+        //Get info
+except:
+    try:
+        thumbnail = driver.find_elements_by_css_selector(".thumbnail.thumbnail-horizontal")
+        if(len(thumbnail) == 0):
+            raise Exception('one image')
+        for angles in thumbnail:
+            countAngles += 1
+            angles.click()
+            time.sleep(1)
+            //Get info
+    except:
+        if (countAngles == 0):
+            //Only one image, get info
+```
+The above code will try to find camera angles on the left hand side of the page. If there are no camera angles on the left hand side it will check for camera angles on the bottom of the page. If there aren't any there either then this page only has one camera, so get its information. If there are camera angles on either the left hand side or on the bottom, click through each of them and get the camera information.

@@ -199,7 +199,7 @@ Now that you've successfully navigated through the website it's time to extract 
 coords = Geocoding('Google', None)
 file = WriteToFile(False, 'list_Alberta_CA.txt')
 ```
-These initialize the file and geocoding classes for use in the GetInfo function we are about to write.
+These initialize the file and geocoding classes for use in the GetInfo function we are about to write. Now create a new function to perform your data extraction.
 ```
 def GetInfo(driver, coords, file):
 ```

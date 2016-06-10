@@ -142,4 +142,54 @@ except:
         if (countAngles == 0):
             //Only one image, get info
 ```
-The above code will try to find camera angles on the left hand side of the page. If there are no camera angles on the left hand side it will check for camera angles on the bottom of the page. If there aren't any there either then this page only has one camera, so get its information. If there are camera angles on either the left hand side or on the bottom, click through each of them and get the camera information.
+The above code will try to find camera angles on the left hand side of the page. If there are no camera angles on the left hand side it will check for camera angles on the bottom of the page. If there aren't any there either then this page only has one camera, so get its information. If there are camera angles on either the left hand side or on the bottom, click through each of them and get the camera information. Now we've gone through each part of the navigation aspect of the code so let's put it all together.
+
+```
+def Navigate():
+    driver = webdriver.Firefox()
+    driver.get("http://511.alberta.ca/cameras/")
+
+    option = Select(driver.find_element_by_id("highway_dropdown"))
+    numOption = len(driver.find_elements_by_tag_name("option"))
+    countOption = 0
+
+    while countOption < numOption:
+        option = Select(driver.find_element_by_id("highway_dropdown"))
+        option.select_by_index(countOption)
+        time.sleep(1.5)
+        cameras = driver.find_elements_by_css_selector(".thumbnail.thumbnail-camera")
+        numCam = len(cameras)
+        countCam = 0
+        while countCam < numCam:
+            cameras = driver.find_elements_by_css_selector(".thumbnail.thumbnail-camera")
+            if cameras[countCam].is_displayed():
+                cameras[countCam].click()
+                time.sleep(1)
+                countAngles = 0
+                try:
+                    thumbnail = driver.find_elements_by_css_selector(".thumbnail")
+                    if(len(thumbnail) == 0):
+                        raise Exception('one image')
+                    for angles in thumbnail:
+                        countAngles += 1
+                        angles.click()
+                        time.sleep(1)
+                        //Get info
+                except:
+                    try:
+                        thumbnail = driver.find_elements_by_css_selector(".thumbnail.thumbnail-horizontal")
+                        if(len(thumbnail) == 0):
+                            raise Exception('one image')
+                        for angles in thumbnail:
+                            countAngles += 1
+                            angles.click()
+                            time.sleep(1)
+                            //Get info
+                    except:
+                        if (countAngles == 0):
+                            //Only one image, get info
+                driver.back()
+                time.sleep(1)
+            countCam += 1
+        countOption += 1
+```

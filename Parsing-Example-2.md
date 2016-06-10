@@ -127,7 +127,7 @@ try:
         countAngles += 1
         angles.click()
         time.sleep(1)
-        //Get info
+        #Get info
 except:
     try:
         thumbnail = driver.find_elements_by_css_selector(".thumbnail.thumbnail-horizontal")
@@ -137,10 +137,10 @@ except:
             countAngles += 1
             angles.click()
             time.sleep(1)
-            //Get info
+            #Get info
     except:
         if (countAngles == 0):
-            //Only one image, get info
+            #Only one image, get info
 ```
 The above code will try to find camera angles on the left hand side of the page. If there are no camera angles on the left hand side it will check for camera angles on the bottom of the page. If there aren't any there either then this page only has one camera, so get its information. If there are camera angles on either the left hand side or on the bottom, click through each of them and get the camera information. Now we've gone through each part of the navigation aspect of the code so let's put it all together.
 
@@ -174,7 +174,7 @@ def Navigate():
                         countAngles += 1
                         angles.click()
                         time.sleep(1)
-                        //Get info
+                        #Get info
                 except:
                     try:
                         thumbnail = driver.find_elements_by_css_selector(".thumbnail.thumbnail-horizontal")
@@ -184,10 +184,10 @@ def Navigate():
                             countAngles += 1
                             angles.click()
                             time.sleep(1)
-                            //Get info
+                            #Get info
                     except:
                         if (countAngles == 0):
-                            //Only one image, get info
+                            #Only one image, get info
                 driver.back()
                 time.sleep(1)
             countCam += 1
@@ -217,3 +217,14 @@ Now we need to extract the URL of the image. Again looking at the HTML above we 
 url = urllib.quote(driver.find_element_by_xpath("//div[@id = 'displayImageContainer']/img").get_attribute("src"), safe = ':?,=/&')
 ```
 We first find the element through the xpath, then get the attribute "src" which is the actual link and we specify certain characters to be "safe", as in take them literally not as special characters.
+
+Next we need to find the latitude and longitude coordinates. 
+```
+coords = Geocoding('Google', None)
+file = WriteToFile(False, 'list_Alberta_CA.txt')
+try:
+    coords.locateCoords(location, city, "", "CA")
+    file.writeInfo("CA", "", coords.city, url, coords.latitude, coords.longitude)
+except:
+    pass    
+```

@@ -91,13 +91,13 @@ We will now configure your account on the development server and setup some an s
 With Github access working, you can checkout the code.  In your home directory run the following command:
 
 ```
-git clone -b development github:luyunghsiang/BigData.git
+git clone -b development github:luyunghsiang/NetworkCameras.git
 ```
 
 Troubleshooting:
 
 ```
-    Cloning into 'BigData'...
+    Cloning into 'NetworkCameras'...
     error: Malformed value for push.default: simple
     error: Must be one of nothing, matching, tracking or current.
     fatal: bad config file line 6 in /home/<username>/.gitconfig

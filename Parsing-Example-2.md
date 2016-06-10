@@ -92,3 +92,28 @@ while countOption < numOption:
     countOption += 1
 ```
 The above code will find the number of options on the dropdown, click the first option, wait 1.5 seconds to allow the page to load, click the second option, wait 1.5 seconds to allow the page to load and so on until all options have been clicked. Now that you've successfully navigated through all the dropdown menu options we will now navigate through each camera option on each page.
+
+Inspect a camera option on the page like shown below.
+
+![CameraPage3.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/5. Inspect_camera.png)
+
+You may notice the class is "thumbnail thumbnail-camera". You can either find this element by class name or by css selector. Each camera box on this page has that same class and we want to be able to click each of them so we want a list of all elements that match this description.
+```
+cameras = self.driver.find_elements_by_css_selector(".thumbnail.thumbnail-camera")
+```
+Now we want to click the first camera box, do what we need to do, go back, click the next camera box and so on until we've clicked through them all. 
+```
+numCam = len(cameras)
+countCam = 0
+while countCam < numCam:
+    cameras = self.driver.find_elements_by_css_selector(".thumbnail.thumbnail-camera")
+    if cameras[countCam].is_displayed():
+        cameras[countCam].click()
+        time.sleep(1)
+        self.driver.back()
+        time.sleep(1)
+    countCam += 1
+```
+This counts the number of camera boxes on the page. The camera boxes under other dropdown menu options are also included in this count they are just hidden. Then we iterate through each camera box, check if it's displayed, if it is click on it, wait 1 second for the page to load, go back, wait a second, increment the count and repeat until all camera boxes have been clicked.
+
+The last step in navigation is to click through each of the camera angles if there are more than one. As shown above the camera angles can either be displayed on the left hand side or underneath the currently selected picture.

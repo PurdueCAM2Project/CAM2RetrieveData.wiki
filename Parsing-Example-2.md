@@ -312,6 +312,6 @@ if __name__ == "__main__":
 Congrats you have just learned how to parse a website using Selenium! Always check your output file to ensure everything looks good before you attempt to add your cameras to the database. Once you have verified it works as expected you are ready to [add your cameras to the database](Adding Cameras to the Database).
 
 ###Resources
-[Locating Elements with Selenium](http://selenium-python.readthedocs.io/locating-elements.html)
-[Geopy Documentation](https://geopy.readthedocs.io/en/1.10.0/)
-[How to Use the Geocoder](https://github.com/luyunghsiang/NetworkCameras/wiki/How%20to%20Use%20the%20Geocoder)
+* [Locating Elements with Selenium](http://selenium-python.readthedocs.io/locating-elements.html)
+* [Geopy Documentation](https://geopy.readthedocs.io/en/1.10.0/)
+* [How to Use the Geocoder](https://github.com/luyunghsiang/NetworkCameras/wiki/How%20to%20Use%20the%20Geocoder)

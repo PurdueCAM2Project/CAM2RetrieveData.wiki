@@ -194,3 +194,26 @@ def Navigate():
         countOption += 1
 ```
 ###Step 4: Extracting the Data
+Now that you've successfully navigated through the website it's time to extract the data and print it to your output file. We're going to write a new function that will be called in each of the places marked by the comment "Get info" in the Navigate function.
+
+```
+def GetInfo():
+```
+Let's take a look at the page and see where we need to get our information from.
+
+![CameraPage4.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/6. Inspect_camera_2.png)
+
+Looks like the location is under the class "panel-title" with the "h4" tag. We can locate this element through the xpath.
+```
+location = driver.find_element_by_xpath("//div[@class = 'panel-title']/h4").text
+city = driver.find_element_by_xpath("//div[@class = 'panel-title']/h4/small").text
+location = location.replace(city, "")
+city = city.replace("Near", "")
+```
+Take a look at the [documentation](http://selenium-python.readthedocs.io/locating-elements.html) to better understand how the xpath works. But basically what this is doing is storing the entire line into 'location', storing the small text into 'city', removing the small text from location and then removing the word "Near" from city. Now you have two separate variables one with the location (big text) and one with the city minus "Near" (small text).
+
+Now we need to extract the URL of the image. Again looking at the HTML above we see that the URL of the image is found under the id 'displayImageContainer' and tag name 'img'. We will use the following line to get the URL.
+```
+url = urllib.quote(driver.find_element_by_xpath("//div[@id = 'displayImageContainer']/img").get_attribute("src"), safe = ':?,=/&')
+```
+We first find the element through the xpath, then get the attribute "src" which is the actual link and we specify certain characters to be "safe", as in take them literally not as special characters.

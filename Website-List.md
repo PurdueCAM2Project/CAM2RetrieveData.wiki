@@ -47,7 +47,7 @@ When you find websites that have not been parsed yet, post them here and write a
 #### North America
 * [www.az511.gov](http://www.az511.gov/adot/files/cameras/) - Location information not helpful
 * [www.dot.ca.gov](http://www.dot.ca.gov/research/its/cctv/d10/mobile.htm) -Location information not helpful
-* [its.dtop.gov.pr](http://its.dtop.gov.pr/en/TrafficCameras.aspx?AspxAutoDetectCookieSupport=1)
+* [its.dtop.gov.pr](http://its.dtop.gov.pr/en/TrafficCameras.aspx?AspxAutoDetectCookieSupport=1) - working on
 * [pws.trafficwise.org](http://pws.trafficwise.org/pws/)
 * [www1.toronto.ca](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=83f6e69ae554e410VgnVCM10000071d60f89RCRD&camera=true)
 

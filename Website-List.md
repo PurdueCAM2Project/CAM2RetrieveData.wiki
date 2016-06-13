@@ -50,6 +50,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [its.dtop.gov.pr](http://its.dtop.gov.pr/en/TrafficCameras.aspx?AspxAutoDetectCookieSupport=1) - working on
 * [pws.trafficwise.org](http://pws.trafficwise.org/pws/)
 * [www1.toronto.ca](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=83f6e69ae554e410VgnVCM10000071d60f89RCRD&camera=true)
+* [mdotnetpublic.state.mi.us](http://mdotnetpublic.state.mi.us/drive/) - Working on it (Thomas)
 
 #### South America
 #### Europe

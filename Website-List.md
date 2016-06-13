@@ -30,6 +30,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 #### Asia
 
 #### Africa
+* [www.i-traffic.co.za](https://www.i-traffic.co.za/traffic/map.aspx?region=wc)
 
 #### Oceania
 * [www.tmr.qld.gov.au](http://www.tmr.qld.gov.au/Traffic-cameras-by-location.aspx)
@@ -58,8 +59,6 @@ When you find websites that have not been parsed yet, post them here and write a
 
 #### Asia
 #### Africa
-* [www.i-traffic.co.za](https://www.i-traffic.co.za/traffic/map.aspx?region=wc)
-
 #### Oceania
 #### Worldwide
 * [travel-cam.net](http://travel-cam.net/en) - Some pages are broken, need permission to use

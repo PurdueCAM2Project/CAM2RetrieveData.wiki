@@ -16,5 +16,5 @@ Now that you're equipped with the basics, time to get to work!
 10. [Using the Geocoder](How to Use the Geocoder)
 11. [Access Root Password](Root Password)
 12. [Adding Cameras to Database](Adding Cameras to the Database)
-13. [Migrate Camera Data from the Development machine to the Production Machine](Migrating Databases)
+13. [Migrate Camera Data from the Development Machine to the Production Machine](Migrating Databases)
 

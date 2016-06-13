@@ -56,7 +56,6 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www.svz-bw.de](http://www.svz-bw.de/verkehrskameras.html#filter_bereich=ALL&filter_strasse=ALL&showresult=1&)
 * [www.webcamsinnorway.com](http://www.webcamsinnorway.com/) - Need Permission
 * [ge.ch](http://ge.ch/infomobilite/)
-* [wxyzwebcams.com](http://wxyzwebcams.com/)
 
 #### Asia
 #### Africa
@@ -64,3 +63,4 @@ When you find websites that have not been parsed yet, post them here and write a
 #### Worldwide
 * [travel-cam.net](http://travel-cam.net/en) - Some pages are broken, need permission to use
 * [eisenbahnlivecam.de](http://eisenbahnlivecam.de/) - Waiting for Permission
+* [wxyzwebcams.com](http://wxyzwebcams.com/) - Need Permission

@@ -29,7 +29,6 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.verkehr.rlp.de](http://www.verkehr.rlp.de/index.php?lang=20&menu1=50&menu2=10&menu3=)
 * [www.dpp.cz](http://www.dpp.cz/en/webcams/)
 * [en.swisswebcams.ch](http://en.swisswebcams.ch/verzeichnis/traffic/schweiz/beliebt)
-* [www.svz-bw.de](http://www.svz-bw.de/verkehrskameras.html#filter_bereich=ALL&filter_strasse=ALL&showresult=1&) - Finished but nothing parsed due to failure of geocoding part
 
 
 #### Asia
@@ -71,6 +70,8 @@ When you find websites that have not been parsed yet, post them here and write a
 #### Europe
 * [www.webcamsinnorway.com](http://www.webcamsinnorway.com/) - Need Permission
 * [ge.ch](http://ge.ch/infomobilite/)
+* [www.svz-bw.de](http://www.svz-bw.de/verkehrskameras.html#filter_bereich=ALL&filter_strasse=ALL&showresult=1&) - Working on it (Sanghyun)
+
 
 #### Asia
 #### Africa

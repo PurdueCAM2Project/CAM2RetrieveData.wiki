@@ -67,7 +67,7 @@ When you find websites that have not been parsed yet, post them here and write a
 
 #### South America
 #### Europe
-* [www.svz-bw.de](http://www.svz-bw.de/verkehrskameras.html#filter_bereich=ALL&filter_strasse=ALL&showresult=1&) - Working on it (Sanghyun)
+* [www.svz-bw.de](http://www.svz-bw.de/verkehrskameras.html#filter_bereich=ALL&filter_strasse=ALL&showresult=1&) - Finished but nothing parsed due to failure of geocoding part
 * [www.webcamsinnorway.com](http://www.webcamsinnorway.com/) - Need Permission
 * [ge.ch](http://ge.ch/infomobilite/)
 

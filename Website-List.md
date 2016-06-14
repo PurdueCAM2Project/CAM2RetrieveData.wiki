@@ -21,6 +21,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.ilikephilly.com](http://www.ilikephilly.com/traffic/)
 * [www.nyctmc.org](http://nyctmc.org/)
 * [its.dtop.gov.pr](http://its.dtop.gov.pr/en/TrafficCameras.aspx?AspxAutoDetectCookieSupport=1)
+* [nmroads.com](http://nmroads.com/mapIndex_04211601.html#)
 
 #### South America 
 
@@ -51,7 +52,6 @@ When you find websites that have not been parsed yet, post them here and write a
 * [pws.trafficwise.org](http://pws.trafficwise.org/pws/)
 * [www1.toronto.ca](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=83f6e69ae554e410VgnVCM10000071d60f89RCRD&camera=true)
 * [mdotnetpublic.state.mi.us](http://mdotnetpublic.state.mi.us/drive/) - Started but can't figure out how to click the camera icons without zooming in (Thomas)
-* [nmroads.com](http://nmroads.com/mapIndex_04211601.html#) - Working on it (Thomas)
 * [www.utahcommuterlink.com](http://www.utahcommuterlink.com/)
 * [lb.511.idaho.gov](http://lb.511.idaho.gov/idlb/cameras/routeselect.jsf?view=state&textOnly=false)
 * [rwis.mdt.mt.gov](http://rwis.mdt.mt.gov/scanweb/SWFrame.asp?Pageid=CamSummary&Units=English&Groupid=150000&Siteid=&Senid=&Wxid=&Mapid=&DisplayClass=Java&SenType=All&HEndDate=&Zoneid=&Mode=&Sprayerid=&Dvid=&CD=3%2F10%2F2006+6%3A39%3A58+AM)

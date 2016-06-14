@@ -50,7 +50,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www.dot.ca.gov](http://www.dot.ca.gov/research/its/cctv/d10/mobile.htm) -Location information not helpful
 * [pws.trafficwise.org](http://pws.trafficwise.org/pws/)
 * [www1.toronto.ca](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=83f6e69ae554e410VgnVCM10000071d60f89RCRD&camera=true)
-* [mdotnetpublic.state.mi.us](http://mdotnetpublic.state.mi.us/drive/) - Can't figure out how to click the camera icons without zooming in
+* [mdotnetpublic.state.mi.us](http://mdotnetpublic.state.mi.us/drive/) - Started but can't figure out how to click the camera icons without zooming in (Thomas)
 * [nmroads.com](http://nmroads.com/mapIndex_04211601.html#)
 * [www.utahcommuterlink.com](http://www.utahcommuterlink.com/)
 * [lb.511.idaho.gov](http://lb.511.idaho.gov/idlb/cameras/routeselect.jsf?view=state&textOnly=false)

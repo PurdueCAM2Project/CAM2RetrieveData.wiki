@@ -15,7 +15,7 @@ Geopy allows you to use many different geocoding APIs. You can experiment with d
 
 First you will need to import geopy into any script you want to use it in:   
 ```
-from geocoders.geopy import GoogleV3
+from geopy.geocoders import GoogleV3
 ```  
 If you want to use a different geocoder you would replace "GoogleV3" with the name of another geocoder such as "Nominatim"
 

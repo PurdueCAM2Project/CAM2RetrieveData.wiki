@@ -22,6 +22,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.nyctmc.org](http://nyctmc.org/)
 * [its.dtop.gov.pr](http://its.dtop.gov.pr/en/TrafficCameras.aspx?AspxAutoDetectCookieSupport=1)
 * [nmroads.com](http://nmroads.com/mapIndex_04211601.html#)
+* [lb.511.idaho.gov](http://lb.511.idaho.gov/idlb/cameras/routeselect.jsf?view=state&textOnly=false) - working on it
 
 #### South America 
 
@@ -54,7 +55,6 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www1.toronto.ca](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=83f6e69ae554e410VgnVCM10000071d60f89RCRD&camera=true)
 * [mdotnetpublic.state.mi.us](http://mdotnetpublic.state.mi.us/drive/) - Started but can't figure out how to click the camera icons without zooming in (Thomas)
 * [www.utahcommuterlink.com](http://www.utahcommuterlink.com/) - Working on it (Thomas)
-* [lb.511.idaho.gov](http://lb.511.idaho.gov/idlb/cameras/routeselect.jsf?view=state&textOnly=false) - working on it (Sanghyun)
 * [rwis.mdt.mt.gov](http://rwis.mdt.mt.gov/scanweb/SWFrame.asp?Pageid=CamSummary&Units=English&Groupid=150000&Siteid=&Senid=&Wxid=&Mapid=&DisplayClass=Java&SenType=All&HEndDate=&Zoneid=&Mode=&Sprayerid=&Dvid=&CD=3%2F10%2F2006+6%3A39%3A58+AM)
 * [www.wyoroad.info](http://www.wyoroad.info/highway/webcameras/webcameras.html)
 * [www.dot.nd.gov](http://www.dot.nd.gov/travel-info-v2/)

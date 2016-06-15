@@ -22,7 +22,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.nyctmc.org](http://nyctmc.org/)
 * [its.dtop.gov.pr](http://its.dtop.gov.pr/en/TrafficCameras.aspx?AspxAutoDetectCookieSupport=1)
 * [nmroads.com](http://nmroads.com/mapIndex_04211601.html#)
-* [lb.511.idaho.gov](http://lb.511.idaho.gov/idlb/cameras/routeselect.jsf?view=state&textOnly=false) - working on it
+* [lb.511.idaho.gov](http://lb.511.idaho.gov/idlb/cameras/routeselect.jsf?view=state&textOnly=false)
 
 #### South America 
 

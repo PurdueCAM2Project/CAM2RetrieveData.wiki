@@ -58,7 +58,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [mdotnetpublic.state.mi.us](http://mdotnetpublic.state.mi.us/drive/) - Started but can't figure out how to click the camera icons without zooming in (Thomas)
 * [rwis.mdt.mt.gov](http://rwis.mdt.mt.gov/scanweb/SWFrame.asp?Pageid=CamSummary&Units=English&Groupid=150000&Siteid=&Senid=&Wxid=&Mapid=&DisplayClass=Java&SenType=All&HEndDate=&Zoneid=&Mode=&Sprayerid=&Dvid=&CD=3%2F10%2F2006+6%3A39%3A58+AM) - URL changes based on time (Thomas)
 * [www.dot.nd.gov](http://www.dot.nd.gov/travel-info-v2/) - Working on it (Thomas)
-* [www.safetravelusa.com](http://www.safetravelusa.com/sd/cameras/)
+* [www.safetravelusa.com](http://www.safetravelusa.com/sd/cameras/) - working on it (Sanghyun)
 * [hb.511.nebraska.gov](http://hb.511.nebraska.gov/#cameras/search?layers=cameras&timeFrame=TODAY)
 * [www.oktraffic.org/](http://www.oktraffic.org/cameras/camdetails.php?fname=10_72_30_16.jpg)
 * [lb.511ia.org](http://lb.511ia.org/ialb/cameras/routeselect.jsf)

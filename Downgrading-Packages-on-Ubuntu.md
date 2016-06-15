@@ -1,5 +1,5 @@
 ##Downgrading Packages on Server
-Occasionally, some programs might be buggy or break some plugins after upgrading to newer versions. Here is how you will downgrade to the older version if needed. The server runs on Ubuntu, so here steps should apply to Ubuntu distributions. Here we're using the Firefox browser as an example.
+Occasionally, some programs might be buggy or break some plugins after upgrading to newer versions. Here is how you will downgrade to the older version if needed. The server runs on Ubuntu, so here steps should apply to Ubuntu distributions. Here we're using the Firefox browser as an example. <br>**CAVEAT: Downgrading an individual package is usually not recommended. You might run into compatibility issues or risk breaking other programs that share the same dependencies. If so, you could install using a snap package such that it comes with its own dependencies. Only install through snap packages when necessary or else you will have unnecessary duplicates of dependencies.** 
   
 ####Step 1: Remove unwanted package
 ```
@@ -7,7 +7,7 @@ sudo apt-get purge firefox
 ```
 
 ####Step 2: Get a .deb file
-Search online for a .deb file of the version that you need and download the package using
+Search online for a .deb file of the version that you need and download the package using. You won't use `apt-get` because the repository would have only the latest version. Also, some other Linux distros would retain a snapshot of the previous version on your local package manager cache. You can reinstall using that as well.
 ```
 wget <package_url>
 ```

@@ -27,6 +27,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.utahcommuterlink.com](http://www.utahcommuterlink.com/)
 * [www.safetravelusa.com](http://www.safetravelusa.com/sd/cameras/)
 * [www.dot.nd.gov](http://www.dot.nd.gov/travel-info-v2/)
+* [www.modot.org](http://www.modot.org/mobileweb/trafficcam.html)
 
 #### South America 
 
@@ -62,7 +63,6 @@ When you find websites that have not been parsed yet, post them here and write a
 * [hb.511.nebraska.gov](http://hb.511.nebraska.gov/#cameras/search?layers=cameras&timeFrame=TODAY)
 * [www.oktraffic.org/](http://www.oktraffic.org/cameras/camdetails.php?fname=10_72_30_16.jpg) - image URL keeps changing
 * [lb.511ia.org](http://lb.511ia.org/ialb/cameras/routeselect.jsf) - working on it (Sanghyun)
-* [www.modot.org](http://www.modot.org/mobileweb/trafficcam.html) -Working on it (Thomas)
 * [www.wsoctv.com](http://www.wsoctv.com/traffic/nc-cams)
 * [http://newengland511.org/](http://newengland511.org/)
 

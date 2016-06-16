@@ -25,7 +25,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [lb.511.idaho.gov](http://lb.511.idaho.gov/idlb/cameras/routeselect.jsf?view=state&textOnly=false)
 * [www.wyoroad.info](http://www.wyoroad.info/highway/webcameras/webcameras.html)
 * [www.utahcommuterlink.com](http://www.utahcommuterlink.com/)
-* [www.safetravelusa.com](http://www.safetravelusa.com/sd/cameras/) - working on it (Sanghyun)
+* [www.safetravelusa.com](http://www.safetravelusa.com/sd/cameras/)
 
 #### South America 
 

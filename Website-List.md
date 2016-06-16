@@ -61,7 +61,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www.dot.nd.gov](http://www.dot.nd.gov/travel-info-v2/) - Working on it (Thomas)
 * [hb.511.nebraska.gov](http://hb.511.nebraska.gov/#cameras/search?layers=cameras&timeFrame=TODAY)
 * [www.oktraffic.org/](http://www.oktraffic.org/cameras/camdetails.php?fname=10_72_30_16.jpg) - image URL keeps changing
-* [lb.511ia.org](http://lb.511ia.org/ialb/cameras/routeselect.jsf)
+* [lb.511ia.org](http://lb.511ia.org/ialb/cameras/routeselect.jsf) - working on it (Sanghyun)
 * [www.modot.org](http://www.modot.org/mobileweb/trafficcam.html)
 * [www.wsoctv.com](http://www.wsoctv.com/traffic/nc-cams)
 * [http://newengland511.org/](http://newengland511.org/)

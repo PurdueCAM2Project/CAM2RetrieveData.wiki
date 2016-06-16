@@ -28,7 +28,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.safetravelusa.com](http://www.safetravelusa.com/sd/cameras/)
 * [www.dot.nd.gov](http://www.dot.nd.gov/travel-info-v2/)
 * [www.modot.org](http://www.modot.org/mobileweb/trafficcam.html)
-* [lb.511ia.org](http://lb.511ia.org/ialb/cameras/routeselect.jsf) - working on it (Sanghyun)
+* [lb.511ia.org](http://lb.511ia.org/ialb/cameras/routeselect.jsf)
 
 #### South America 
 

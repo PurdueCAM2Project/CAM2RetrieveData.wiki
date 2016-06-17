@@ -29,6 +29,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.dot.nd.gov](http://www.dot.nd.gov/travel-info-v2/)
 * [www.modot.org](http://www.modot.org/mobileweb/trafficcam.html)
 * [lb.511ia.org](http://lb.511ia.org/ialb/cameras/routeselect.jsf)
+* [hb.511.nebraska.gov](http://hb.511.nebraska.gov/#cameras/search?layers=cameras&timeFrame=TODAY)
 
 #### South America 
 
@@ -61,7 +62,6 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www1.toronto.ca](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=83f6e69ae554e410VgnVCM10000071d60f89RCRD&camera=true)
 * [mdotnetpublic.state.mi.us](http://mdotnetpublic.state.mi.us/drive/) - Started but can't figure out how to click the camera icons without zooming in (Thomas)
 * [rwis.mdt.mt.gov](http://rwis.mdt.mt.gov/scanweb/SWFrame.asp?Pageid=CamSummary&Units=English&Groupid=150000&Siteid=&Senid=&Wxid=&Mapid=&DisplayClass=Java&SenType=All&HEndDate=&Zoneid=&Mode=&Sprayerid=&Dvid=&CD=3%2F10%2F2006+6%3A39%3A58+AM) - URL changes based on time (Thomas)
-* [hb.511.nebraska.gov](http://hb.511.nebraska.gov/#cameras/search?layers=cameras&timeFrame=TODAY) - Working on it (Thomas)
 * [www.oktraffic.org/](http://www.oktraffic.org/cameras/camdetails.php?fname=10_72_30_16.jpg) - image URL keeps changing
 * [www.wsoctv.com](http://www.wsoctv.com/traffic/nc-cams) - Working on it (Sanghyun)
 * [http://newengland511.org/](http://newengland511.org/)

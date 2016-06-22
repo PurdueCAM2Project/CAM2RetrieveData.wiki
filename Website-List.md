@@ -30,7 +30,8 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.modot.org](http://www.modot.org/mobileweb/trafficcam.html)
 * [lb.511ia.org](http://lb.511ia.org/ialb/cameras/routeselect.jsf)
 * [hb.511.nebraska.gov](http://hb.511.nebraska.gov/#cameras/search?layers=cameras&timeFrame=TODAY)
-* [http://tmc.baycountyfl.gov/](http://tmc.baycountyfl.gov/)
+* [tmc.baycountyfl.gov/](http://tmc.baycountyfl.gov/)
+* [www.seattle.gov](http://www.seattle.gov/trafficcams/)
 
 #### South America 
 

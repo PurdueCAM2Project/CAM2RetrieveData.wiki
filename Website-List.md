@@ -32,6 +32,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [hb.511.nebraska.gov](http://hb.511.nebraska.gov/#cameras/search?layers=cameras&timeFrame=TODAY)
 * [tmc.baycountyfl.gov/](http://tmc.baycountyfl.gov/)
 * [www.seattle.gov](http://www.seattle.gov/trafficcams/)
+* [http://www2.gnb.ca/](http://www2.gnb.ca/content/gnb/en/departments/dti/highways_roads/content/highway_cameras/nb_cameras.html)
 
 #### South America 
 
@@ -67,7 +68,6 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www.oktraffic.org/](http://www.oktraffic.org/cameras/camdetails.php?fname=10_72_30_16.jpg) - image URL keeps changing
 * [www.wsoctv.com](http://www.wsoctv.com/traffic/nc-cams) - Started but can't figure out how to click the camera icons. Selenium mis-click them. The script is NorthCarolina_wsoctv.py (Sanghyun)
 * [http://newengland511.org/](http://newengland511.org/)
-* [http://www2.gnb.ca/](http://www2.gnb.ca/content/gnb/en/departments/dti/highways_roads/content/highway_cameras/nb_cameras.html) - working on it (Sanghyun)
 
 #### South America
 #### Europe

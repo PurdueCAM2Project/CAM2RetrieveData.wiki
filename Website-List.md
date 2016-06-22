@@ -79,6 +79,7 @@ When you find websites that have not been parsed yet, post them here and write a
 #### Africa
 #### Oceania
 * [http://www.weathercamnetwork.com.au/index.html](http://www.weathercamnetwork.com.au/index.html)
+
 #### Worldwide
 * [travel-cam.net](http://travel-cam.net/en) - Some pages are broken, need permission to use
 * [eisenbahnlivecam.de](http://eisenbahnlivecam.de/) - Waiting for Permission

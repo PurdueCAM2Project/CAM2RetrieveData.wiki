@@ -66,6 +66,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www.oktraffic.org/](http://www.oktraffic.org/cameras/camdetails.php?fname=10_72_30_16.jpg) - image URL keeps changing
 * [www.wsoctv.com](http://www.wsoctv.com/traffic/nc-cams) - Started but can't figure out how to click the camera icons. Selenium mis-click them. The script is NorthCarolina_wsoctv.py (Sanghyun)
 * [http://newengland511.org/](http://newengland511.org/)
+* [http://www.seattle.gov/trafficcams/](http://www.seattle.gov/trafficcams/) - working on it (Sanghyun)
 
 
 #### South America

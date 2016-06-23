@@ -33,6 +33,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [tmc.baycountyfl.gov/](http://tmc.baycountyfl.gov/)
 * [www.seattle.gov](http://www.seattle.gov/trafficcams/)
 * [http://www2.gnb.ca/](http://www2.gnb.ca/content/gnb/en/departments/dti/highways_roads/content/highway_cameras/nb_cameras.html)
+* [http://www.weathercamnetwork.com.au/index.html](http://www.weathercamnetwork.com.au/index.html)
 
 #### South America 
 

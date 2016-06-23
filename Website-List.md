@@ -75,6 +75,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www.webcamsinnorway.com](http://www.webcamsinnorway.com/) - Need Permission
 * [ge.ch](http://ge.ch/infomobilite/)
 * [www.svz-bw.de](http://www.svz-bw.de/verkehrskameras.html#filter_bereich=ALL&filter_strasse=ALL&showresult=1&) - image URL keeps changing
+* [http://www.asfinag.at/webcams](http://www.asfinag.at/webcams) - working on it (Sanghyun)
 
 #### Asia
 #### Africa

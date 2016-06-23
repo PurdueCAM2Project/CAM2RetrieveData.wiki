@@ -33,7 +33,6 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [tmc.baycountyfl.gov/](http://tmc.baycountyfl.gov/)
 * [www.seattle.gov](http://www.seattle.gov/trafficcams/)
 * [http://www2.gnb.ca/](http://www2.gnb.ca/content/gnb/en/departments/dti/highways_roads/content/highway_cameras/nb_cameras.html)
-* [http://www.weathercamnetwork.com.au/index.html](http://www.weathercamnetwork.com.au/index.html)
 
 #### South America 
 
@@ -51,6 +50,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 #### Oceania
 * [www.tmr.qld.gov.au](http://www.tmr.qld.gov.au/Traffic-cameras-by-location.aspx)
 * [data.livetraffic.com](http://data.livetraffic.com/cameras/traffic-cam.json)
+* [http://www.weathercamnetwork.com.au/index.html](http://www.weathercamnetwork.com.au/index.html)
 
 #### Worldwide
 * [www.Snoweye.com](http://www.snoweye.com/)  
@@ -79,7 +79,6 @@ When you find websites that have not been parsed yet, post them here and write a
 #### Asia
 #### Africa
 #### Oceania
-* [http://www.weathercamnetwork.com.au](http://www.weathercamnetwork.com.au/index.html) - working on it (Sanghyun)
 
 #### Worldwide
 * [travel-cam.net](http://travel-cam.net/en) - Some pages are broken, need permission to use

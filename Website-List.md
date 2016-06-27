@@ -34,6 +34,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.seattle.gov](http://www.seattle.gov/trafficcams/)
 * [http://www2.gnb.ca/](http://www2.gnb.ca/content/gnb/en/departments/dti/highways_roads/content/highway_cameras/nb_cameras.html)
 * [http://newengland511.org/](http://newengland511.org/)
+* [mb.511la.org](http://mb.511la.org/la3g/)
 
 #### South America 
 
@@ -69,7 +70,6 @@ When you find websites that have not been parsed yet, post them here and write a
 * [rwis.mdt.mt.gov](http://rwis.mdt.mt.gov/scanweb/SWFrame.asp?Pageid=CamSummary&Units=English&Groupid=150000&Siteid=&Senid=&Wxid=&Mapid=&DisplayClass=Java&SenType=All&HEndDate=&Zoneid=&Mode=&Sprayerid=&Dvid=&CD=3%2F10%2F2006+6%3A39%3A58+AM) - URL changes based on time (Thomas)
 * [www.oktraffic.org/](http://www.oktraffic.org/cameras/camdetails.php?fname=10_72_30_16.jpg) - image URL keeps changing
 * [www.wsoctv.com](http://www.wsoctv.com/traffic/nc-cams) - Started but can't figure out how to click the camera icons. Selenium mis-click them. The script is NorthCarolina_wsoctv.py (Sanghyun)
-* [mb.511la.org](http://mb.511la.org/la3g/) - Working on it (Thomas)
 
 #### South America
 #### Europe

@@ -59,6 +59,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.Snoweye.com](http://www.snoweye.com/)  
 * [www.WeatherUnderground.com](http://www.WeatherUnderground.com)  
 * [www.Webcams.travel](http://www.Webcams.travel)  
+* [http://www.insecam.org](http://www.insecam.org)
 
 ## Not Yet Parsed
 When you find websites that have not been parsed yet, post them here and write a note about its status (e.g. working on it, too difficult, etc.) Don't forget to update this page if anything changes.
@@ -88,4 +89,3 @@ When you find websites that have not been parsed yet, post them here and write a
 * [eisenbahnlivecam.de](http://eisenbahnlivecam.de/) - Waiting for Permission
 * [wxyzwebcams.com](http://wxyzwebcams.com/) - Need Permission
 * [http://worldcam.eu/](http://worldcam.eu/) - Need Permission
-* [http://www.insecam.org](http://www.insecam.org) - working on it (Sanghyun)

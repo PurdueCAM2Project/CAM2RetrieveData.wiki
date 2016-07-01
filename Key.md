@@ -42,9 +42,13 @@ If you have the error "Permission denied", try the following procedures:
 1. In your home directory, type 
     vi .bashrc
 ```
+```
 2. Open that .bashrc, create a new alias by typing any_name_you_want="ssh username@ee220cpc2.ecn.purdue.edu -p23432"
+```
 ```
 3. Save it and then type 
     source .bashrc
 ```
+```
 4. You should now ssh to the server just by typing any_name_you_want you created in step 2 and click enter.
+```

@@ -11,11 +11,13 @@ sudo passwd <username>
 ### Step 2: Development Server Setup
 We will now configure your account on the development server and setup some an ssh key to access Github and the Cam2 source code.
 
-1. Log into the ee220 machine.  We will use ssh via a command line to do this.  When prompted for the password, enter "password".
+1. Log into the ee220 machine.  We will use ssh via a command line to do this.  When prompted for the password, enter "password". 
+`-X` (X forwarding) is optional if you have trouble with browsers not running when testing selenium based code
 
  ```bash
- ssh <username>@ee220cpc2.ecn.purdue.edu -p 23432
+ ssh -X <username>@ee220cpc2.ecn.purdue.edu -p 23432
  ```
+
 2. Now, change your password using the `passwd` command.
 
  ```

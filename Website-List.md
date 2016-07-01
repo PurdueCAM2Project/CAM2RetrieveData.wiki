@@ -38,6 +38,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [goakamai.org](http://goakamai.org/icx/pages/cameras.aspx)
 * [gis.redmond.gov](http://gis.redmond.gov/traffic/)
 * [www.talgov.com](https://www.talgov.com/you/you-traffic-cameras.aspx)
+* [www.trafficcameras.com](http://www.trafficcameras.com)
 
 #### South America 
 

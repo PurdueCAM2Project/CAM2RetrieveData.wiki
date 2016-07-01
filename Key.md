@@ -43,7 +43,7 @@ If you have the error "Permission denied", try the following procedures:
     vi .bashrc
 ```
 ```
-2. Open that .bashrc, create a new alias by typing any_name_you_want="ssh username@ee220cpc2.ecn.purdue.edu -p23432"
+2. Open that .bashrc and then create a new alias by typing any_name_you_want="ssh username@ee220cpc2.ecn.purdue.edu -p23432"
 ```
 ```
 3. Save it and then type 

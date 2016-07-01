@@ -38,17 +38,14 @@ To test that this worked, the following command will let you log into the machin
 You can log out by typing exit. You should now have two keys, one from your machine to the development server, and one from the development server to github. You can use the first one to log into the development server as in the step above and the second one will function behind the scenes when you do things like git push or git pull.
 
 If you have the error "Permission denied", try the following procedures:
+
+1. In your home directory, type 
 ```
-In your home directory, type 
     vi .bashrc
 ```
-```
-Open that .bashrc, create a new alias by typing any_name_you_want="ssh username@ee220cpc2.ecn.purdue.edu -p23432"
-```
-```
+2. Open that .bashrc, create a new alias by typing any_name_you_want="ssh username@ee220cpc2.ecn.purdue.edu -p23432"
 3. Save it and then type 
-    source .bashrc
 ```
+   source .bashrc
 ```
 4. You should now ssh to the server just by typing any_name_you_want you created in step 2 and click enter.
-```

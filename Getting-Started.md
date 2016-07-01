@@ -7,7 +7,7 @@ Cam2 is a large project that has evolved many times and been worked on by many p
 4. [Coding Standards and Requirements](Coding Standards and Requirements)
 5. [Database Navigation](Navigating the Database)
 6. [Documentation/Resources](Resources)
-7. [Set up your key]
+7. [Set up your key](Key)
 
 Now that you're equipped with the basics, time to get to work!
 

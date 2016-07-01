@@ -47,7 +47,3 @@ The diagram below explains everything that goes in between you writing code till
 Other general information:
 * some old parsing scripts that no longer work could probably be due to changes on the websites
 * cron runs on the public server periodically to check if existing links are working properly
-* if you have trouble with browsers not running when testing selenium based code, try X forwarding by doing this when you login:
-```
-ssh -X <username>@ee220cpc2.ecn.purdue.edu -p 23432
-```

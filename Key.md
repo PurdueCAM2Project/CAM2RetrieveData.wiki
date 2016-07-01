@@ -1,14 +1,14 @@
-Add SSH Key to Personal Machine (Linux and Mac only)
+**Add SSH Key to Personal Machine (Linux and Mac only)**
 
 In the previous sections, we created an ssh key to access Github from the development server. Now we will create another one using a very similar process to access the development server from your personal machine.
 
 In your home directory, create the .ssh directory. This will be used to store your keys.
 
-mkdir .ssh
+    mkdir .ssh
 Change into your .ssh directory and create a cpc2 directory (short for ee220cpc2.ecn.purdue.edu). This will store your key to connect to the development server.
 
-cd .ssh
-mkdir cpc2
+    cd .ssh
+    mkdir cpc2
 Create and edit a config file for ssh. Enter the text exactly as shown.
 Create and open config file
 nano config

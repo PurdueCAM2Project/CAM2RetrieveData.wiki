@@ -39,11 +39,11 @@ You can log out by typing exit. You should now have two keys, one from your mach
 
 If you have the error "Permission denied", try the following procedures:
 ```
-1. In your home directory, type 
+In your home directory, type 
     vi .bashrc
 ```
 ```
-2. Open that .bashrc, create a new alias by typing any_name_you_want="ssh username@ee220cpc2.ecn.purdue.edu -p23432"
+Open that .bashrc, create a new alias by typing any_name_you_want="ssh username@ee220cpc2.ecn.purdue.edu -p23432"
 ```
 ```
 3. Save it and then type 

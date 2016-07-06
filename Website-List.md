@@ -93,3 +93,4 @@ When you find websites that have not been parsed yet, post them here and write a
 * [eisenbahnlivecam.de](http://eisenbahnlivecam.de/) - Waiting for Permission
 * [wxyzwebcams.com](http://wxyzwebcams.com/) - Need Permission
 * [http://worldcam.eu/](http://worldcam.eu/)
+* [http://www.123webcam.com/](http://www.123webcam.com/)

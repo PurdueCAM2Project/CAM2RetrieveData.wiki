@@ -40,7 +40,8 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.talgov.com](https://www.talgov.com/you/you-traffic-cameras.aspx)
 * [www.trafficcameras.com](http://www.trafficcameras.com)
 
-#### South America 
+#### South America
+* [http://infotrafego.pbh.gov.br/info_trafego_cameras.html](http://infotrafego.pbh.gov.br/info_trafego_cameras.html)
 
 #### Europe
 * [www.verkehr.rlp.de](http://www.verkehr.rlp.de/index.php?lang=20&menu1=50&menu2=10&menu3=)

@@ -84,7 +84,8 @@ When you find websites that have not been parsed yet, post them here and write a
 * [ge.ch](http://ge.ch/infomobilite/)
 * [www.svz-bw.de](http://www.svz-bw.de/verkehrskameras.html#filter_bereich=ALL&filter_strasse=ALL&showresult=1&) - image URL keeps changing
 * [istanbuluseyret.com](http://istanbuluseyret.com/TuristikKameralar/) - Video feeds are via Flash UNLESS presented with a mobile user agent (iOS Safari tried so far), no coordinates are provided
-
+* [vegasja.vegagerdin.is} (http://vegasja.vegagerdin.is/eng/?xmin=240526&ymax=678578xmax=766625&ymin=304404)
+- Google API cannot locate city names for 3/4 of the camera. The 1/3 of it has been added to the Database.
 #### Asia
 #### Africa
 #### Oceania

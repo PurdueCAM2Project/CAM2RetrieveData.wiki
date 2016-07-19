@@ -77,8 +77,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www.oktraffic.org/](http://www.oktraffic.org/cameras/camdetails.php?fname=10_72_30_16.jpg) - image URL keeps changing
 * [www.wsoctv.com](http://www.wsoctv.com/traffic/nc-cams) - Started but can't figure out how to click the camera icons. Selenium mis-click them. The script is NorthCarolina_wsoctv.py (Sanghyun)
 * [www.511pa.com](http://www.511pa.com/CameraListing.aspx) - Image links are broken (Thomas)
-#### Asia
-* [traffic.longdo.com/en/] (http://traffic.longdo.com/en/) - Although it has tons of images, Images format is GIF.
+
 #### South America
 #### Europe
 * [www.webcamsinnorway.com](http://www.webcamsinnorway.com/) - Need Permission
@@ -87,6 +86,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [istanbuluseyret.com](http://istanbuluseyret.com/TuristikKameralar/) - Video feeds are via Flash UNLESS presented with a mobile user agent (iOS Safari tried so far), no coordinates are provided
 * [vegasja.vegagerdin.is] (http://vegasja.vegagerdin.is/eng/?xmin=240526&ymax=678578xmax=766625&ymin=304404)- Google API cannot locate city names for 3/4 of the camera. The 1/3 of it has been added to the Databas
 #### Asia
+* [traffic.longdo.com/en/](http://traffic.longdo.com/en/) - Although it has tons of images, Images format is GIF
 #### Africa
 #### Oceania
 

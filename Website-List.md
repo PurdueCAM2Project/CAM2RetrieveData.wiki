@@ -46,7 +46,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.verkehr.rlp.de](http://www.verkehr.rlp.de/index.php?lang=20&menu1=50&menu2=10&menu3=)
 * [www.dpp.cz](http://www.dpp.cz/en/webcams/)
 * [en.swisswebcams.ch](http://en.swisswebcams.ch/verzeichnis/traffic/schweiz/beliebt)
-
+* [https://www.dublincity.ie/dublintraffic/](https://www.dublincity.ie/dublintraffic/)
 
 #### Asia
 

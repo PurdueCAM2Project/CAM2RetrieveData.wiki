@@ -96,3 +96,4 @@ When you find websites that have not been parsed yet, post them here and write a
 * [http://worldcam.eu/](http://worldcam.eu/)
 * [http://www.123webcam.com/](http://www.123webcam.com/)
 * [http://geocam.tv/](http://geocam.tv/) - Need Permission
+* [http://www.fisgonia.com/](http://www.fisgonia.com/) - Need Permission

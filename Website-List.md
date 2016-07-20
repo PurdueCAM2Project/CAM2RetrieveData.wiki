@@ -102,3 +102,4 @@ When you find websites that have not been parsed yet, post them here and write a
 * [http://www.fisgonia.com/](http://www.fisgonia.com/) - Need Permission
 * [https://www.theweathernetwork.com](https://www.theweathernetwork.com/us/maps/traffic-cameras)
 * [http://www.webcamsinnorway.com/webcams.php](http://www.webcamsinnorway.com/webcams.php)
+* [http://www.webcamhopper.com/map/4384.html](http://www.webcamhopper.com/map/4384.html)

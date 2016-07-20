@@ -48,6 +48,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.dpp.cz](http://www.dpp.cz/en/webcams/)
 * [en.swisswebcams.ch](http://en.swisswebcams.ch/verzeichnis/traffic/schweiz/beliebt)
 * [https://www.dublincity.ie/dublintraffic/](https://www.dublincity.ie/dublintraffic/)
+* [http://www.onthesnow.com/norway/webcams.html](http://www.onthesnow.com/norway/webcams.html)
 
 #### Asia
 

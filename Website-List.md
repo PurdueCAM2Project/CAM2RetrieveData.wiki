@@ -89,6 +89,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [vegasja.vegagerdin.is] (http://vegasja.vegagerdin.is/eng/?xmin=240526&ymax=678578xmax=766625&ymin=304404)- Google API cannot locate city names for 3/4 of the camera. The 1/3 of it has been added to the Database
 * [www.road.is](http://www.road.is/travel-info/web-cams/) - Lots of the image title cannot be searched on Google page so we cannot pinpoint the locations of the image
 * [www.bmatraffic.com](http://www.bmatraffic.com/index.aspx) - it contains lots of images in Bangkok But they are CCTV
+* [http://www.kelikamerat.info/](http://www.kelikamerat.info/kelikamerat) - Working on it (Sanghyun)
 
 #### Africa
 #### Oceania

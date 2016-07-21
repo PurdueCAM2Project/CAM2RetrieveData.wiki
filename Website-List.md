@@ -59,6 +59,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.tmr.qld.gov.au](http://www.tmr.qld.gov.au/Traffic-cameras-by-location.aspx)
 * [data.livetraffic.com](http://data.livetraffic.com/cameras/traffic-cam.json)
 * [http://www.weathercamnetwork.com.au/index.html](http://www.weathercamnetwork.com.au/index.html)
+* [http://victoria.snarl.com.au/cams?p=2](http://victoria.snarl.com.au/cams?p=2)
 
 #### Worldwide
 * [www.Snoweye.com](http://www.snoweye.com/)  

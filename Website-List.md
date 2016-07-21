@@ -107,3 +107,4 @@ When you find websites that have not been parsed yet, post them here and write a
 * [http://www.webcamsinnorway.com/webcams.php](http://www.webcamsinnorway.com/webcams.php)
 * [http://www.webcamhopper.com/map/4384.html](http://www.webcamhopper.com/map/4384.html)
 * [http://geo-cams.com/](http://geo-cams.com/)
+* [http://travel-cam.net/en/web-cameras](http://travel-cam.net/en/web-cameras)

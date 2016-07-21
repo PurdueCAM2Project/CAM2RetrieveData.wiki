@@ -106,3 +106,4 @@ When you find websites that have not been parsed yet, post them here and write a
 * [https://www.theweathernetwork.com](https://www.theweathernetwork.com/us/maps/traffic-cameras)
 * [http://www.webcamsinnorway.com/webcams.php](http://www.webcamsinnorway.com/webcams.php)
 * [http://www.webcamhopper.com/map/4384.html](http://www.webcamhopper.com/map/4384.html)
+* [http://geo-cams.com/](http://geo-cams.com/)

@@ -40,6 +40,7 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [gis.redmond.gov](http://gis.redmond.gov/traffic/)
 * [www.talgov.com](https://www.talgov.com/you/you-traffic-cameras.aspx)
 * [www.trafficcameras.com](http://www.trafficcameras.com)
+* [www.dot.ca.gov] (http://www.dot.ca.gov/dist3/departments/traffic/cameras/)
 
 #### South America
 * [http://infotrafego.pbh.gov.br](http://infotrafego.pbh.gov.br/info_trafego_cameras.html)
@@ -73,7 +74,6 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 When you find websites that have not been parsed yet, post them here and write a note about its status (e.g. working on it, too difficult, etc.) Don't forget to update this page if anything changes.
 #### North America
 * [www.az511.gov](http://www.az511.gov/adot/files/cameras/) - Location information not helpful
-* [www.dot.ca.gov](http://www.dot.ca.gov/research/its/cctv/d10/mobile.htm) -Location information not helpful
 * [pws.trafficwise.org](http://pws.trafficwise.org/pws/)
 * [www1.toronto.ca](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=83f6e69ae554e410VgnVCM10000071d60f89RCRD&camera=true)
 * [mdotnetpublic.state.mi.us](http://mdotnetpublic.state.mi.us/drive/) - Started but can't figure out how to click the camera icons without zooming in (Thomas)

@@ -92,8 +92,8 @@ When you find websites that have not been parsed yet, post them here and write a
 * [nolandda.org/cgi-bin/webcams/showcams.py](http://nolandda.org/cgi-bin/webcams/showcams.py)
 * [www.rochester.edu/aboutus/chapelwebcam.html](http://www.rochester.edu/aboutus/chapelwebcam.html) - Video
 * [www.buffalo.edu/home/here/live-feed.html](https://www.buffalo.edu/home/here/live-feed.html)
-* [illinois.edu/about/almacam.html](http://illinois.edu/about/almacam.html)
-* [www2.clarku.edu/intranet/webcamlive.cfm](http://www2.clarku.edu/intranet/webcamlive.cfm)
+* [illinois.edu/about/almacam.html](http://illinois.edu/about/almacam.html) - Video
+* [www2.clarku.edu/intranet/webcamlive.cfm](http://www2.clarku.edu/intranet/webcamlive.cfm) - Video
 * [www.washington.edu/cambots/](https://www.washington.edu/cambots/)
 * [www.miami.edu/index.php/about_us/visit_um/university_webcams/](http://www.miami.edu/index.php/about_us/visit_um/university_webcams/)
 * [webcam.uoregon.edu/ko/index.html](http://webcam.uoregon.edu/ko/index.html)

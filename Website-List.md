@@ -98,7 +98,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www.miami.edu/index.php/about_us/visit_um/university_webcams/](http://www.miami.edu/index.php/about_us/visit_um/university_webcams/)
 * [webcam.uoregon.edu/ko/index.html](http://webcam.uoregon.edu/ko/index.html)
 * [msutoday.msu.edu/webcams/](http://msutoday.msu.edu/webcams/)
-* [www.maps.ucla.edu/bruincam.html(http://www.maps.ucla.edu/bruincam.html)
+* [www.maps.ucla.edu/bruincam.html](http://www.maps.ucla.edu/bruincam.html)
 * [web-app.usc.edu/tommycam/](http://web-app.usc.edu/tommycam/)
 * [www.brown.edu/Facilities/Building_Brown/webcam/](http://www.brown.edu/Facilities/Building_Brown/webcam/)
 * [www.commonspaces.harvard.edu/venues/the_plaza/webcam](http://www.commonspaces.harvard.edu/venues/the_plaza/webcam)
@@ -112,7 +112,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [illinois.edu/about/almacam.html](http://illinois.edu/about/almacam.html)
 * [www2.clarku.edu/intranet/webcamlive.cfm](http://www2.clarku.edu/intranet/webcamlive.cfm)
 * [www.washington.edu/cambots/](https://www.washington.edu/cambots/)
-* [www.maps.ucla.edu/bruincam.html(http://www.maps.ucla.edu/bruincam.html)        
+* [www.maps.ucla.edu/bruincam.html](http://www.maps.ucla.edu/bruincam.html)        
 * [web-app.usc.edu/tommycam/](http://web-app.usc.edu/tommycam/)
 * [www.commonspaces.harvard.edu/venues/the_plaza/webcam](http://www.commonspaces.harvard.edu/venues/the_plaza/webcam)
 

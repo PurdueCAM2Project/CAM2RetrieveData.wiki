@@ -98,10 +98,10 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www.miami.edu/index.php/about_us/visit_um/university_webcams/](http://www.miami.edu/index.php/about_us/visit_um/university_webcams/)
 * [webcam.uoregon.edu/ko/index.html](http://webcam.uoregon.edu/ko/index.html) - Video
 * [msutoday.msu.edu/webcams/](http://msutoday.msu.edu/webcams/) - Video
-* [www.maps.ucla.edu/bruincam.html](http://www.maps.ucla.edu/bruincam.html)
+* [www.maps.ucla.edu/bruincam.html](http://www.maps.ucla.edu/bruincam.html) - Video
 * [web-app.usc.edu/tommycam/](http://web-app.usc.edu/tommycam/)
-* [www.brown.edu/Facilities/Building_Brown/webcam/](http://www.brown.edu/Facilities/Building_Brown/webcam/)
-* [www.commonspaces.harvard.edu/venues/the_plaza/webcam](http://www.commonspaces.harvard.edu/venues/the_plaza/webcam)
+* [www.brown.edu/Facilities/Building_Brown/webcam/](http://www.brown.edu/Facilities/Building_Brown/webcam/) - Video
+* [www.commonspaces.harvard.edu/venues/the_plaza/webcam](http://www.commonspaces.harvard.edu/venues/the_plaza/webcam) - Video
 * [www.maxwell.syr.edu/deans.aspx?id=36507225279](https://www.maxwell.syr.edu/deans.aspx?id=36507225279)
 * [webcam.iowa.uiowa.edu/live/view.htm](http://webcam.iowa.uiowa.edu/live/view.htm)
 * [www.webcamsmania.com/webcam/universityofpennsylvania](http://www.webcamsmania.com/webcam/universityofpennsylvania)

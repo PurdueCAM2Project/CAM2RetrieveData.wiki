@@ -90,7 +90,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www.northeastern.edu/webcams/](http://www.northeastern.edu/webcams/) - Video
 * [www.andrews.edu/life/webcams/](https://www.andrews.edu/life/webcams/)
 * [nolandda.org/cgi-bin/webcams/showcams.py](http://nolandda.org/cgi-bin/webcams/showcams.py)
-* [www.rochester.edu/aboutus/chapelwebcam.html](http://www.rochester.edu/aboutus/chapelwebcam.html)
+* [www.rochester.edu/aboutus/chapelwebcam.html](http://www.rochester.edu/aboutus/chapelwebcam.html) - Video
 * [www.buffalo.edu/home/here/live-feed.html](https://www.buffalo.edu/home/here/live-feed.html)
 * [illinois.edu/about/almacam.html](http://illinois.edu/about/almacam.html)
 * [www2.clarku.edu/intranet/webcamlive.cfm](http://www2.clarku.edu/intranet/webcamlive.cfm)

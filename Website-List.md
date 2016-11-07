@@ -82,7 +82,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www.wsoctv.com](http://www.wsoctv.com/traffic/nc-cams) - Started but can't figure out how to click the camera icons. Selenium mis-click them. The script is NorthCarolina_wsoctv.py (Sanghyun)
 * [www.511pa.com](http://www.511pa.com/CameraListing.aspx) - Image links are broken (Thomas)
 
-* [www.fit.edu/about/campus-cam.php](http://www.fit.edu/about/campus-cam.php)
+* [www.fit.edu/about/campus-cam.php](http://www.fit.edu/about/campus-cam.php) - Video
 * [resources.utulsa.edu/webcam/samson-plaza.html](http://resources.utulsa.edu/webcam/samson-plaza.html)
 * [ucenstudent.ucsd.edu/WebCam.aspx](http://ucenstudent.ucsd.edu/WebCam.aspx)
 * [admission.enrollment.cmu.edu/pages/campus-webcam](https://admission.enrollment.cmu.edu/pages/campus-webcam)

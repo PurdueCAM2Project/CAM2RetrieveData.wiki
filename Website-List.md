@@ -83,7 +83,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [www.511pa.com](http://www.511pa.com/CameraListing.aspx) - Image links are broken (Thomas)
 
 * [www.fit.edu/about/campus-cam.php](http://www.fit.edu/about/campus-cam.php) - Video
-* [resources.utulsa.edu/webcam/samson-plaza.html](http://resources.utulsa.edu/webcam/samson-plaza.html)
+* [resources.utulsa.edu/webcam/samson-plaza.html](http://resources.utulsa.edu/webcam/samson-plaza.html) - Video
 * [ucenstudent.ucsd.edu/WebCam.aspx](http://ucenstudent.ucsd.edu/WebCam.aspx)
 * [admission.enrollment.cmu.edu/pages/campus-webcam](https://admission.enrollment.cmu.edu/pages/campus-webcam)
 * [www.bu.edu/alumni/benefits-resources/web-cams/](http://www.bu.edu/alumni/benefits-resources/web-cams/)

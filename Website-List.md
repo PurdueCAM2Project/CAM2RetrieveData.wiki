@@ -102,19 +102,9 @@ When you find websites that have not been parsed yet, post them here and write a
 * [web-app.usc.edu/tommycam/](http://web-app.usc.edu/tommycam/)
 * [www.brown.edu/Facilities/Building_Brown/webcam/](http://www.brown.edu/Facilities/Building_Brown/webcam/) - Video
 * [www.commonspaces.harvard.edu/venues/the_plaza/webcam](http://www.commonspaces.harvard.edu/venues/the_plaza/webcam) - Video
-* [www.maxwell.syr.edu/deans.aspx?id=36507225279](https://www.maxwell.syr.edu/deans.aspx?id=36507225279)
+* [www.maxwell.syr.edu/deans.aspx?id=36507225279](https://www.maxwell.syr.edu/deans.aspx?id=36507225279) - Video
 * [webcam.iowa.uiowa.edu/live/view.htm](http://webcam.iowa.uiowa.edu/live/view.htm)
-* [www.webcamsmania.com/webcam/universityofpennsylvania](http://www.webcamsmania.com/webcam/universityofpennsylvania)
-* [resources.utulsa.edu/webcam/samson-plaza.html](http://resources.utulsa.edu/webcam/samson-plaza.html)         
-* [admission.enrollment.cmu.edu/pages/campus-webcam](https://admission.enrollment.cmu.edu/pages/campus-webcam) 
-* [www.northeastern.edu/webcams/foodcourt.html](http://www.northeastern.edu/webcams/foodcourt.html)
-* [www.rochester.edu/aboutus/chapelwebcam.html](http://www.rochester.edu/aboutus/chapelwebcam.html)
-* [illinois.edu/about/almacam.html](http://illinois.edu/about/almacam.html)
-* [www2.clarku.edu/intranet/webcamlive.cfm](http://www2.clarku.edu/intranet/webcamlive.cfm)
-* [www.washington.edu/cambots/](https://www.washington.edu/cambots/)
-* [www.maps.ucla.edu/bruincam.html](http://www.maps.ucla.edu/bruincam.html)        
-* [web-app.usc.edu/tommycam/](http://web-app.usc.edu/tommycam/)
-* [www.commonspaces.harvard.edu/venues/the_plaza/webcam](http://www.commonspaces.harvard.edu/venues/the_plaza/webcam)
+* [www.webcamsmania.com/webcam/universityofpennsylvania](http://www.webcamsmania.com/webcam/universityofpennsylvania)       
 
 #### South America
 #### Europe

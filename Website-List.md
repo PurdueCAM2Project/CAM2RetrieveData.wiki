@@ -84,7 +84,7 @@ When you find websites that have not been parsed yet, post them here and write a
 
 * [www.fit.edu/about/campus-cam.php](http://www.fit.edu/about/campus-cam.php) - Video
 * [resources.utulsa.edu/webcam/samson-plaza.html](http://resources.utulsa.edu/webcam/samson-plaza.html) - Video
-* [ucenstudent.ucsd.edu/WebCam.aspx](http://ucenstudent.ucsd.edu/WebCam.aspx)
+* [ucenstudent.ucsd.edu/WebCam.aspx](http://ucenstudent.ucsd.edu/WebCam.aspx) - No image load
 * [admission.enrollment.cmu.edu/pages/campus-webcam](https://admission.enrollment.cmu.edu/pages/campus-webcam) - Video
 * [www.bu.edu/alumni/benefits-resources/web-cams/](http://www.bu.edu/alumni/benefits-resources/web-cams/) - Video
 * [www.northeastern.edu/webcams/](http://www.northeastern.edu/webcams/) - Video

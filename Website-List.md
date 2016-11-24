@@ -41,6 +41,12 @@ Note: This is not to be seen as a comprehensive list. You should still check the
 * [www.talgov.com](https://www.talgov.com/you/you-traffic-cameras.aspx)
 * [www.trafficcameras.com](http://www.trafficcameras.com)
 * [www.dot.ca.gov] (http://www.dot.ca.gov/dist3/departments/traffic/cameras/)
+* [www.andrews.edu/life/webcams/](https://www.andrews.edu/life/webcams/)
+* [nolandda.org/cgi-bin/webcams/showcams.py](http://nolandda.org/cgi-bin/webcams/showcams.py) - Did all the non streams
+* [www.buffalo.edu/home/here/live-feed.html](https://www.buffalo.edu/home/here/live-feed.html)
+* [web-app.usc.edu/tommycam/](http://web-app.usc.edu/tommycam/)
+* [webcam.iowa.uiowa.edu/live/view.htm](http://webcam.iowa.uiowa.edu/live/view.htm)
+* [www.webcamsmania.com/webcam/universityofpennsylvania](http://www.webcamsmania.com/webcam/universityofpennsylvania) 
 
 #### South America
 * [http://infotrafego.pbh.gov.br](http://infotrafego.pbh.gov.br/info_trafego_cameras.html)
@@ -88,10 +94,7 @@ When you find websites that have not been parsed yet, post them here and write a
 * [admission.enrollment.cmu.edu/pages/campus-webcam](https://admission.enrollment.cmu.edu/pages/campus-webcam) - Video
 * [www.bu.edu/alumni/benefits-resources/web-cams/](http://www.bu.edu/alumni/benefits-resources/web-cams/) - Video
 * [www.northeastern.edu/webcams/](http://www.northeastern.edu/webcams/) - Video
-* [www.andrews.edu/life/webcams/](https://www.andrews.edu/life/webcams/)
-* [nolandda.org/cgi-bin/webcams/showcams.py](http://nolandda.org/cgi-bin/webcams/showcams.py)
 * [www.rochester.edu/aboutus/chapelwebcam.html](http://www.rochester.edu/aboutus/chapelwebcam.html) - Video
-* [www.buffalo.edu/home/here/live-feed.html](https://www.buffalo.edu/home/here/live-feed.html)
 * [illinois.edu/about/almacam.html](http://illinois.edu/about/almacam.html) - Video
 * [www2.clarku.edu/intranet/webcamlive.cfm](http://www2.clarku.edu/intranet/webcamlive.cfm) - Video
 * [www.washington.edu/cambots/](https://www.washington.edu/cambots/)
@@ -99,12 +102,9 @@ When you find websites that have not been parsed yet, post them here and write a
 * [webcam.uoregon.edu/ko/index.html](http://webcam.uoregon.edu/ko/index.html) - Video
 * [msutoday.msu.edu/webcams/](http://msutoday.msu.edu/webcams/) - Video
 * [www.maps.ucla.edu/bruincam.html](http://www.maps.ucla.edu/bruincam.html) - Video
-* [web-app.usc.edu/tommycam/](http://web-app.usc.edu/tommycam/)
 * [www.brown.edu/Facilities/Building_Brown/webcam/](http://www.brown.edu/Facilities/Building_Brown/webcam/) - Video
 * [www.commonspaces.harvard.edu/venues/the_plaza/webcam](http://www.commonspaces.harvard.edu/venues/the_plaza/webcam) - Video
-* [www.maxwell.syr.edu/deans.aspx?id=36507225279](https://www.maxwell.syr.edu/deans.aspx?id=36507225279) - Video
-* [webcam.iowa.uiowa.edu/live/view.htm](http://webcam.iowa.uiowa.edu/live/view.htm)
-* [www.webcamsmania.com/webcam/universityofpennsylvania](http://www.webcamsmania.com/webcam/universityofpennsylvania)       
+* [www.maxwell.syr.edu/deans.aspx?id=36507225279](https://www.maxwell.syr.edu/deans.aspx?id=36507225279) - Video      
 
 #### South America
 #### Europe

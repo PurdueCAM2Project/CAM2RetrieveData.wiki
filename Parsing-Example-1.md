@@ -81,6 +81,8 @@ Finally we need to add a quick check to see if the webcam is active. When the we
 
 ![12-CheckCameraActive.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/12-CheckCameraActive.png)
 
+(If you are using python 2.7 instead of python3+ use the codecs library and use codecs.open to write data into the file as python2.7 does not support unicode characters in fwrite like python3.)
+
 Now let's run the script and check our output file to see that it has correctly written the information.
 
 ![13-FinalOutput.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/13-FinalOutput.png)

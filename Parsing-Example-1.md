@@ -37,6 +37,9 @@ In order to make sure we get every camera imported, use the JSon file and go thr
 
 Open an output file for writing and then write the header in the format specified by the addCamera.py file, you may refer to the [documentation](Adding Cameras to the Database) for examples. The addCamera.py file is used to add the cameras to the database in the final step. Next we use urllib2 to open "JSonURL" and download the JSon data. Then parse it using the json python module.
 
+(If you are using python 2.7 instead of python3+ use the codecs library and use codecs.open to open the file instead of fopen as python2.7 does not support unicode characters in fwrite with fopen like python3. 
+eg: f = codecs.open('nycdot_cameralist','w', encoding='utf8'))
+
 ![3-SetupOutputReadData.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/3-SetupOutputReadData.png)
 
 Look at the JSon file in your browser. Notice it's first key is the 'markers' key and all the camera data is located inside this key. In our script, navigate to the 'markers' key, then iterate through every key inside. Parse the JSon data into 5 variables. You can print all 5 variables to check it is correctly parsed.  
@@ -80,8 +83,6 @@ Now that we have parsed the snapshot_url most of our work is done! We can write 
 Finally we need to add a quick check to see if the webcam is active. When the webcam is inactive,  src="img/inactive" we check this with the re module. Just before we write the snapshot_url we trim the "?math=(Random Number)" from the end as it is 
 
 ![12-CheckCameraActive.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/12-CheckCameraActive.png)
-
-(If you are using python 2.7 instead of python3+ use the codecs library and use codecs.open to write data into the file as python2.7 does not support unicode characters in fwrite like python3.)
 
 Now let's run the script and check our output file to see that it has correctly written the information.
 

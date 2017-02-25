@@ -30,7 +30,7 @@ archiver.py : python archiver.py <camera_id> <is_video> <duration> <interval>
 
 
 
-| Sr no:        | Input Argument           |Description  |
+| Sr no:        | Input Argument    |Description  |
 | ------------- |:-------------:| -----:|
 | 1.     | <camera_id> | is the camera ID in the database. |
 | 2.      | <is_video>      |   is 1 for a MJPEG stream, 0 for a JPEG stream. |

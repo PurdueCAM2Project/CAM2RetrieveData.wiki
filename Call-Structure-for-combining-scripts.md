@@ -1,13 +1,14 @@
 ![Iteration 1.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/Combining scripts/Iteration 1.png)
-Problem: 
+
+**Problem Statement: **
 
 Multiple programs are currently used to retrieve data from given camera(s) and store it in certain formats. These singleton programs are namely: archiver.py, archiver_url.py and StreamDownloader.py.
 
-Aim: 
+**Aim: ** 
 
 To combine multiple data retrieval programs that gather camera data. Creating a wrapper function to encapsulate these singleton programs would make data retrieval much more easier for the end user.
 
-Solution:
+**Solution: **
 
 Our proposed solution is to create a single merging program that handles all required inputs and stores output according to user’s choice. This wrapper function would be able to handle any input given by the user and use a suitable data retrieval program. 
  	

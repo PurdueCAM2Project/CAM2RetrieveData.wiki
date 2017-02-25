@@ -22,12 +22,21 @@ If the output type is an image it looks for camera id to check whether it is in 
 
 If all the inputs and required information are obtained then the program asks the user for confirmation to proceed and the output file name. It then  begins data collection and stores data in the required output folder providing feedback to the user at regular intervals if required.
 
+Required information for each file:
 
-| Tables        | Are           | Cool  |
+Program 1: 
+
+archiver.py : python archiver.py <camera_id> <is_video> <duration> <interval>
+
+
+
+| Sr no:        | Input Argument           |Description  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| 1.     | <camera_id> | is the camera ID in the database. |
+| 2.      | <is_video>      |   is 1 for a MJPEG stream, 0 for a JPEG stream. |
+| 3. | <duration>      |    is the archiving duration in seconds.|
+| 4.  | <interval>      |   is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|
+
 
 
 ##Temporary Planned Layout of CSV file:-

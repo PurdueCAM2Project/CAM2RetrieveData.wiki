@@ -32,10 +32,10 @@ archiver.py : python archiver.py <camera_id> <is_video> <duration> <interval>
 
 | Sr no:        | Input Argument    |Description  |
 | ------------- |:-------------:| :-----|
-| 1.     | camera_id | :is the camera ID in the database. |
-| 2.      | is_video     |  : is 1 for a MJPEG stream, 0 for a JPEG stream. |
-| 3. | duration      |   : is the archiving duration in seconds.|
-| 4.  | interval      |   : is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|
+| 1.     | camera_id | is the camera ID in the database. |
+| 2.      | is_video     |  is 1 for a MJPEG stream, 0 for a JPEG stream. |
+| 3. | duration      |  is the archiving duration in seconds.|
+| 4.  | interval      |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|
 
 
 

@@ -88,6 +88,6 @@ Now let's run the script and check our output file to see that it has correctly 
 
 ![13-FinalOutput.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/13-FinalOutput.png)
 
-It looks great! You're Done! Congratulations you can parse cameras. This process will very widely but this is one example just to get you started! Now we are ready for the final step of the process, adding the cameras to the database!
+It looks great! You're Done! Congratulations you can parse cameras. This process will vary widely but this is one example just to get you started! Now we are ready for the final step of the process, adding the cameras to the database!
 
 Before you [add the cameras to the database](Adding-Cameras-to-the-Database) you may want to read through the [How to Use the Geocoder](How to Use the Geocoder) page for information on helper functions you may want to use in the future.

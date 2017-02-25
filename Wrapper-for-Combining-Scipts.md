@@ -14,6 +14,15 @@ Our proposed solution is to create a single merging program that handles all req
  	
 We decided to use an CSV file with a well defined name and columns in the file for taking inputs from the user. The CSV file should be in the same directory as the wrapper and if it is not present we provide an option to the user to create this file for him (with the specified columns). The column data of this CSV file would allow the wrapper function to choose the necessary data retrieval program for any given operation, thus providing ease of use. Refer to the description header of each data retrieval program to understand the functionality of each program.
 
+##What the wrapper function does: 
+
+It reads the excel file and checks required output type. If it is a video it reads the columns corresponding to StreamDownloader’s requirements and passes them to the function. If this process cannot be completed or camera does not support video, appropriate error messages are displayed.
+
+If the output type is an image it looks for camera id to check whether it is in the CAM2 database. If it is present in the database it retrieves information using archiver.py and uses the CAM2 database. It passes required inputs for the program from the excel file and reports an errors along the way. If the camera is not in the database, it checks the url field of the the excel file and passes the required information to archiver_url.py.
+
+If all the inputs and required information are obtained then the program asks the user for confirmation to proceed and the output file name. It then  begins data collection and stores data in the required output folder providing feedback to the user at regular intervals if required.
+
+
 ##Temporary Planned Layout of CSV file:-
  
 ![temporary_CSV_filelayout.JPG](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/Combining scripts/temporary_CSV_filelayout.JPG) 

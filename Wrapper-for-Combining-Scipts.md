@@ -56,7 +56,7 @@ StreamDownloader.py: python StreamDownloader.py <url> <filename> <runtime (secs)
 | 1.     | url | A link to a camera stream |
 | 2.      | filename     | an output filename without extension |
 | 3. | runtime (secs)     |  a desired runtime|
-| 4.  | <fps>      |  the desired output frames per second.|
+| 4.  | fps      |  the desired output frames per second.|
 
 
 

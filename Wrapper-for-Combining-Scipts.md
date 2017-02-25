@@ -47,6 +47,18 @@ archiver_url.py: python archiver.py <input_file> <duration> <interval>
 | 2.      | duration    |  is the archiving duration in seconds. |
 | 3. | interval     |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|
 
+###Program 3:
+
+StreamDownloader.py: python StreamDownloader.py <url> <filename> <runtime (secs)> <fps>
+
+| Sr no:        | Input Argument    |Description  |
+| ------------- |:-------------:| :-----|
+| 1.     | url | A link to a camera stream |
+| 2.      | filename     | an output filename without extension |
+| 3. | runtime (secs)     |  a desired runtime|
+| 4.  | <fps>      |  the desired output frames per second.|
+
+
 
 
 ##Temporary Planned Layout of CSV file:-

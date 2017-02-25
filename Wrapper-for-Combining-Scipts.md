@@ -24,10 +24,9 @@ If all the inputs and required information are obtained then the program asks th
 
 Required information for each file:
 
-Program 1: 
+###Program 1: 
 
 archiver.py : python archiver.py <camera_id> <is_video> <duration> <interval>
-
 
 
 | Sr no:        | Input Argument    |Description  |
@@ -36,6 +35,17 @@ archiver.py : python archiver.py <camera_id> <is_video> <duration> <interval>
 | 2.      | is_video     |  is 1 for a MJPEG stream, 0 for a JPEG stream. |
 | 3. | duration      |  is the archiving duration in seconds.|
 | 4.  | interval      |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|
+
+###Program 2:
+
+archiver_url.py: python archiver.py <input_file> <duration> <interval>
+
+
+| Sr no:        | Input Argument    |Description  |
+| ------------- |:-------------:| :-----|
+| 1.     | input_file | is the path to the two-column space-separated input file. The first column is the integer camera ID, and the second column is the camera URL. |
+| 2.      | duration    |  is the archiving duration in seconds. |
+| 3. | interval     |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|
 
 
 

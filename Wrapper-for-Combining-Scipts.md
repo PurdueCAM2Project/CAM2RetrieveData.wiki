@@ -23,6 +23,13 @@ If the output type is an image it looks for camera id to check whether it is in 
 If all the inputs and required information are obtained then the program asks the user for confirmation to proceed and the output file name. It then  begins data collection and stores data in the required output folder providing feedback to the user at regular intervals if required.
 
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+
 ##Temporary Planned Layout of CSV file:-
  
 ![temporary_CSV_filelayout.JPG](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/Combining scripts/temporary_CSV_filelayout.JPG) 

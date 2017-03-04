@@ -1,6 +1,6 @@
 ![Iteration 1.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/Combining scripts/Iteration 1.png)
 
-##Problem Statement:
+##Problem:
 
 Data retrieval programs can be used by users to retrieve data from camera(s). This retrieved data can be in several available formats which can be requested by the user. The data retrieved by using these programs can be used in applications such as image analysis, etc.
 Multiple programs are currently used to retrieve data from given camera(s) and store it in certain formats. These singleton programs are namely: archiver.py, archiver_url.py and StreamDownloader.py. Combining these programs into a wrapper would allow ease of access to the user.
@@ -8,9 +8,9 @@ Multiple programs are currently used to retrieve data from given camera(s) and s
 ##Solution:
 
 Creating a wrapper function to encapsulate these singleton programs would make data retrieval much more easier for the end user. This would also provide all the functionalities that the individual functions would provide.
-Our proposed solution is to create a single merging program that handles all required inputs and stores output according to user’s choice. This wrapper function would be able to handle any input given by the user and use a suitable data retrieval program. 
+This single merging program would handle all required inputs and stores output according to user’s choice. This wrapper function would be able to handle any type input given by the user and use a suitable data retrieval program. 
  	
-We decided to use an CSV file with a well defined name and columns in the file for taking inputs from the user. The CSV file should be in the same directory as the wrapper and if it is not present we provide an option to the user to create this file for him (with the specified columns). The column data of this CSV file would allow the wrapper function to choose the necessary data retrieval program for any given operation, thus providing ease of use. Refer to the description header of each data retrieval program to understand the functionality of each program.
+The user provides an input CSV file with information pertaining to respective input columns predefined by the usage of the wrapper program. The CSV file should be in the same directory as the wrapper and if it is not present, the program would provide an option to the user to create this file. The column data of this CSV file would allow the wrapper function to choose the necessary data retrieval program for any given operation, thus providing ease of use. Refer to the description header of each data retrieval program to understand the functionality of each program.
 
 ##What the wrapper function does: 
 

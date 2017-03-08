@@ -24,7 +24,7 @@ Required information for each file:
 
 ###Program 1: 
 
-archiver.py : python archiver.py "camera_id" <is_video> <duration> <interval>
+archiver.py : python archiver.py "camera_id" "is_video" "duration" "interval"
 
 
 | Sr no:        | Input Argument    |Description  |
@@ -36,7 +36,7 @@ archiver.py : python archiver.py "camera_id" <is_video> <duration> <interval>
 
 ###Program 2:
 
-archiver_url.py: python archiver.py <input_file> <duration> <interval>
+archiver_url.py: python archiver.py "input_file" "duration" "interval"
 
 
 | Sr no:        | Input Argument    |Description  |
@@ -47,7 +47,7 @@ archiver_url.py: python archiver.py <input_file> <duration> <interval>
 
 ###Program 3:
 
-StreamDownloader.py: python StreamDownloader.py <url> <filename> <runtime (secs)> <fps>
+StreamDownloader.py: python StreamDownloader.py "url" "filename" "runtime (secs)" "fps"
 
 | Sr no:        | Input Argument    |Description  |
 | ------------- |:-------------:| :-----|

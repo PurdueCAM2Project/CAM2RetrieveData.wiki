@@ -65,10 +65,13 @@ StreamDownloader.py: python StreamDownloader.py "url" "filename" "runtime (secs)
 
 ##Use Case:
 
-If the respective columns are present, call the respective functions. Information might be present only in the columns indicated in each case as shown below.
+###How the wrapper function calls the respective functions
+Functions are called from the Wrapper function corresponding to the information from the column fields in the CSV file. The wrapper function calls the functions based on the below cases: 
 
 i)   Column A, B, C, D – Use archiver.py
 
 ii)  Column C, D, E, F – Use archiver_url.py
 
 iii) Column F, G, H, I – Use StreamDownloader.py 
+
+

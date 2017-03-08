@@ -24,7 +24,7 @@ Required information for each file:
 
 ###Program 1: 
 
-archiver.py : python archiver.py <<camera_id>> <is_video> <duration> <interval>
+archiver.py : python archiver.py "camera_id" <is_video> <duration> <interval>
 
 
 | Sr no:        | Input Argument    |Description  |

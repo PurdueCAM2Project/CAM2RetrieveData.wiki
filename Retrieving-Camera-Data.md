@@ -89,9 +89,9 @@ To download images from a particular camera in the CAM2 database fill in the fol
 ###Usage 2:
 To download images from a given URL(s) fill in the following columns and leave everything else blank. Multiple Camera IDs and Camera URLs can be given to download from multiple cameras at once.
 
-| Sr no:        | Input Argument    |Description  |
-| ------------- |:-------------:| :-----|
-| E. CAM_ID     | integer camera ID | ID(s) is the name with which it is stored in a directory. |
+| Sr no:         | Input Argument    |Description  |
+| -------------  |:-------------:| :-----|
+| E. StoreCAM_ID     | integer camera ID | ID(s) is the name with which it is stored in a directory. |
 | F. URL     | camera URL | URL(s) of the camera |
 | C.      | duration    |  is the archiving duration in seconds. |
 | D. | interval     |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|  

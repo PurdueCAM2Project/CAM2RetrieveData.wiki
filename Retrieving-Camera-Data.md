@@ -87,13 +87,21 @@ To download images from a particular camera in the CAM2 database fill in the fol
 | D.  | interval      |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|
 
 ###Usage 2:
-To download images from a given URL(s) fill in the following columns and leave everything else blank. Multiple Camera IDs and Camera URLs can be given to download from multiple cameras at once.
+To download images from a given URL(s) fill in the following columns and leave everything else blank. Note: Multiple Camera IDs and Camera URLs can be given to download from multiple cameras at once. (Dependency: This uses the Python Imaging Library)
 
-| Sr no:       | Input Argument    |Description  |
+| Column:       | Input Argument    |Description  |
 | -------------|:-------------:| :-----|
 | E. | StoreCAM_ID  | Integer Camera ID(s) is the name with which it is saved in a directory. |
 | F. | camera URL   | URL(s) of the camera |
 | C. | duration     |  is the archiving duration in seconds. |
 | D. | interval     |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|  
 
+###Usage 3:
+To download video in .AVI format and also store individual frames fill in the following columns and leave everything else blank. (Dependency: This uses ffmpeg)
 
+| Column:        | Input Argument    |Description  |
+| ------------- |:-------------:| :-----|
+| F.     | url | A link to a camera stream |
+| G.      | filename     | an output filename without extension |
+| H. | runtime (secs)     |  a desired runtime|
+| I.  | fps      |  the desired output frames per second.|

@@ -63,9 +63,7 @@ StreamDownloader.py: python StreamDownloader.py "url" "filename" "runtime (secs)
  
 ![temporary_CSV_filelayout.JPG](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/Combining%20scripts/iteration%202.JPG)
 
-##Use Case:
-
-###How the wrapper function calls the respective functions
+##How the wrapper function calls the respective functions
 Functions are called from the Wrapper function corresponding to the information from the column fields in the CSV file. The wrapper function calls the functions based on the below cases: 
 
 i)   Column A, B, C, D – Use archiver.py
@@ -74,9 +72,9 @@ ii)  Column C, D, E, F – Use archiver_url.py
 
 iii) Column F, G, H, I – Use StreamDownloader.py
 
-###How to fill the CSV file for retrieving required information
+##How to fill the CSV file for retrieving required information
 
-##To download an image from a particular camera in the CAM2 database fill in the following columns and leave everything else blank. 
+To download an image from a particular camera in the CAM2 database fill in the following columns and leave everything else blank. 
 
 | Column:        | Input Argument    |Description  |
 | ------------- |:-------------:| :-----|

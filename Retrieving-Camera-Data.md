@@ -65,10 +65,10 @@ StreamDownloader.py: python StreamDownloader.py "url" "filename" "runtime (secs)
 
 ##Use Case:
 
-If the respective columns are present, call the respective functions
+If the respective columns are present, call the respective functions. Information might be present only in the columns indicated in each case as shown below.
 
-Column A, B, C, D – Use archiver.py
+i)   Column A, B, C, D – Use archiver.py
 
-Column C, D, E, F – Use archiver_url.py
+ii)  Column C, D, E, F – Use archiver_url.py
 
-Column F, G, H, I – Use StreamDownloader.py 
+iii) Column F, G, H, I – Use StreamDownloader.py 

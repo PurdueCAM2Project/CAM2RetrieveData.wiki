@@ -73,6 +73,9 @@ ii)  Column C, D, E, F – Use archiver_url.py
 iii) Column F, G, H, I – Use StreamDownloader.py
 
 ##How to fill the CSV file for retrieving required information
+
+There are three ways to fill in the CSV file to retrieve the information needed. Use the program as per your requirements. 
+
 ###Usage 1:
 To download an image from a particular camera in the CAM2 database fill in the following columns and leave everything else blank. 
 

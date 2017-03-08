@@ -91,7 +91,7 @@ To download images from a given URL(s) fill in the following columns and leave e
 
 | Sr no:        | Input Argument    |Description  |
 | ------------- |:-------------:| :-----|
-| E. StoreCAM_ID     | integer camera ID | ID(s) is the name with which it is stored in a directory. |
+| E. CAM_ID     | integer camera ID | ID(s) is the name with which it is stored in a directory. |
 | F. URL     | camera URL | URL(s) of the camera |
 | C.      | duration    |  is the archiving duration in seconds. |
 | D. | interval     |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|  

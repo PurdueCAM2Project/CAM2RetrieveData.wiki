@@ -68,7 +68,7 @@ Functions are called from the Wrapper function corresponding to the information 
 
 i)   Column A, B, C, D – Use archiver.py
 
-ii)  Column C, D, E, F – Use archiver_url.py
+ii)  Column E, F, C, D – Use archiver_url.py
 
 iii) Column F, G, H, I – Use StreamDownloader.py
 
@@ -77,7 +77,7 @@ iii) Column F, G, H, I – Use StreamDownloader.py
 There are three ways to fill in the CSV file to retrieve the information needed. Use the program as per your requirements. 
 
 ###Usage 1:
-To download an image from a particular camera in the CAM2 database fill in the following columns and leave everything else blank. 
+To download images from a particular camera in the CAM2 database fill in the following columns and leave everything else blank. 
 
 | Column:        | Input Argument    |Description  |
 | ------------- |:-------------:| :-----|
@@ -85,5 +85,15 @@ To download an image from a particular camera in the CAM2 database fill in the f
 | B.      | is_video     |  is 1 for a MJPEG stream, 0 for a JPEG stream. |
 | C. | duration      |  is the archiving duration in seconds.|
 | D.  | interval      |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|
+
+###Usage 2:
+To download images from a given URL(s) fill in the following columns and leave everything else blank. Multiple Camera IDs and Camera URLs can be given to download from multiple cameras at once.
+
+| Sr no:        | Input Argument    |Description  |
+| ------------- |:-------------:| :-----|
+| E. StoreCAM_ID     | integer camera ID | ID(s) is the name with which it is stored in a directory. |
+| F. URL     | camera URL | URL(s) of the camera |
+| C.      | duration    |  is the archiving duration in seconds. |
+| D. | interval     |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|  
 
 

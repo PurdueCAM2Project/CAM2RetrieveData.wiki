@@ -72,6 +72,8 @@ i)   Column A, B, C, D – Use archiver.py
 
 ii)  Column C, D, E, F – Use archiver_url.py
 
-iii) Column F, G, H, I – Use StreamDownloader.py 
+iii) Column F, G, H, I – Use StreamDownloader.py
+
+###How to fill the CSV file for retrieving the information the user wants
 
 

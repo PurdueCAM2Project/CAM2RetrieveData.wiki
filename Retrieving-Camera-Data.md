@@ -74,6 +74,15 @@ ii)  Column C, D, E, F – Use archiver_url.py
 
 iii) Column F, G, H, I – Use StreamDownloader.py
 
-###How to fill the CSV file for retrieving the information the user wants
+###How to fill the CSV file for retrieving required information
+
+##To download an image from a particular camera in the CAM2 database fill in the following columns and leave everything else blank. 
+
+| Column:        | Input Argument    |Description  |
+| ------------- |:-------------:| :-----|
+| A.     | camera_id | is the camera ID in the database. |
+| B.      | is_video     |  is 1 for a MJPEG stream, 0 for a JPEG stream. |
+| C. | duration      |  is the archiving duration in seconds.|
+| D.  | interval      |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|
 
 

@@ -59,6 +59,6 @@ StreamDownloader.py: python StreamDownloader.py "url" "filename" "runtime (secs)
 
 
 
-##Temporary Planned Layout of CSV file:-
+##Planned Layout of CSV file:-
  
 ![temporary_CSV_filelayout.JPG](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/Combining%20scripts/iteration%202.JPG) 

@@ -23,7 +23,7 @@ Now navigating to the src URL (http://207.251.86.238/cctv693.jpg) we find the ad
 Before moving on you should also make sure there is a good description of the image and its location. If the site has a map of cameras plotted using the Google maps API then likely the location information is contained in a JSon file. We will discuss methods for extracting the location information in Part 3. 
 
 #### Step 2: Check the Database
-Now that you have checked the site satisfies all the above conditions, you should check the database to make sure that the site is not already indexed. To do this refer to the [Navigating the Database](Navigating the Database) page. 
+Now that you have checked the site satisfies all the above conditions, you should check the database to make sure that the site is not already indexed. To do this refer to the [Navigating the Database](Navigating-the-Database) page. 
 
 ## Parsing
-Now you are ready to parse the site. To continue this example go to [Parsing Example 1](Parsing Example 1)
+Now you are ready to parse the site. To continue this example go to [Parsing Example 1](Parsing-Example-1)

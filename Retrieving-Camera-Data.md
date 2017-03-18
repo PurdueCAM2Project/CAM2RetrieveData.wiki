@@ -1,4 +1,4 @@
-![Iteration 1.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/Combining scripts/Iteration_1.png)
+![Iteration 1.png](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/Combining%20scripts/Iteration%201.png)
 
 ##Problem:
 

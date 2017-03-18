@@ -1,5 +1,5 @@
 ### Overview
-In this example we will continue to parse the New York Traffic Camera website discussed in [Finding Websites to Parse](Finding Websites to Parse). This will be a good example of how to parse a website that uses the Google Maps API. Remember, websites is difficult because no website is the same. Every site is written by a different person using different methods. You must be creative. The best way to learn how to parse sites is to try it yourself. 
+In this example we will continue to parse the New York Traffic Camera website discussed in [Finding Websites to Parse](Finding-Websites-to-Parse). This will be a good example of how to parse a website that uses the Google Maps API. Remember, websites is difficult because no website is the same. Every site is written by a different person using different methods. You must be creative. The best way to learn how to parse sites is to try it yourself. 
 
 ### Step 1: Identifying a Parsing Method for a Site using the Google Maps API
 If the site has not been added to the database we must now see how we can extract the data from the website using BeautifulSoup4(BS4) or Selenium. Many traffic camera websites use the Google Maps API. You can tell if a site uses the G-Maps API if the website has a map with the Google logo in the bottom left hand corner (Example Below)
@@ -90,4 +90,4 @@ Now let's run the script and check our output file to see that it has correctly 
 
 It looks great! You're Done! Congratulations you can parse cameras. This process will vary widely but this is one example just to get you started! Now we are ready for the final step of the process, adding the cameras to the database!
 
-Before you [add the cameras to the database](Adding-Cameras-to-the-Database) you may want to read through the [How to Use the Geocoder](How to Use the Geocoder) page for information on helper functions you may want to use in the future.
+Before you [add the cameras to the database](Adding-Cameras-to-the-Database) you may want to read through the [How to Use the Geocoder](How-to-Use-the-Geocoder) page for information on helper functions you may want to use in the future.

@@ -14,6 +14,6 @@ Anyone can submit programs to the Manager through our web application.  Here the
 
 ## Wiki Organization
 
-* [**Getting Started**](Getting Started): for new developers.  Includes info on getting setup and tutorials.
+* [Getting Started](Getting Started): for new developers.  Includes info on getting setup and tutorials.
 * [**Website List**](Website List): List of websites that have been parsed and websites that have not
 * [**Retrieving Camera Data**](Retrieving Camera Data): Instructions for using "retrieveData.py".

@@ -1,5 +1,4 @@
-![Iteration 1.png]
-(https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/Combining scripts/Iteration 1.png)
+![Iteration 1.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/Combining scripts/Iteration_1.png)
 
 ##Problem:
 

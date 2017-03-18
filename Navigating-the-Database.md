@@ -49,4 +49,4 @@ SELECT camera.latitude, camera.longitude FROM camera, non_ip_camera WHERE non_ip
 ```
 
 ### Summary
-Now that you know some basic SQL commands, you should be able to check if a website has been parsed and is in the database. The next step is to [find a website to parse](Finding Websites to Parse) and identifying a parsing method.
+Now that you know some basic SQL commands, you should be able to check if a website has been parsed and is in the database. The next step is to [find a website to parse](Finding-Websites-to-Parse) and identifying a parsing method.

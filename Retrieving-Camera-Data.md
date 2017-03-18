@@ -5,14 +5,14 @@
 Data retrieval programs can be used by users to retrieve data from camera(s). This retrieved data can be in several available formats which can be requested by the user. The data retrieved by using these programs can be used in applications such as image analysis, etc.
 Multiple programs are currently used to retrieve data from given camera(s) and store it in certain formats. These singleton programs are namely: archiver.py, archiver_url.py and StreamDownloader.py. Combining these programs into a wrapper would allow ease of access to the user.
 
-##Solution:
+## Solution:
 
 Creating a wrapper function to encapsulate these singleton programs would make data retrieval much more easier for the end user. This would also provide all the functionalities that the individual functions would provide.
 This single merging program would handle all required inputs and stores output according to user’s choice. This wrapper function would be able to handle any type input given by the user and use a suitable data retrieval program. 
  	
 The user provides an input CSV file with information pertaining to respective input columns predefined by the usage of the wrapper program. The CSV file should be in the same directory as the wrapper and if it is not present, the program would provide an option to the user to create this file. The column data of this CSV file would allow the wrapper function to choose the necessary data retrieval program for any given operation, thus providing ease of use. Refer to the description header of each data retrieval program to understand the functionality of each program.
 
-##What the wrapper function does: 
+## What the wrapper function does: 
 
 It reads the excel file and checks required output type. If it is a video it reads the columns corresponding to StreamDownloader’s requirements and passes them to the function. If this process cannot be completed or camera does not support video, appropriate error messages are displayed.
 
@@ -22,7 +22,7 @@ If all the inputs and required information are obtained then the program asks th
 
 Required information for each file:
 
-###Program 1: 
+### Program 1: 
 
 archiver.py : python archiver.py "camera_id" "is_video" "duration" "interval"
 
@@ -34,7 +34,7 @@ archiver.py : python archiver.py "camera_id" "is_video" "duration" "interval"
 | 3. | duration      |  is the archiving duration in seconds.|
 | 4.  | interval      |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|
 
-###Program 2:
+### Program 2:
 
 archiver_url.py: python archiver.py "input_file" "duration" "interval"
 
@@ -45,7 +45,7 @@ archiver_url.py: python archiver.py "input_file" "duration" "interval"
 | 2.      | duration    |  is the archiving duration in seconds. |
 | 3. | interval     |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|
 
-###Program 3:
+### Program 3:
 
 StreamDownloader.py: python StreamDownloader.py "url" "filename" "runtime (secs)" "fps"
 
@@ -59,11 +59,11 @@ StreamDownloader.py: python StreamDownloader.py "url" "filename" "runtime (secs)
 
 
 
-##Planned Layout of CSV file:-
+## Planned Layout of CSV file:-
  
 ![temporary_CSV_filelayout.JPG](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/Combining%20scripts/iteration%202.JPG)
 
-##How the wrapper function calls the respective functions
+## How the wrapper function calls the respective functions
 Functions are called from the Wrapper function corresponding to the information from the column fields in the CSV file. The wrapper function calls the functions based on the below cases: 
 
 i)   Column A, B, C, D – Use archiver.py
@@ -72,11 +72,11 @@ ii)  Column E, F, C, D – Use archiver_url.py
 
 iii) Column F, G, H, I – Use StreamDownloader.py
 
-##How to fill the CSV file for retrieving required information
+## How to fill the CSV file for retrieving required information
 
 There are three ways to fill in the CSV file to retrieve the information needed. Use the program as per your requirements. 
 
-###Usage 1:
+### Usage 1:
 To download images from a particular camera in the CAM2 database fill in the following columns and leave everything else blank. 
 
 | Column:        | Input Argument    |Description  |
@@ -86,7 +86,7 @@ To download images from a particular camera in the CAM2 database fill in the fol
 | C. | duration      |  is the archiving duration in seconds.|
 | D.  | interval      |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|
 
-###Usage 2:
+### Usage 2:
 To download images from a given URL(s) fill in the following columns and leave everything else blank. Note: Multiple Camera IDs and Camera URLs can be given to download from multiple cameras at once. (Dependency: This uses the Python Imaging Library)
 
 | Column:       | Input Argument    |Description  |
@@ -96,7 +96,7 @@ To download images from a given URL(s) fill in the following columns and leave e
 | C. | duration     |  is the archiving duration in seconds. |
 | D. | interval     |  is the interval between two frames in seconds (or 0 for the maximum frame rate possible).|  
 
-###Usage 3:
+### Usage 3:
 To download video in .AVI format and also store individual frames fill in the following columns and leave everything else blank. (Dependency: This uses ffmpeg)
 
 | Column:        | Input Argument    |Description  |

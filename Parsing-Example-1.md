@@ -35,7 +35,7 @@ Next you must import the Python modules you need. The modules below are good to 
 
 In order to make sure we get every camera imported, use the JSon file and go through every camera ID. For this method we get all the location info from the JSon file. Below, we define 2 URL's one of them is the URL to the JSon file and the other is the popup URL. The latter will be used to match the camera ID to the image URL. 
 
-Open an output file for writing and then write the header in the format specified by the addCamera.py file, you may refer to the [documentation](Adding Cameras to the Database) for examples. The addCamera.py file is used to add the cameras to the database in the final step. Next we use urllib2 to open "JSonURL" and download the JSon data. Then parse it using the json python module.
+Open an output file for writing and then write the header in the format specified by the addCamera.py file, you may refer to the [documentation](Adding-Cameras-to-the-Database) for examples. The addCamera.py file is used to add the cameras to the database in the final step. Next we use urllib2 to open "JSonURL" and download the JSon data. Then parse it using the json python module.
 
 (If you are using python 2.7 instead of python3+ use the codecs library and use codecs.open to open the file instead of fopen as python2.7 does not support unicode characters in fwrite with fopen like python3. 
 eg: f = codecs.open('nycdot_cameralist','w', encoding='utf8'))

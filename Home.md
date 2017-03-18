@@ -1,5 +1,5 @@
-''##First time here?
-Once you're done reading the introduction, you will find everything you need to get started as a CAM2 developer at the [Getting Started](Getting Started) page. You can navigate through this wiki via the sidebar on the right which is present on every wiki page.
+## First time here?
+Once you're done reading the introduction, you will find everything you need to get started as a CAM2 developer at the [Getting Started] (Getting Started) page. You can navigate through this wiki via the sidebar on the right which is present on every wiki page.
 
 ## Introduction
 This is the repository for the CAMCAM project at Purdue University.  CAMCAM, the Continuous Analysis of Many CAMeras, is a system for analyzing streaming data.  The project can be split into four major parts:
@@ -14,6 +14,6 @@ Anyone can submit programs to the Manager through our web application.  Here the
 
 ## Wiki Organization
 
-* [**Getting Started**](Getting Started): for new developers.  Includes info on getting setup and tutorials.
-* [**Website List**](Website List): List of websites that have been parsed and websites that have not
-* [**Retrieving Camera Data**](Retrieving Camera Data): Instructions for using "retrieveData.py".
+* [**Getting Started**] (Getting Started): for new developers.  Includes info on getting setup and tutorials.
+* [**Website List**] (Website List): List of websites that have been parsed and websites that have not
+* [**Retrieving Camera Data**] (Retrieving Camera Data): Instructions for using "retrieveData.py".

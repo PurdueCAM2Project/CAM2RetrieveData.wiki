@@ -10,7 +10,7 @@ Specifically for CAM2 database team, we want to prepare enough image data for th
 
 For Linux user: ```sudo apt install ffmpeg```
 
-For Max user: ```brew install ffmpeg```
+For Mac user: ```brew install ffmpeg```
 
 For Windows user: install linux and then do ```sudo apt install ffmpeg```
 
@@ -29,6 +29,7 @@ This example will seek to the position of 0h:0m:14sec:435msec and output one fra
 ```input.mp4``` is the name of the input video. 
 ```00:00:14.435``` is the position where you want the image.
 ```out.bmp``` is the name of the output image. 
+
 
 ## For more information:
 

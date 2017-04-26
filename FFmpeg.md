@@ -16,3 +16,20 @@ For Windows user: install linux and then do ```sudo apt install ffmpeg```
 
 ## Some useful commands:
 
+1. ```ffmpeg -i input.mp4 -vf fps=1/60 output_frame_%0d.bmp```
+
+This example allows you to extract 1 frame every 60 seconds from the input.mp4 video and store the frame images into the current folder. 
+```input.mp4``` is the name of the input video. 
+```fps=1/60``` is the number of frames you want to extract every 60 seconds and it can be modified.
+```output_frame_%0d.bmp``` is the name of the output frame image. You can change .bmp to .jpg to reduce the image size. 
+
+2. ```ffmpeg -i input.flv -ss 00:00:14.435 -vframes 1 out.bmp```
+
+This example will seek to the position of 0h:0m:14sec:435msec and output one frame from that position into a BMP image file.
+```input.mp4``` is the name of the input video. 
+```00:00:14.435``` is the position where you want the image.
+```out.bmp``` is the name of the output image. 
+
+## For more information:
+
+Check out the official FFmpeg website.[FFmpeg website](https://ffmpeg.org/about.html)

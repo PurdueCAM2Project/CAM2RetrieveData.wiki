@@ -16,6 +16,6 @@ Anyone can submit programs to the Manager through our web application.  Here the
 
 * [**Getting Started**](Getting-Started): for new developers.  Includes info on getting setup and tutorials.
 * [**Website List**](Website-List): List of websites that have been parsed and websites that have not
-* [**Retrieving Camera Data**](Retrieving-Camera-Data): Instructions for using "retrieveData.py".
+* [**Retrieving Camera Data**](Retrieving-Camera-Data): Instructions for using "wrapper.py".
 * [**FFmpeg References**](FFmpeg): Instructions for using FFmpeg.
 * [**Parsing RTMP Data streams**](RTMP): Pulling data from EarthCam.

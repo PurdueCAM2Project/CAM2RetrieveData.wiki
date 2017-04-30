@@ -9,28 +9,19 @@ Navigate to EarthCam. (http://www.earthcam.com/)
 Now, choose the camera that you want to sniff the information from. Note: Make sure all other tabs are closed because it would be difficult to locate the data packet from the live stream if multiple tabs are opened.
 
 We will choose Times Square for this example. (http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1)
-![Iteration 1.png](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/start1.JPG)
-
-
+![TimesSquare.png](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/start1.JPG)
 
 
 ## Step 3:
 Now, open WireShark on your computer and double click on the way you access your internet connection.
 This window on your right should appear after you double click your internet source.
+![WiresharkOpen](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/2.JPG)
 
 ## Step 4:
-Note: Make sure only the NYC camera tab is open on your browser.
-This is the step where we sniff the data source from EarthCam. 
-Click on the blue button in the top left corner of WireShark to start sniffing. (Indicated by an orange box in the photo below).
+Note: Make sure only the NYC camera tab is open on your browser. This is the step where we sniff the data source from EarthCam. Click on the blue button in the top left corner of WireShark to start sniffing. (Indicated by an orange box in the photo below).
 As soon as you click the blue button, refresh the NYC tab. Then once the page loads again, allow it to play for a while (3 secs) and hit pause. Repeat the play and pause three times.
 Now, go to WireShark and click on the “stop” button to its right to stop sniffing.
-
-   Click the blue button to start sniffing. 
-	Click on the button to right of the blue button to stop sniffing.
-
-
-
-
+![Sniffing](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/3.JPG)
 
 
 ## Step 5:

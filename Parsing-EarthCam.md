@@ -1,4 +1,4 @@
-## Playing a live stream on VLC from EarthCam’s source, OS: Ubuntu 16.04.1 LTS
+## Downloading videos from EarthCam, OS: Ubuntu 16.04.1 LTS
 ## Step 1:
 
 Download Wireshark (https://www.wireshark.org/)

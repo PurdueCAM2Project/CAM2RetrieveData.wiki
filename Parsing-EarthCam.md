@@ -30,11 +30,11 @@ Note: Make sure only the NYC camera tab is open on your browser. This is the ste
 
 ## Step 5:
 We have now (“hopefully”) sniffed the source of the video. Time to analyze the data which we have obtained.
-We are now looking for the RTMP protocol. This protocol is used for streaming audio, video and data over the Internet, between a Flash player and a server.
-To do that, type in “rtmpt” in the filter section of WireShark.
-Then manually scroll down and look for “Handshake” in the info section.
+1. We are now looking for the RTMP protocol. This protocol is used for streaming audio, video and data over the Internet, 
+   between a Flash player and a server. To do that, type in “rtmpt” in the filter section of WireShark.
+2. Then manually scroll down and look for “Handshake” in the info section.
 
-
+![Parsing](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/4.JPG)
 
 
 ## Step 6:

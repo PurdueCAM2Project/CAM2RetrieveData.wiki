@@ -9,7 +9,7 @@ Navigate to EarthCam. (http://www.earthcam.com/)
 Now, choose the camera that you want to sniff the information from. Note: Make sure all other tabs are closed because it would be difficult to locate the data packet from the live stream if multiple tabs are opened.
 
 We will choose Times Square for this example. (http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1)
-
+![Iteration 1.png](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/start1.JPG)
 
 
 

@@ -52,24 +52,29 @@ So, till now we have obtained information about the packets which EarthCam obtai
 
 
 The information shown in the image above is all we need to parse the camera data.
+
+Explanation: (What each number in the above figure means) 
+1. “rtmp://video3.earthcam.com:1935/fecnetwork”  
+   This is the link with the RTMP protocol.
+2. “http://static.earthcamcdn.com/swf/streaming/stream_viewer_v3.swf?20170307170000”
+   This is the link to the flash file.
+3. “http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1”
+   This is the link to the Times Square page on EarthCam.
+
 ## Step 7:
+
 In this step, we will use the information obtained in Step 6 (Figure 8.) and display a live stream on VLC media player.
 Note:
-Make sure to have rtmpdump installed. Command: sudo apt-get install rtmpdump.
-Make sure to have vlc-nox installed. Command: sudo apt-get vlc-nox.
+
+1. Make sure to have rtmpdump installed. Command: sudo apt-get install rtmpdump.
+2. Make sure to have vlc-nox installed. Command: sudo apt-get vlc-nox.
 
 The command given below will display the live-stream directly on VLC media player.
 rtmpdump -r "rtmp://video3.earthcam.com:1935/fecnetwork" -a "fecnetwork" -f "LNX 23,0,0,162" -W "http://static.earthcamcdn.com/swf/streaming/stream_viewer_v3.swf?20170307170000" -p "http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1" -y "9974.flv" --quiet | vlc –
 
 
 Figure 9: Live stream playing on VLC Media Player.
-Explanation (Figure 8): 
-“rtmp://video3.earthcam.com:1935/fecnetwork”  
-This is the link with the RTMP protocol.
-“http://static.earthcamcdn.com/swf/streaming/stream_viewer_v3.swf?20170307170000”
-This is the link to the flash file.
-“http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1”
-This is the link to the Times Square page on EarthCam.
+
 Step 8: (Downloading video from EarthCam)
 To download the live stream. Type the following: 
 rtmpdump -r "rtmp://video3.earthcam.com:1935/fecnetwork" -a "fecnetwork" -f "LNX 23,0,0,162" -W "http://static.earthcamcdn.com/swf/streaming/stream_viewer_v3.swf?20170307170000" -p "http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1" -y "9974.flv" -R -o - | ffmpeg -i pipe:0 -t 10 9974.avi

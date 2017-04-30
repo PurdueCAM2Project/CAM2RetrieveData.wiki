@@ -1,7 +1,7 @@
 ## Playing a live stream on VLC from EarthCam’s source, OS: Ubuntu 16.04.1 LTS
 ## Step 1:
 
-Download Wireshark. Link: https://www.wireshark.org/
+Download Wireshark (https://www.wireshark.org/)
 (Wireshark is the world’s foremost and widely-used network protocol analyzer. It lets you see what’s happening on your network at a microscopic level and is the de facto (and often de jure) standard across many commercial and non-profit enterprises, government agencies, and educational institutions.)
 
 ## Step 2: 

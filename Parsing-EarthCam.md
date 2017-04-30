@@ -83,7 +83,8 @@ rtmpdump -r "rtmp://video3.earthcam.com:1935/fecnetwork" -a "fecnetwork" -f "LNX
 
 ## Step 8: (Downloading video from EarthCam)
 
-Note: Install ffmpeg from here https://www.faqforge.com/linux/how-to-install-ffmpeg-on-ubuntu-14-04/
+Note: Install ffmpeg from here 
+(https://www.faqforge.com/linux/how-to-install-ffmpeg-on-ubuntu-14-04/)
 
 To download the live stream. Type the following:
 

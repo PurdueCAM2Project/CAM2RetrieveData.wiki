@@ -18,9 +18,10 @@ This window on your right should appear after you double click your internet sou
 ![WiresharkOpen](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/2.JPG)
 
 ## Step 4:
-Note: Make sure only the NYC camera tab is open on your browser. This is the step where we sniff the data source from EarthCam. Click on the blue button in the top left corner of WireShark to start sniffing. (Indicated by an orange box in the photo below).
-As soon as you click the blue button, refresh the NYC tab. Then once the page loads again, allow it to play for a while (3 secs) and hit pause. Repeat the play and pause three times.
-Now, go to WireShark and click on the “stop” button to its right to stop sniffing.
+Note: Make sure only the NYC camera tab is open on your browser. This is the step where we sniff the data source from EarthCam. 
+i) Click on the blue button in the top left corner of WireShark to start sniffing. (Indicated by an orange box in the photo below).
+ii) As soon as you click the blue button, refresh the NYC tab. Then once the page loads again, allow it to play for a while (3 secs) and hit pause. Repeat the play and pause three times.
+iii) Now, go to WireShark and click on the “stop” button to its right to stop sniffing.
 ![Sniffing](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/3.JPG)
 
 
@@ -29,12 +30,6 @@ We have now (“hopefully”) sniffed the source of the video. Time to analyze t
 We are now looking for the RTMP protocol. This protocol is used for streaming audio, video and data over the Internet, between a Flash player and a server.
 To do that, type in “rtmpt” in the filter section of WireShark.
 Then manually scroll down and look for “Handshake” in the info section.
-
-
-             Type in rtmpt
-             
-Located “Handshake”
-
 
 
 

@@ -39,10 +39,16 @@ We have now (“hopefully”) sniffed the source of the video. Time to analyze t
 
 ## Step 6:
 So, till now we have obtained information about the packets which EarthCam obtains. In this step, we shall analyze those packets to identify the source of EarthCam!
-Right click on the field that says “Handshake” -> Follow -> TCP Stream.
-A dialogue box now opens with all sorts of information – an ASCII dump. (It should be very similar to the image below. Make sure Show and Save data is in ASCII format.)
+1. Right click on the field that says “Handshake” -> Follow -> TCP Stream.
+2. A dialogue box now opens with all sorts of information – an ASCII dump. (It should be very similar to the image below. 
+   Make sure Show and Save data is in ASCII format.)
 
-Now in Find, search for “play”. Keep search till you can see links above play which are like the ones shown in the image below. Alternatively, one could also search for “tcUrl”.
+![Data](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/5.JPG)
+
+3. Now in Find, search for “play”. Keep search till you can see links above play which are like the ones shown in the image 
+   below. Alternatively, one could also search for “tcUrl”.
+
+![DataParse](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/6.JPG)
 
 
 The information shown in the image above is all we need to parse the camera data.

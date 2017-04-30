@@ -1,4 +1,4 @@
-## Downloading videos from EarthCam, OS: Ubuntu 16.04.1 LTS
+## Downloading videos from EarthCam
 
 ## Step 1:
 

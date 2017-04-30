@@ -1,4 +1,5 @@
 ## Downloading videos from EarthCam, OS: Ubuntu 16.04.1 LTS
+
 ## Step 1:
 
 Download Wireshark (https://www.wireshark.org/)
@@ -74,12 +75,18 @@ Note:
 2. Make sure to have vlc-nox installed. Command: sudo apt-get vlc-nox.
 
 The command given below will display the live-stream directly on VLC media player.
+
 rtmpdump -r "rtmp://video3.earthcam.com:1935/fecnetwork" -a "fecnetwork" -f "LNX 23,0,0,162" -W "http://static.earthcamcdn.com/swf/streaming/stream_viewer_v3.swf?20170307170000" -p "http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1" -y "9974.flv" --quiet | vlc –
+
+![Play](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/7.JPG)
 
 
 ## Step 8: (Downloading video from EarthCam)
 
-To download the live stream. Type the following: 
+Note: Install ffmpeg from here https://www.faqforge.com/linux/how-to-install-ffmpeg-on-ubuntu-14-04/
+
+To download the live stream. Type the following:
+
 rtmpdump -r "rtmp://video3.earthcam.com:1935/fecnetwork" -a "fecnetwork" -f "LNX 23,0,0,162" -W "http://static.earthcamcdn.com/swf/streaming/stream_viewer_v3.swf?20170307170000" -p "http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1" -y "9974.flv" -R -o - | ffmpeg -i pipe:0 -t 10 9974.avi
 
 This command uses ffmpeg to download a 10 second video from the given link. 

@@ -54,12 +54,14 @@ So, till now we have obtained information about the packets which EarthCam obtai
 The information shown in the image above is all we need to parse the camera data.
 
 Explanation: (What each number in the above figure means) 
-1. “rtmp://video3.earthcam.com:1935/fecnetwork”  
+1. Box 1: rtmp://video3.earthcam.com:1935/fecnetwork  
    This is the link with the RTMP protocol.
-2. “http://static.earthcamcdn.com/swf/streaming/stream_viewer_v3.swf?20170307170000”
+2. Box 2: http://static.earthcamcdn.com/swf/streaming/stream_viewer_v3.swf?20170307170000
    This is the link to the flash file.
-3. “http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1”
+3. Box 3: (Blue) http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1
    This is the link to the Times Square page on EarthCam.
+4. Box 4: 9974.flv
+   This is the name of the flash file.
 
 ## Step 7:
 

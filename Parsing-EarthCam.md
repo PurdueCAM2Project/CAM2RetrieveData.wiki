@@ -63,9 +63,11 @@ Explanation: (What each number in the above figure means)
 4. Box 4: 9974.flv
    This is the name of the flash file.
 
-## Step 7:
+## Step 7 (Playing live stream on VLC):
 
 In this step, we will use the information obtained in Step 6 (Figure 8.) and display a live stream on VLC media player.
+If you just want to download video, skip this step and go to Step 8 directly.
+
 Note:
 
 1. Make sure to have rtmpdump installed. Command: sudo apt-get install rtmpdump.
@@ -75,10 +77,10 @@ The command given below will display the live-stream directly on VLC media playe
 rtmpdump -r "rtmp://video3.earthcam.com:1935/fecnetwork" -a "fecnetwork" -f "LNX 23,0,0,162" -W "http://static.earthcamcdn.com/swf/streaming/stream_viewer_v3.swf?20170307170000" -p "http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1" -y "9974.flv" --quiet | vlc –
 
 
-Figure 9: Live stream playing on VLC Media Player.
+## Step 8: (Downloading video from EarthCam)
 
-Step 8: (Downloading video from EarthCam)
 To download the live stream. Type the following: 
 rtmpdump -r "rtmp://video3.earthcam.com:1935/fecnetwork" -a "fecnetwork" -f "LNX 23,0,0,162" -W "http://static.earthcamcdn.com/swf/streaming/stream_viewer_v3.swf?20170307170000" -p "http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1" -y "9974.flv" -R -o - | ffmpeg -i pipe:0 -t 10 9974.avi
+
 This command uses ffmpeg to download a 10 second video from the given link. 
 “-t 10” - specifies the time interval of the video, a different time (in seconds) can be used to download a longer video. 

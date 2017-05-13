@@ -91,4 +91,11 @@ To download the live stream. Type the following:
 rtmpdump -r "rtmp://video3.earthcam.com:1935/fecnetwork" -a "fecnetwork" -f "LNX 23,0,0,162" -W "http://static.earthcamcdn.com/swf/streaming/stream_viewer_v3.swf?20170307170000" -p "http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1" -y "9974.flv" -R -o - | ffmpeg -i pipe:0 -t 10 9974.avi
 
 This command uses ffmpeg to download a 10 second video from the given link. 
-“-t 10” - specifies the time interval of the video, a different time (in seconds) can be used to download a longer video. 
+“-t 10” - specifies the time interval of the video, a different time (in seconds) can be used to download a longer video.
+
+
+We can use the following command to download images:
+
+rtmpdump -r "rtmp://video3.earthcam.com:1935/fecnetwork" -a "fecnetwork" -f "LNX 23,0,0,162" -W "http://static.earthcamcdn.com/swf/streaming/stream_viewer_v3.swf?20170307170000" -p "http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1" -y "9974.flv" -R -o - | ffmpeg -i pipe:0 image%0d.avi
+
+Removing the -t flag would allow us to download images from the live stream indefinitely. 

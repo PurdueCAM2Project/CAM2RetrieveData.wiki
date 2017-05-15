@@ -18,4 +18,4 @@ Anyone can submit programs to the Manager through our web application.  Here the
 * [**Website List**](Website-List): List of websites that have been parsed and websites that have not
 * [**Retrieving Camera Data**](Retrieving-Camera-Data): Instructions for using "wrapper.py".
 * [**FFmpeg References**](FFmpeg): Instructions for using FFmpeg.
-* [**Parsing RTMP Data streams**](RTMP): Pulling data from EarthCam.
+* [**Parsing RTMP Data streams**](Parsing-EarthCam): Pulling data from EarthCam.

@@ -1,3 +1,6 @@
+## Earthcam Data
+[Spreedsheet](https://docs.google.com/spreadsheets/d/1f9bhWCjksH2IiIyGcZwG1u2YxNz3rxQHyR-a1tIloNw/edit#gid=0)
+
 ## Parsed and Added to Database
 Note: This is not to be seen as a comprehensive list. You should still check the database before writing a script to parse a website.
 #### North America 

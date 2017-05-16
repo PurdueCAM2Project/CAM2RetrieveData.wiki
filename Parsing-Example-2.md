@@ -5,13 +5,13 @@ This example will walk you through how to parse a website using Selenium. Seleni
 I always start by clicking through the website and making a mental note of the structure. Where do I want to start the process? How do I get from there to all the cameras I need to get to? Once I'm on a page that has cameras to parse, can I get to another page of cameras from there or do I have to go back to the start point? Come up with a plan as to how you want to navigate the site. 
 
 For this example we will be parsing the [511 Alberta Site](http://511.alberta.ca/cameras/). This site has a dropdown menu to select different highways. 
-![HighwayDropdown.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/1. Highway_dropdown.png) 
+![1 highway_dropdown](https://cloud.githubusercontent.com/assets/9061978/26108229/e86219b4-3a19-11e7-90ff-32f7e4d6ba6f.png)
 Each option will have a different set of cameras to choose from. Then you need to click each camera box to pull up a new page that contains different camera angles for the chosen camera. Each camera page looks something like this:
-![CameraPage.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/2. Camera_page.png)
+![2 camera_page](https://cloud.githubusercontent.com/assets/9061978/26108223/e6b40744-3a19-11e7-9abe-49fa30e706e0.png)
 
 With alternate angles on the left hand side or something like this, with alternate angles on the bottom:
 
-![CameraPage2.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/3. Camera_alternate_page.png)
+![3 camera_alternate_page](https://cloud.githubusercontent.com/assets/9061978/26108237/ed3226d2-3a19-11e7-9144-2febbd638536.png)
 
 Then you'll need to go back one page to return to the camera options and click the next camera. Once you've gone through each camera you'll need to choose the next option on the dropdown. This process repeats itself until you've navigated through the whole website. Once you have a plan for navigation you are ready to start coding.
 
@@ -62,7 +62,8 @@ if __name__ == "__main__":
 
 ###Step 3: Navigating the Webpage
 Now you'll need to inspect the HTML of the webpage and find the HTML data for the dropdown menu. Right click the dropdown in your web browser and click "inspect". A new window will open up with the dropdown element highlighted. Shown below:
-![Dropdown_inspect.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/4. Inspect_dropdown.png)
+![4 inspect_dropdown](https://cloud.githubusercontent.com/assets/9061978/26108230/e869409a-3a19-11e7-9708-d3888847fd85.png)
+
 In this case it's made easy for us as the dropdown has an id that we can use to locate it on the page. We will use the following line of code to click on the dropdown menu:
 ```
 option = Select(driver.find_element_by_id("highway_dropdown"))
@@ -97,7 +98,7 @@ The above code will find the number of options on the dropdown, click the first 
 
 Inspect a camera option on the page like shown below.
 
-![CameraPage3.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/5. Inspect_camera.png)
+![5 inspect_camera](https://cloud.githubusercontent.com/assets/9061978/26108224/e718d03e-3a19-11e7-8da2-f0416fe502c8.png)
 
 You may notice the class is "thumbnail thumbnail-camera". You can either find this element by class name or by css selector. Each camera box on this page has that same class and we want to be able to click each of them so we want a list of all elements that match this description.
 ```
@@ -208,7 +209,7 @@ def GetInfo(driver, coords, file):
 ```
 Let's take a look at the page and see where we need to get our information from.
 
-![CameraPage4.png](https://github.com/luyunghsiang/NetworkCameras/blob/master/WikiImages/6. Inspect_camera_2.png)
+![6 inspect_camera_2](https://cloud.githubusercontent.com/assets/9061978/26108231/e86a6e48-3a19-11e7-848b-8586df49bc16.png)
 
 Looks like the location is under the class "panel-title" with the "h4" tag. We can locate this element through the xpath.
 ```

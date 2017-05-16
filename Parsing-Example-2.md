@@ -1,7 +1,7 @@
-###Overview
+### Overview
 This example will walk you through how to parse a website using Selenium. Selenium allows you to open a webpage and automate the process of clicking through a website and extracting information. Selenium is the preferred choice over Beautiful Soup when parsing a website that requires navigating through menus or loading new web pages. Basically if the website requires you to click elements on the page or enter information in order to get to the information you want, you should use Selenium. Parsing a website will require you to be at least a little familiar with HTML so brush up on that [here](http://www.w3schools.com/html/html_intro.asp) if you aren't comfortable reading HTML. Please note that every website is different and there is no universal way to parse websites. This wiki page will guide you through parsing one website and hopefully this will teach you the tools you need to start parsing other websites.
 
-###Step 1: Get a Feel for the Website
+### Step 1: Get a Feel for the Website
 I always start by clicking through the website and making a mental note of the structure. Where do I want to start the process? How do I get from there to all the cameras I need to get to? Once I'm on a page that has cameras to parse, can I get to another page of cameras from there or do I have to go back to the start point? Come up with a plan as to how you want to navigate the site. 
 
 For this example we will be parsing the [511 Alberta Site](http://511.alberta.ca/cameras/). This site has a dropdown menu to select different highways. 
@@ -15,7 +15,7 @@ With alternate angles on the left hand side or something like this, with alterna
 
 Then you'll need to go back one page to return to the camera options and click the next camera. Once you've gone through each camera you'll need to choose the next option on the dropdown. This process repeats itself until you've navigated through the whole website. Once you have a plan for navigation you are ready to start coding.
 
-###Step 2: Getting Started
+### Step 2: Getting Started
 The first thing you'll need to do is copy the script header into your file and fill it out. This helps document your code and makes it easy for someone else to take a look and understand what your code is doing. Next you'll want to import the python modules you will be using. We will be using the following import statements for this script.
 ```
 from selenium import webdriver
@@ -60,7 +60,7 @@ if __name__ == "__main__":
     Navigate()
 ```
 
-###Step 3: Navigating the Webpage
+### Step 3: Navigating the Webpage
 Now you'll need to inspect the HTML of the webpage and find the HTML data for the dropdown menu. Right click the dropdown in your web browser and click "inspect". A new window will open up with the dropdown element highlighted. Shown below:
 ![4 inspect_dropdown](https://cloud.githubusercontent.com/assets/9061978/26108230/e869409a-3a19-11e7-9708-d3888847fd85.png)
 
@@ -197,7 +197,7 @@ def Navigate():
         countOption += 1
     driver.close()
 ```
-###Step 4: Extracting the Data
+### Step 4: Extracting the Data
 Now that you've successfully navigated through the website it's time to extract the data and print it to your output file. We're going to write a new function that will be called in each of the places marked by the comment "Get info" in the Navigate function. We will also have to put the following 2 lines near the top of the navigate function outside of any loop:
 ```
 coords = Geocoding('Google', None)
@@ -316,7 +316,7 @@ if __name__ == "__main__":
 
 Congrats you have just learned how to parse a website using Selenium! Always check your output file to ensure everything looks good before you attempt to add your cameras to the database. Once you have verified it works as expected you are ready to [add your cameras to the database](Adding Cameras to the Database).
 
-###Resources
+### Resources
 * [Locating Elements with Selenium](http://selenium-python.readthedocs.io/locating-elements.html)
 * [Geopy Documentation](https://geopy.readthedocs.io/en/1.10.0/)
 * [How to Use the Geocoder](https://github.com/luyunghsiang/NetworkCameras/wiki/How%20to%20Use%20the%20Geocoder)

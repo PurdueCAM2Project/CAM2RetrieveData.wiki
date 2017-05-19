@@ -25,7 +25,7 @@ from Geocoding import Geocoding
 from WriteToFile import WriteToFile
 import time
 ```
-Please note that at this time **geopy** is not installed on the development machine and thus you will need to run this code on your own personal machine with geopy installed or you will need to write your own geocoding function.
+Please note that you will need to install the **geopy** module ```pip install geopy``` and copy the [Geocoding.py script](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/Discovery/Tools/Geocoding.py) from GitHub.
 
 Now create a function to perform the navigation. We'll call this "Navigate"
 ```

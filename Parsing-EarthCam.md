@@ -14,7 +14,8 @@ This browser extension will allow you to acquire the source URL of many livestre
 ## Step 3:
 Install the browser extension by clicking the "Add to Firefox" button and then "Install".
 Firefox will install the extension and display a confirmation message.  You should see the FVD tool appear on the Firefox bar.
-![InstalledFVD](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/installedFVD.png)
+
+![InstalledFVD](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/InstallFVD.png)
 
 ## Step 4:
 Navigate to EarthCam. (http://www.earthcam.com/)
@@ -25,6 +26,7 @@ We will choose Times Square for this example. (http://www.earthcam.com/usa/newyo
 
 ## Step 5:
 You should notice the FVD icon turn blue. Click it to call up the pull-down menu. Click "Copy to Clipboard" for the target stream. You have now acquired the URL for the stream playlist.
+
 ![FVDGetStream](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/FVDGetStream.png)
 
 ## Step 6 (Downloading the Video):
@@ -53,6 +55,7 @@ In this example, you can download 2 seconds' worth of frames from the Times Squa
 ```
 ffmpeg -i http://video3.earthcam.com/fecnetwork/9974.flv/chunklist_w1220748217.m3u8 -t 2 frame%0d.jpg
 ```
+
 
 ## Downloading Earthcam with Wireshark® and FFmpeg
 

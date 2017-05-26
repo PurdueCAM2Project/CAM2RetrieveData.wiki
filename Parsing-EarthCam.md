@@ -1,5 +1,61 @@
 ## Downloading videos from EarthCam
 
+To download frames and videos from Earthcam and other similar livestream cameras, you need to first acquire the source of the stream and then encode the video with FFmpeg.
+
+## Downloading Earthcam with Mozilla Firefox® and FFmpeg
+
+## Step 1:
+Install the Firefox browser (https://www.mozilla.org/en-US/firefox/new/). If you are using Ubuntu, it should already be installed.
+
+## Step 2:
+Launch Firefox and browse to the page for the Firefox Flash Video Downloader (https://addons.mozilla.org/en-US/firefox/addon/flash-video-downloader/).
+This browser extension will allow you to acquire the source URL of many livestreams with two clicks.
+
+## Step 3:
+Install the browser extension by clicking the "Add to Firefox" button and then "Install".
+Firefox will install the extension and display a confirmation message.  You should see the FVD tool appear on the Firefox bar.
+![InstalledFVD](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/installedFVD.png)
+
+## Step 4:
+Navigate to EarthCam. (http://www.earthcam.com/)
+Select the camera that you wish to download videos from.
+
+We will choose Times Square for this example. (http://www.earthcam.com/usa/newyork/timessquare/?cam=tsrobo1)
+![TimesSquare.png](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/start1.JPG)
+
+## Step 5:
+You should notice the FVD icon turn blue. Click it to call up the pull-down menu. Click "Copy to Clipboard" for the target stream. You have now acquired the URL for the stream playlist.
+![FVDGetStream](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/FVDGetStream.png)
+
+## Step 6 (Downloading the Video):
+Be sure you have installed FFmpeg as explained [here](https://www.faqforge.com/linux/how-to-install-ffmpeg-on-ubuntu-14-04/).
+
+Next, use the URL you fetched in Step 5 to encode the video as either an AVI video or as individual JPEG frames:
+
+### AVI video
+Use the following command:
+```
+ffmpeg -i [SRC URL] -t [SECONDS OF VIDEO] [DESTINATION VIDEO FILE]
+```
+
+In this example, you can download 10 seconds of video from the Times Square camera:
+```
+ffmpeg -i http://video3.earthcam.com/fecnetwork/9974.flv/chunklist_w1220748217.m3u8 -t 10 ffmpegOnly.avi
+```
+
+### JPEG frames
+Use the following command:
+```
+ffmpeg -i [SRC URL] -t [SECONDS OF VIDEO] [DESTINATION IMAGE FILE]
+```
+
+In this example, you can download 2 seconds' worth of frames from the Times Square camera:
+```
+ffmpeg -i http://video3.earthcam.com/fecnetwork/9974.flv/chunklist_w1220748217.m3u8 -t 2 frame%0d.jpg
+```
+
+## Downloading Earthcam with Wireshark® and FFmpeg
+
 ## Step 1:
 
 Download Wireshark (https://www.wireshark.org/)

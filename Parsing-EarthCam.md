@@ -2,7 +2,9 @@
 
 To download frames and videos from Earthcam and other similar livestream cameras, you need to first acquire the source of the stream and then encode the video with FFmpeg.
 
-## Downloading Earthcam with Mozilla Firefox® and FFmpeg
+You could do this using either the Mozilla Firefox® FVD browser extension or Wireshark®, as explained in the following wiki.
+
+## OPTION 1: Downloading Earthcam with Firefox FVD and FFmpeg
 
 ## Step 1:
 Install the Firefox browser (https://www.mozilla.org/en-US/firefox/new/). If you are using Ubuntu, it should already be installed.
@@ -13,7 +15,7 @@ This browser extension will allow you to acquire the source URL of many livestre
 
 ## Step 3:
 Install the browser extension by clicking the "Add to Firefox" button and then "Install".
-Firefox will install the extension and display a confirmation message.  You should see the FVD tool appear on the Firefox bar.
+Firefox will install the extension and display a confirmation message.  You should see the FVD tool appear on the Firefox bar (indicated in the red box).
 
 ![InstalledFVD](https://github.com/PurdueCAM2Project/CAM2RetrieveData/blob/master/WikiImages/EarthCam/InstallFVD.png)
 
@@ -56,8 +58,7 @@ In this example, you can download 2 seconds' worth of frames from the Times Squa
 ffmpeg -i http://video3.earthcam.com/fecnetwork/9974.flv/chunklist_w1220748217.m3u8 -t 2 frame%0d.jpg
 ```
 
-
-## Downloading Earthcam with Wireshark® and FFmpeg
+## OPTION 2: Downloading Earthcam with Wireshark and FFmpeg
 
 ## Step 1:
 

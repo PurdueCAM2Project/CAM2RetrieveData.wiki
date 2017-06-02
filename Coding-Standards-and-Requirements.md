@@ -1,7 +1,7 @@
 Because Cam2 is such a large project with many people working on it we need to ensure that the code we write is understandable to people who may need to use it in the future. If you leave the project will someone else be able to recreate your work? If the answer is no you need to do everything you can to change that. If nobody can understand what you did, your work may be deleted in the future. We have outlined a few coding standards and requirements below to help make your code more readable.
 
 * There is a template header located in:   
-**NetworkCameras/Discovery/Template_Script_Header**   
+**CAM2RetrieveData/Discovery/Template_Script_Header**   
 Use this header at the top of all scripts you write as it will help give a quick overview of what your script does, how to use it, and how to get in contact with the author if there are any further questions.
 *   You will notice the template header file has a line underneath the header that reads:   
     ```
